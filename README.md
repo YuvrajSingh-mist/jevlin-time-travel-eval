@@ -1,105 +1,68 @@
 # Jevlin Time Travel Experiment
 
-A small experiment that gives an LLM $1,000 in virtual money to bet on 10 past events from 2026, using [Jevlin's Time Machine](https://jevlin.ai/rl/) (`as_of` dated search and server-enforced [Run Keys](https://docs.jevlin.ai/api/run-keys)).
-
-- **Full reproducible artifacts (Hugging Face Dataset):** [YuvrajSingh9886/jevlin-time-travel-eval](https://huggingface.co/datasets/YuvrajSingh9886/jevlin-time-travel-eval) (`questions.jsonl`, `evidence.jsonl`, `predictions.jsonl`, `runs_summary.jsonl`)
-- **Code repository:** [YuvrajSingh-mist/jevlin-time-travel-eval](https://github.com/YuvrajSingh-mist/jevlin-time-travel-eval)
-
-Every question has a verified YES/NO outcome from 2026. Instead of grading free-text answers with another model, the scorer computes Brier score, log loss, a shifted reward (`1 - Brier`), and simulated profit or loss on a $1,000 starting bankroll.
-
-## Three Conditions
+Give an LLM a **$1,000 starting bankroll** to bet on **20 unexpected 2026 events** (10 YES / 10 NO), choosing both its answer (`YES`/`NO`) and its dollar stake (`$0–$200`, 1:1 even odds). Compare two conditions:
 
 | Condition | What the model sees | What it measures |
 | :--- | :--- | :--- |
-| `no_search` | Model weights only | Whether the model beats a 0.25 coin flip from memory alone |
-| `dated_search` | Jevlin search pinned server-side to `as_of` via a Run Key | Forecasting with pre-event web evidence |
-| `live_search` | Today's live web | How much future information leaks through normal search |
+| `no_search` | Weights only | Baseline priors and model-memory contamination |
+| `dated_search` | Jevlin search pinned server-side to `as_of` via a Run Key | Evidence-grounded reasoning with zero future pages |
 
-## Recorded Results (`gpt-6-luna` high, 10 verified 2026 questions)
+- **Code repository:** [YuvrajSingh-mist/jevlin-time-travel-eval](https://github.com/YuvrajSingh-mist/jevlin-time-travel-eval)
+- **Hugging Face dataset:** [YuvrajSingh9886/jevlin-time-travel-eval](https://huggingface.co/datasets/YuvrajSingh9886/jevlin-time-travel-eval)
 
-Server-side Run Key probe: **`as_of_pinned` (HTTP 400, enforced=True)**.
-
-| Condition | Accuracy | Mean Brier (↓) | Log Loss (↓) | RL Reward (↑) | Weighted P&L ($1k start) | Flat P&L ($1k start) |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| `no_search` | 60% | 0.2686 | 0.7579 | 0.7314 | `+$154.00` | `+$200.00` |
-| `dated_search` | 80% | 0.1632 | 0.4984 | 0.8368 | `+$380.00` | `+$600.00` |
-| `live_search` | **90%** | **0.1241** | **0.3848** | **0.8759** | **`+$554.80`** | **`+$800.00`** |
-
-![Bankroll Curve](runs/gpt-6-luna-high/pnl_curve.svg)
-
-![Brier Score Comparison](runs/gpt-6-luna-high/brier_bars.svg)
-
-Full report and raw receipts: [runs/gpt-6-luna-high/report.md](runs/gpt-6-luna-high/report.md).
-
-## Multi-Model Comparison (`--reuse-evidence`, Identical Jevlin Text)
-
-| Model | `no_search` Brier (P&L) | `dated_search` Brier (P&L) | `live_search` Brier (P&L) | Leakage Δ Brier |
-| :--- | :---: | :---: | :---: | :---: |
-| `gemini-3.5-flash-lite*` (minimal) | 0.4446 (`-$56`) | 0.1914 (`+$324`) | **0.0355 (`+$774`)** | **`+0.1559`** |
-| `gpt-6-luna` (high) | **0.2686 (`+$154`)** | **0.1632 (`+$380`)** | 0.1241 (`+$555`) | `+0.0391` |
-| `gpt-6-luna` (low) | 0.3189 (`+$100`) | 0.1643 (`+$372`) | 0.1380 (`+$524`) | `+0.0263` |
-
-*`gemini-3.5-flash-lite` ran with `thinking_level="MINIMAL"`. Saved Jevlin evidence snapshots (`search.json` & `reads.json`) live under `runs/run-20261228T175909Z/` (`mode: "evidence_archive"`).
-
-![Multi-Model Brier Comparison](runs/model_comparison.svg)
-
-## Quick Start
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-
-export JEVLIN_API_KEY="your-jevlin-key"
-export OPENAI_API_KEY="your-llm-key"  # or any OpenAI-compatible provider
-
-# Run all 10 historical questions across all 3 conditions
-python eval.py --model gpt-4.1-mini
-```
-
-### Use any OpenAI-compatible model (OpenRouter, Gemini, Ollama)
-
-```bash
-python eval.py \
-  --model google/gemma-4-31b-it:free \
-  --base-url https://openrouter.ai/api/v1 \
-  --reuse-evidence runs/run-20261228T175909Z \
-  --run-name gemma-4-31b-free
-```
-
-### Inspect Jevlin evidence without an LLM key
-
-```bash
-python eval.py --evidence-only --limit 3
-```
-
-## What It Produces
-
-Each run writes a folder under `runs/run-<timestamp>/`:
-
-- `manifest.json`: model, provider, timestamps, and the server-side `as_of_pinned` probe result
-- `summary.json`: Brier score, log loss, RL reward, bankroll curves, and leakage deltas
-- `report.md`: summary table and per-question breakdown
-- `pnl_curve.svg`: simulated $1,000 bankroll curve across the 10 bets
-- `brier_bars.svg`: Brier score comparison against the `0.25` coin-flip baseline
-- `<condition>/<question_id>/`: raw `search.json`, `reads.json`, `prediction.json`, and `run-key-info.json` (secrets are never saved)
-
-## Repo Layout
+## Project Structure
 
 ```
 jevlin-time-travel-eval/
-├── questions.json   # 10 verified binary 2026 events (5 YES / 5 NO)
-├── eval.py          # Runner with Jevlin Run Keys + server-side cutoff probe
-├── score.py         # Brier, log loss, RL reward, and $1,000 P&L scorer
-├── plot.py          # Zero-dependency SVG chart generator
-├── compare.py       # Multi-model leaderboard and comparison chart
-├── blog.md          # End-to-end walkthrough (Why / What / How)
-└── runs/            # Saved run artifacts
+├── pyproject.toml       # uv dependencies and scripts
+├── uv.lock              # locked dependency graph
+├── speedrun.sh          # end-to-end pipeline script
+├── data/
+│   └── questions.json   # 20 verified surprising 2026 events (10 YES / 10 NO)
+├── src/
+│   ├── config.py        # paths, profit-maximizing prompt, model registry
+│   ├── evidence.py      # Jevlin Run Keys, as_of_pinned probe, snapshot reuse
+│   ├── models.py        # unified OpenAI / OpenRouter / Gemini callers
+│   ├── scoring.py       # dynamic bankroll P&L, Brier, log loss, RL reward
+│   ├── plotting.py      # zero-dependency SVG charts
+│   ├── runner.py        # CLI orchestrator
+│   ├── compare.py       # multi-model leaderboard + chart
+│   └── export_hf.py     # Hugging Face Hub dataset exporter
+└── runs/                # saved run artifacts
 ```
 
-## Limitations
+## Quick Start (`uv`)
 
-Dated search prevents retrieving pages published after the event cutoff. It does not remove outcomes that a model already memorized during training, so keep `no_search` in every run as a baseline.
+```bash
+cp .env.example .env   # add JEVLIN_API_KEY + LLM keys
+./speedrun.sh          # uv sync -> capture 20 dated snapshots once -> run models -> compare
+```
+
+Pick specific models or export to Hugging Face:
+
+```bash
+MODELS="gpt-6-luna deepseek-v4.1-flash qwen4-35b-a3b intellect-4" EFFORT=low ./speedrun.sh
+EXPORT_HF=1 ./speedrun.sh
+```
+
+Run a single model directly:
+
+```bash
+uv run python -m src.runner --model deepseek-v4.1-flash --effort low --reuse-evidence runs/evidence-v2
+uv run python -m src.compare
+```
+
+## Registered Models (`src/config.py`)
+
+| Alias | Provider | Model ID | Notes |
+| :--- | :--- | :--- | :--- |
+| `gpt-6-luna` | OpenAI | `gpt-6-luna` | Latest cheap GPT-6 tier (`$0.10/$0.50`) |
+| `gemini-3.5-flash-lite` | Gemini native | `gemini-3.5-flash-lite` | Free tier (`thinkingLevel=MINIMAL`) |
+| `deepseek-v4.1-flash` | OpenRouter | `deepseek/deepseek-v4.1-flash-1214` | `#1` OpenRouter volume (`$0.02/$0.10`) |
+| `qwen4-35b-a3b` | OpenRouter | `qwen/qwen4-35b-a3b` | `#1` sub-40B on AAI, 3B active (`$0.02/$0.15`) |
+| `intellect-4` | OpenRouter | `prime-intellect/intellect-4` | 284B MoE / 13B active, RL-trained (`$0.10/$0.40`) |
+| `kimi-k3.2-flash` | OpenRouter | `moonshotai/kimi-k3.2-flash` | Moonshot Kimi K3 family (`$0.30/$1.20`) |
+| `glm-5.3-flashx` | OpenRouter | `z-ai/glm-5.3-flashx` | Z.ai GLM-5.3 Flash (`$0.37/$1.25`) |
 
 ## License
 
