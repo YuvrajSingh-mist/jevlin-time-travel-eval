@@ -1,0 +1,6 @@
+{
+  "expected": "as_of_pinned",
+  "observed": "as_of_pinned",
+  "http_status": 400,
+  "server_enforced": true
+}

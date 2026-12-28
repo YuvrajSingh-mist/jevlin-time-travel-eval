@@ -1,0 +1,86 @@
+{
+  "request_id": "01a2bdd1-111a-73d9-b19d-0076994564dd",
+  "as_of": null,
+  "pages": [
+    {
+      "url": "https://federalreserve.gov/monetarypolicy/files/monetary20260916a1.pdf",
+      "source_id": "s_8b18938796379a7b3846de3f079da466",
+      "status": "ok",
+      "provider": "tavily",
+      "title": null,
+      "text": "For release at 2:00 p.m. EDT September 16, 2026 The Federal Open Market Committee approved the following statement for release by a 12 – 0 vote: The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 3-3/4 to 4 percent, in support of the Federal Reserve’s dual mandate. The Committee is continuing its policy of maintaining ample reserves in the banking system. Economic activity is expanding at a solid pace. While uncertainty remains elevated owing, in part, to geopolitical developments, domestic spending has been resilient. Productivity growth is strong, and capital investment is robust. Job gains have kept pace with the workforce, and the unemployment rate has changed little. Inflation remains elevated. Today’s policy action will support a timelier return to the Committee’s 2 percent goal. The Committee will deliver price stability. -0- Attachment For media inquiries, please email media@frb.gov or call 202-452-2955. For release at 2:00 p.m. EDT September 16, 2026 Decisions Regarding Monetary Policy Implementation The Federal Reserve has made the following decisions to implement the monetary policy stance announced by the Federal Open Market Committee in its statement on September 16, 2026: • The Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 3.90 percent, effective September 17, 2026. • As part of its policy decision, the Federal Open Market Committee voted to direct the Open Market Desk at the Federal Reserve Bank of New York, until instructed otherwise, to execute transactions in the System Open Market Account in accordance with the following domestic policy directive: \"Effective September 17, 2026, the Federal Open Market Committee directs the Desk to: o Undertake open market operations as necessary to maintain the federal funds rate in a target range of 3-3/4 to 4 percent. o Conduct standing overnight repurchase agreement operations at a rate of 4.0 percent. o Conduct standing overnight reverse repurchase agreement operations at an offering rate of 3.75 percent and with a per-counterparty limit of $160 billion per day. o When appropriate, increase the System Open Market Account holdings of securities through purchases of Treasury bills and, if needed, other Treasury securities with remaining maturities of 3 years or less to maintain an ample level of reserves. o Roll over at auction all principal payments from the Federal Reserve's holdings of Treasury securities. Reinvest all principal payments from the Federal Reserve's holdings of agency securities into Treasury bills.\" • In a related action, the Board of Governors of the Federal Reserve System voted unanimously to approve a 1/4 percentage point increase in the primary credit rate to 4.0 percent, effective September 17, 2026. In taking this action, the Board approved requests to establish that rate submitted by the Board of Directors of the Federal Reserve Banks of Cleveland, Richmond, Atlanta, Chicago, Minneapolis, Kansas City, and Dallas. This information will be updated as appropriate to reflect decisions of the Federal Open Market Committee or the Board of Governors regarding details of the Federal Reserve's operational tools and approach used to implement monetary policy. More information regarding open market operations and reinvestments may be found on the Federal Reserve Bank of New York's website.",
+      "offset": 0,
+      "next_offset": null,
+      "content_length": 3445,
+      "reason": null,
+      "saved_at": null,
+      "saved_basis": null,
+      "saved_precision": null,
+      "copy_ref": null,
+      "published": null,
+      "date_evidence": null,
+      "attribution": null,
+      "tried": null
+    },
+    {
+      "url": "https://federalreserve.gov/monetarypolicy/fomcminutes20260916.htm",
+      "source_id": "s_9902f603e8c11f38cf67f37dadb95c31",
+      "status": "ok",
+      "provider": "tavily",
+      "title": "The Fed - Monetary Policy:",
+      "text": "### Minutes of the Federal Open Market Committee\n\n**September 15–16, 2026**\nA joint meeting of the Federal Open Market Committee and the Board of Governors of the Federal Reserve System was held in the offices of the Board of Governors on Tuesday, September 15, 2026, at 10:30 a.m. and continued on Wednesday, September 16, 2026, at 9:00 a.m.1\n\n**Developments in Financial Markets and Open Market Operations**\nThe manager started with an overview of developments in financial markets over the intermeeting period. Asset prices were affected by economic data that pointed to a resilient economy with persistent inflation, an escalation of geopolitical tensions that pushed up energy prices, and policy communications. The market-implied policy path, Treasury yields, near-term inflation compensation, and equity prices all increased, and the dollar depreciated.\n\nRegarding expectations for U.S. monetary policy, the manager noted that the market-implied path for monetary policy had risen notably over the intermeeting period and that both market prices and market outreach indicated that investors placed high odds on a 25 basis point increase in the target range for the federal funds rate at the September meeting. Responses to the Open Market Desk Survey of Market Expectations (Desk survey) also indicated that a considerable probability was placed on at least 25 basis points of policy firming by the end of the year. The shift in expectations was attributable in part to FOMC communications as well as to the incoming inflation data. The manager also observed that considerable uncertainty remained about the path of policy at longer horizons.\n\nThe manager turned next to the Treasury market. Nominal yields increased around 35 basis points across the 2- to 10-year segment of the yield curve. Part of the increase reflected the higher expected path of monetary policy and the strength of economic data. Market commentary pointed to geopolitical developments, uncertainty related to the U.S. Treasury's announcement and implementation of the buyback program, and competition for capital from heavy private debt issuance to finance the development of artificial intelligence (AI) infrastructure as also contributing to higher term premiums and Treasury yields.\n\nNear-term inflation compensation rose over the intermeeting period, largely reflecting movements in oil prices. Both market- and survey-based measures of longer-term inflation expectations remained stable at levels consistent with the Committee's 2 percent longer-run inflation objective.\n\nTurning to credit and equity markets, the manager observed that yield spreads on hyperscaler debt used to finance AI infrastructure remained wide, given the large volume of issuance and the relatively long duration of the securities being issued. On net, equity market prices moved up modestly over the intermeeting period, with companies that directly benefit from investment in AI infrastructure outperforming the rest of the market. The manager noted that the rise in equity prices this year was entirely attributable to strong actual and expected corporate earnings, while price-to-earnings multiples had declined.\n\nThe trade-weighted dollar depreciated against the currencies of major foreign economies, reflecting narrowing interest rate differentials and improving foreign growth. The joint U.S.–Japan intervention to support the yen in late July also directly contributed to dollar depreciation, given the yen's considerable weight in currency indexes. The manager noted that the Desk, acting purely as fiscal agent for the U.S. Treasury, intervened in the currency market using U.S. Treasury funds; the System Open Market Account portfolio was not involved.\n\n",
+      "offset": 0,
+      "next_offset": 3725,
+      "content_length": 36174,
+      "reason": null,
+      "saved_at": null,
+      "saved_basis": null,
+      "saved_precision": null,
+      "copy_ref": null,
+      "published": null,
+      "date_evidence": null,
+      "attribution": null,
+      "tried": null
+    }
+  ],
+  "usage": {
+    "cost_micros": 4000,
+    "cache_hit": null,
+    "latency_ms": 722
+  },
+  "raw": {
+    "request_id": "01a2bdd1-111a-73d9-b19d-0076994564dd",
+    "pages": [
+      {
+        "source_id": "s_8b18938796379a7b3846de3f079da466",
+        "url": "https://federalreserve.gov/monetarypolicy/files/monetary20260916a1.pdf",
+        "status": "ok",
+        "content": "For release at 2:00 p.m. EDT September 16, 2026 The Federal Open Market Committee approved the following statement for release by a 12 – 0 vote: The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 3-3/4 to 4 percent, in support of the Federal Reserve’s dual mandate. The Committee is continuing its policy of maintaining ample reserves in the banking system. Economic activity is expanding at a solid pace. While uncertainty remains elevated owing, in part, to geopolitical developments, domestic spending has been resilient. Productivity growth is strong, and capital investment is robust. Job gains have kept pace with the workforce, and the unemployment rate has changed little. Inflation remains elevated. Today’s policy action will support a timelier return to the Committee’s 2 percent goal. The Committee will deliver price stability. -0- Attachment For media inquiries, please email media@frb.gov or call 202-452-2955. For release at 2:00 p.m. EDT September 16, 2026 Decisions Regarding Monetary Policy Implementation The Federal Reserve has made the following decisions to implement the monetary policy stance announced by the Federal Open Market Committee in its statement on September 16, 2026: • The Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 3.90 percent, effective September 17, 2026. • As part of its policy decision, the Federal Open Market Committee voted to direct the Open Market Desk at the Federal Reserve Bank of New York, until instructed otherwise, to execute transactions in the System Open Market Account in accordance with the following domestic policy directive: \"Effective September 17, 2026, the Federal Open Market Committee directs the Desk to: o Undertake open market operations as necessary to maintain the federal funds rate in a target range of 3-3/4 to 4 percent. o Conduct standing overnight repurchase agreement operations at a rate of 4.0 percent. o Conduct standing overnight reverse repurchase agreement operations at an offering rate of 3.75 percent and with a per-counterparty limit of $160 billion per day. o When appropriate, increase the System Open Market Account holdings of securities through purchases of Treasury bills and, if needed, other Treasury securities with remaining maturities of 3 years or less to maintain an ample level of reserves. o Roll over at auction all principal payments from the Federal Reserve's holdings of Treasury securities. Reinvest all principal payments from the Federal Reserve's holdings of agency securities into Treasury bills.\" • In a related action, the Board of Governors of the Federal Reserve System voted unanimously to approve a 1/4 percentage point increase in the primary credit rate to 4.0 percent, effective September 17, 2026. In taking this action, the Board approved requests to establish that rate submitted by the Board of Directors of the Federal Reserve Banks of Cleveland, Richmond, Atlanta, Chicago, Minneapolis, Kansas City, and Dallas. This information will be updated as appropriate to reflect decisions of the Federal Open Market Committee or the Board of Governors regarding details of the Federal Reserve's operational tools and approach used to implement monetary policy. More information regarding open market operations and reinvestments may be found on the Federal Reserve Bank of New York's website.",
+        "offset": 0,
+        "next_offset": null,
+        "content_length": 3445,
+        "provider": "tavily",
+        "cached": false,
+        "cost_micros": 2000
+      },
+      {
+        "source_id": "s_9902f603e8c11f38cf67f37dadb95c31",
+        "url": "https://federalreserve.gov/monetarypolicy/fomcminutes20260916.htm",
+        "title": "The Fed - Monetary Policy:",
+        "status": "ok",
+        "content": "### Minutes of the Federal Open Market Committee\n\n**September 15–16, 2026**\nA joint meeting of the Federal Open Market Committee and the Board of Governors of the Federal Reserve System was held in the offices of the Board of Governors on Tuesday, September 15, 2026, at 10:30 a.m. and continued on Wednesday, September 16, 2026, at 9:00 a.m.1\n\n**Developments in Financial Markets and Open Market Operations**\nThe manager started with an overview of developments in financial markets over the intermeeting period. Asset prices were affected by economic data that pointed to a resilient economy with persistent inflation, an escalation of geopolitical tensions that pushed up energy prices, and policy communications. The market-implied policy path, Treasury yields, near-term inflation compensation, and equity prices all increased, and the dollar depreciated.\n\nRegarding expectations for U.S. monetary policy, the manager noted that the market-implied path for monetary policy had risen notably over the intermeeting period and that both market prices and market outreach indicated that investors placed high odds on a 25 basis point increase in the target range for the federal funds rate at the September meeting. Responses to the Open Market Desk Survey of Market Expectations (Desk survey) also indicated that a considerable probability was placed on at least 25 basis points of policy firming by the end of the year. The shift in expectations was attributable in part to FOMC communications as well as to the incoming inflation data. The manager also observed that considerable uncertainty remained about the path of policy at longer horizons.\n\nThe manager turned next to the Treasury market. Nominal yields increased around 35 basis points across the 2- to 10-year segment of the yield curve. Part of the increase reflected the higher expected path of monetary policy and the strength of economic data. Market commentary pointed to geopolitical developments, uncertainty related to the U.S. Treasury's announcement and implementation of the buyback program, and competition for capital from heavy private debt issuance to finance the development of artificial intelligence (AI) infrastructure as also contributing to higher term premiums and Treasury yields.\n\nNear-term inflation compensation rose over the intermeeting period, largely reflecting movements in oil prices. Both market- and survey-based measures of longer-term inflation expectations remained stable at levels consistent with the Committee's 2 percent longer-run inflation objective.\n\nTurning to credit and equity markets, the manager observed that yield spreads on hyperscaler debt used to finance AI infrastructure remained wide, given the large volume of issuance and the relatively long duration of the securities being issued. On net, equity market prices moved up modestly over the intermeeting period, with companies that directly benefit from investment in AI infrastructure outperforming the rest of the market. The manager noted that the rise in equity prices this year was entirely attributable to strong actual and expected corporate earnings, while price-to-earnings multiples had declined.\n\nThe trade-weighted dollar depreciated against the currencies of major foreign economies, reflecting narrowing interest rate differentials and improving foreign growth. The joint U.S.–Japan intervention to support the yen in late July also directly contributed to dollar depreciation, given the yen's considerable weight in currency indexes. The manager noted that the Desk, acting purely as fiscal agent for the U.S. Treasury, intervened in the currency market using U.S. Treasury funds; the System Open Market Account portfolio was not involved.\n\n",
+        "offset": 0,
+        "next_offset": 3725,
+        "content_length": 36174,
+        "provider": "tavily",
+        "cached": false,
+        "cost_micros": 2000
+      }
+    ],
+    "usage": {
+      "cost_micros": 4000,
+      "latency_ms": 722
+    }
+  },
+  "use": null
+}

@@ -1,0 +1,473 @@
+{
+  "request_id": "01a2bdcf-43bb-73ac-85e3-6f58103466c9",
+  "as_of": "2026-04-15T00:00:00+00:00",
+  "candidates": [
+    {
+      "provider": "keenable",
+      "kind": "retrieval",
+      "status": "ok",
+      "citations": [
+        {
+          "url": "https://nodejs.org/en/blog/announcements/evolving-the-nodejs-release-schedule",
+          "title": "Node.js — Evolving the Node.js Release Schedule",
+          "snippet": "Evolving the Node.js Release Schedule Node.js Releasers Starting with 27.x, Node.js will move from two major releases per year to one. This post explains what’s changing, why, and what it means for users. For the full discussion and background, see nodejs/Release#1113. TL;DR: If you already only upgrade to LTS versions, little changes beyond version numbering. LTS support windows remain similar, and now every release becomes LTS.\n\nWhat’s Changing As of October 2026: One major release per year (April), with LTS promotion in October. Every release becomes LTS. No more odd/even distinction - Node.js 27 will become LTS. Alpha channel for early testing with semver-major changes allowed. Alpha versioning follows semver prerelease format (e.g., 27.0.0-alpha.1). Version numbers align with the calendar year of their initial Current release: 27.0.0 in 2027, 28.0.0 in 2028. Reduced Releasers’ burden. New Schedule Phase Duration Description Alpha 6 months Oct to Mar. Early testing, semver-major allowed  Current 6 months Apr to Oct. Stabilization  LTS 30 months Long-term support with security fixes  EOL Infinity The project no longer provides any support  Total support: 36 months from first Current release to End of Life (EOL).\n\nTimeline  Node.js 26 Schedule (existing model) Milestone Date 26.0.0 April 2026  Enters LTS October 2026  Maintenance October 2027  End of Life April 2029  Node.js 26 follows the existing schedule. This is the last release line under the current model.",
+          "published": null,
+          "date_evidence": "undated",
+          "saved_at": "2026-04-02T12:31:08+00:00"
+        },
+        {
+          "url": "https://github.com/nodejs/Release?tab=readme-ov-file",
+          "title": "GitHub - nodejs/Release: Node.js Release Working Group",
+          "snippet": "Release Working Group Release schedule Release Status Codename Initial Release Active LTS Start Maintenance Start End-of-life 20.x Maintenance LTS Iron 2023-04-18 2023-10-24 2024-10-22 2026-04-30  22.x Maintenance LTS Jod 2024-04-24 2024-10-29 2025-10-21 2027-04-30  24.x Active LTS Krypton 2025-05-06 2025-10-28 2026-10-20 2028-04-30  25.x Current  2025-10-15 - 2026-04-01 2026-06-01  Dates are subject to change.         The Release schedule is available also as a JSON file. Release Phases There are three phases that a Node.js release can be in: ‘Current’, ‘Active Long Term Support (LTS)’, and ‘Maintenance’. Odd-numbered release lines are not promoted to LTS - they will not go through the ‘Active LTS’ or ‘Maintenance’ phases.\n\nRelease Plan New semver-major releases of Node.js are branched from main every six months. New even-numbered versions are released in April and odd-numbered versions in October. In coordination with a new odd-numbered major release, the previous even-numbered major version will transition to Long Term Support. The transition to Long Term Support will happen in a semver-minor release and should happen after the new major version is released. Every even (LTS) major version will be actively maintained for 12 months from the date it enters LTS coverage. Following those 12 months of active support, the major version will transition into “maintenance” mode for 18 months. Prior to Node.js 12, the active period was 18 months and the maintenance period 12 months. See Releases Phases for details of which changes are expected to land during each release phase. The exact date that a release will be moved to LTS, moved between LTS modes, or deprecated will be chosen no later than the first day of the month it is to change.",
+          "published": null,
+          "date_evidence": "undated",
+          "saved_at": "2026-03-21T22:02:31+00:00"
+        },
+        {
+          "url": "https://javascriptweekly.com/link/181405/web",
+          "title": "Node.js — Evolving the Node.js Release Schedule",
+          "snippet": "Evolving the Node.js Release Schedule Node.js Releasers Starting with 27.x, Node.js will move from two major releases per year to one. This post explains what’s changing, why, and what it means for users. For the full discussion and background, see nodejs/Release#1113. TL;DR: If you already only upgrade to LTS versions, little changes beyond version numbering. LTS support windows remain similar, and now every release becomes LTS.\n\nWhat’s Changing As of October 2026: One major release per year (April), with LTS promotion in October. Every release becomes LTS. No more odd/even distinction - Node.js 27 will become LTS. Alpha channel for early testing with semver-major changes allowed. Version numbers align with the year of the first Current release and transition to LTS: 27.0.0 in 2027, 28.0.0 in 2028. Reduced Releasers’ burden. New Schedule Phase Duration Description Alpha 5 months Oct to Mar. Early testing, semver-major allowed  Current 6 months Apr to Oct. Stabilization  LTS 29 months Long-term support with security fixes  EOL Infinity The project no longer provides any support  Total support: 35 months from release to End of Life (EOL).\n\nTimeline  Node.js 26 Schedule (existing model) Milestone Date 26.0.0 April 2026  Enters LTS October 2026  Maintenance October 2027  End of Life April 2029  Node.js 26 follows the existing schedule. This is the last release line under the current model.",
+          "published": null,
+          "date_evidence": "undated",
+          "saved_at": "2026-03-06T00:14:02+00:00"
+        },
+        {
+          "url": "https://nodeweekly.com/link/181550/web",
+          "title": "Node.js — Evolving the Node.js Release Schedule",
+          "snippet": "Evolving the Node.js Release Schedule Node.js Releasers Starting with 27.x, Node.js will move from two major releases per year to one. This post explains what’s changing, why, and what it means for users.\n\nWhat’s Changing As of October 2026: One major release per year (April), with LTS promotion in October. Every release becomes LTS. No more odd/even distinction - Node.js 27 will become LTS. Alpha channel for early testing with semver-major changes allowed. Version numbers align with the year of the first Current release and transition to LTS: 27.0.0 in 2027, 28.0.0 in 2028. Reduced Releasers’ burden. New Schedule Phase Duration Description Alpha 5 months Oct to Mar. Early testing, semver-major allowed  Current 6 months Apr to Oct. Stabilization  LTS 29 months Long-term support with security fixes  EOL Infinity The project no longer provides any support  Total support: 35 months from release to End of Life (EOL).\n\nTimeline  Node.js 26 Schedule (existing model) Milestone Date 26.0.0 April 2026  Enters LTS October 2026  Maintenance October 2027  End of Life April 2029  Node.js 26 follows the existing schedule. This is the last release line under the current model.",
+          "published": null,
+          "date_evidence": "undated",
+          "saved_at": "2026-03-07T15:42:30+00:00"
+        },
+        {
+          "url": "https://github.com/nodejs/Release/blob/main/README.md",
+          "title": "Release/README.md at main · nodejs/Release",
+          "snippet": "Release Working Group Release schedule Release Status Codename Initial Release Active LTS Start Maintenance Start End-of-life 20.x Maintenance LTS Iron 2023-04-18 2023-10-24 2024-10-22 2026-04-30  22.x Maintenance LTS Jod 2024-04-24 2024-10-29 2025-10-21 2027-04-30  24.x Active LTS Krypton 2025-05-06 2025-10-28 2026-10-20 2028-04-30  25.x Current  2025-10-15 - 2026-04-01 2026-06-01  Dates are subject to change.         The Release schedule is available also as a JSON file. Release Phases There are three phases that a Node.js release can be in: ‘Current’, ‘Active Long Term Support (LTS)’, and ‘Maintenance’. Odd-numbered release lines are not promoted to LTS - they will not go through the ‘Active LTS’ or ‘Maintenance’ phases.\n\nRelease Plan New semver-major releases of Node.js are branched from main every six months. New even-numbered versions are released in April and odd-numbered versions in October. In coordination with a new odd-numbered major release, the previous even-numbered major version will transition to Long Term Support. The transition to Long Term Support will happen in a semver-minor release and should happen after the new major version is released. Every even (LTS) major version will be actively maintained for 12 months from the date it enters LTS coverage. Following those 12 months of active support, the major version will transition into “maintenance” mode for 18 months.",
+          "published": null,
+          "date_evidence": "undated",
+          "saved_at": "2026-03-28T23:58:23+00:00"
+        }
+      ],
+      "answer": null
+    }
+  ],
+  "merged": [
+    {
+      "url": "https://nodejs.org/en/blog/announcements/evolving-the-nodejs-release-schedule",
+      "title": "Node.js — Evolving the Node.js Release Schedule",
+      "snippet": "Evolving the Node.js Release Schedule Node.js Releasers Starting with 27.x, Node.js will move from two major releases per year to one. This post explains what’s changing, why, and what it means for users. For the full discussion and background, see nodejs/Release#1113. TL;DR: If you already only upgrade to LTS versions, little changes beyond version numbering. LTS support windows remain similar, and now every release becomes LTS.\n\nWhat’s Changing As of October 2026: One major release per year (April), with LTS promotion in October. Every release becomes LTS. No more odd/even distinction - Node.js 27 will become LTS. Alpha channel for early testing with semver-major changes allowed. Alpha versioning follows semver prerelease format (e.g., 27.0.0-alpha.1). Version numbers align with the calendar year of their initial Current release: 27.0.0 in 2027, 28.0.0 in 2028. Reduced Releasers’ burden. New Schedule Phase Duration Description Alpha 6 months Oct to Mar. Early testing, semver-major allowed  Current 6 months Apr to Oct. Stabilization  LTS 30 months Long-term support with security fixes  EOL Infinity The project no longer provides any support  Total support: 36 months from first Cu…",
+      "published": null,
+      "date_evidence": "undated",
+      "canonical_url": "https://nodejs.org/en/blog/announcements/evolving-the-nodejs-release-schedule",
+      "source_id": "s_951de23e1a9df2bdbc8f42bdffad318d",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 1,
+          "form": null
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/nodejs/Release?tab=readme-ov-file",
+      "title": "GitHub - nodejs/Release: Node.js Release Working Group",
+      "snippet": "Release Working Group Release schedule Release Status Codename Initial Release Active LTS Start Maintenance Start End-of-life 20.x Maintenance LTS Iron 2023-04-18 2023-10-24 2024-10-22 2026-04-30  22.x Maintenance LTS Jod 2024-04-24 2024-10-29 2025-10-21 2027-04-30  24.x Active LTS Krypton 2025-05-06 2025-10-28 2026-10-20 2028-04-30  25.x Current  2025-10-15 - 2026-04-01 2026-06-01  Dates are subject to change.         The Release schedule is available also as a JSON file. Release Phases There are three phases that a Node.js release can be in: ‘Current’, ‘Active Long Term Support (LTS)’, and ‘Maintenance’. Odd-numbered release lines are not promoted to LTS - they will not go through the ‘Active LTS’ or ‘Maintenance’ phases.\n\nRelease Plan New semver-major releases of Node.js are branched from main every six months. New even-numbered versions are released in April and odd-numbered versions in October. In coordination with a new odd-numbered major release, the previous even-numbered major version will transition to Long Term Support. The transition to Long Term Support will happen in a semver-minor release and should happen after the new major version is released. Every even (LTS) ma…",
+      "published": null,
+      "date_evidence": "undated",
+      "canonical_url": "https://github.com/nodejs/Release?tab=readme-ov-file",
+      "source_id": "s_50cb6a29b304d24c89782d8a04f5bc55",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 2,
+          "form": null
+        }
+      ]
+    },
+    {
+      "url": "https://javascriptweekly.com/link/181405/web",
+      "title": "Node.js — Evolving the Node.js Release Schedule",
+      "snippet": "Evolving the Node.js Release Schedule Node.js Releasers Starting with 27.x, Node.js will move from two major releases per year to one. This post explains what’s changing, why, and what it means for users. For the full discussion and background, see nodejs/Release#1113. TL;DR: If you already only upgrade to LTS versions, little changes beyond version numbering. LTS support windows remain similar, and now every release becomes LTS.\n\nWhat’s Changing As of October 2026: One major release per year (April), with LTS promotion in October. Every release becomes LTS. No more odd/even distinction - Node.js 27 will become LTS. Alpha channel for early testing with semver-major changes allowed. Version numbers align with the year of the first Current release and transition to LTS: 27.0.0 in 2027, 28.0.0 in 2028. Reduced Releasers’ burden. New Schedule Phase Duration Description Alpha 5 months Oct to Mar. Early testing, semver-major allowed  Current 6 months Apr to Oct. Stabilization  LTS 29 months Long-term support with security fixes  EOL Infinity The project no longer provides any support  Total support: 35 months from release to End of Life (EOL).\n\nTimeline  Node.js 26 Schedule (existing mo…",
+      "published": null,
+      "date_evidence": "undated",
+      "canonical_url": "https://javascriptweekly.com/link/181405/web",
+      "source_id": "s_6c4d2821a6883703e7bb777e2aa0c824",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 3,
+          "form": null
+        }
+      ]
+    },
+    {
+      "url": "https://nodeweekly.com/link/181550/web",
+      "title": "Node.js — Evolving the Node.js Release Schedule",
+      "snippet": "Evolving the Node.js Release Schedule Node.js Releasers Starting with 27.x, Node.js will move from two major releases per year to one. This post explains what’s changing, why, and what it means for users.\n\nWhat’s Changing As of October 2026: One major release per year (April), with LTS promotion in October. Every release becomes LTS. No more odd/even distinction - Node.js 27 will become LTS. Alpha channel for early testing with semver-major changes allowed. Version numbers align with the year of the first Current release and transition to LTS: 27.0.0 in 2027, 28.0.0 in 2028. Reduced Releasers’ burden. New Schedule Phase Duration Description Alpha 5 months Oct to Mar. Early testing, semver-major allowed  Current 6 months Apr to Oct. Stabilization  LTS 29 months Long-term support with security fixes  EOL Infinity The project no longer provides any support  Total support: 35 months from release to End of Life (EOL).\n\nTimeline  Node.js 26 Schedule (existing model) Milestone Date 26.0.0 April 2026  Enters LTS October 2026  Maintenance October 2027  End of Life April 2029  Node.js 26 follows the existing schedule. This is the last release line under the current model.",
+      "published": null,
+      "date_evidence": "undated",
+      "canonical_url": "https://nodeweekly.com/link/181550/web",
+      "source_id": "s_ae27e2de1a103eb961a2f54984242e2f",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 4,
+          "form": null
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/nodejs/Release/blob/main/README.md",
+      "title": "Release/README.md at main · nodejs/Release",
+      "snippet": "Release Working Group Release schedule Release Status Codename Initial Release Active LTS Start Maintenance Start End-of-life 20.x Maintenance LTS Iron 2023-04-18 2023-10-24 2024-10-22 2026-04-30  22.x Maintenance LTS Jod 2024-04-24 2024-10-29 2025-10-21 2027-04-30  24.x Active LTS Krypton 2025-05-06 2025-10-28 2026-10-20 2028-04-30  25.x Current  2025-10-15 - 2026-04-01 2026-06-01  Dates are subject to change.         The Release schedule is available also as a JSON file. Release Phases There are three phases that a Node.js release can be in: ‘Current’, ‘Active Long Term Support (LTS)’, and ‘Maintenance’. Odd-numbered release lines are not promoted to LTS - they will not go through the ‘Active LTS’ or ‘Maintenance’ phases.\n\nRelease Plan New semver-major releases of Node.js are branched from main every six months. New even-numbered versions are released in April and odd-numbered versions in October. In coordination with a new odd-numbered major release, the previous even-numbered major version will transition to Long Term Support. The transition to Long Term Support will happen in a semver-minor release and should happen after the new major version is released. Every even (LTS) ma…",
+      "published": null,
+      "date_evidence": "undated",
+      "canonical_url": "https://github.com/nodejs/Release/blob/main/README.md",
+      "source_id": "s_f662a02795122f554d96b23fafb27306",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 5,
+          "form": null
+        }
+      ]
+    }
+  ],
+  "filters_applied": {
+    "cutoff": "2026-04-15T00:00:00+00:00",
+    "source": "key",
+    "dropped": 0,
+    "dropped_undated": null,
+    "published_before": 0,
+    "same_day": 0,
+    "undated": 5
+  },
+  "usage": {
+    "cost_micros": 4000,
+    "cache_hit": false,
+    "latency_ms": 1202
+  },
+  "raw": {
+    "request_id": "01a2bdcf-43bb-73ac-85e3-6f58103466c9",
+    "query": "Node.js 26 release schedule LTS date 2026",
+    "chosen": 0,
+    "candidates": [
+      {
+        "provider": "keenable",
+        "model": "time-machine",
+        "kind": "retrieval",
+        "tier": "extended",
+        "route": "keenable-time-machine",
+        "saved_basis": "capture",
+        "saved_precision": "second",
+        "citations": [
+          {
+            "url": "https://nodejs.org/en/blog/announcements/evolving-the-nodejs-release-schedule",
+            "domain": "nodejs.org",
+            "title": "Node.js — Evolving the Node.js Release Schedule",
+            "snippet": "Evolving the Node.js Release Schedule Node.js Releasers Starting with 27.x, Node.js will move from two major releases per year to one. This post explains what’s changing, why, and what it means for users. For the full discussion and background, see nodejs/Release#1113. TL;DR: If you already only upgrade to LTS versions, little changes beyond version numbering. LTS support windows remain similar, and now every release becomes LTS.\n\nWhat’s Changing As of October 2026: One major release per year (April), with LTS promotion in October. Every release becomes LTS. No more odd/even distinction - Node.js 27 will become LTS. Alpha channel for early testing with semver-major changes allowed. Alpha versioning follows semver prerelease format (e.g., 27.0.0-alpha.1). Version numbers align with the calendar year of their initial Current release: 27.0.0 in 2027, 28.0.0 in 2028. Reduced Releasers’ burden. New Schedule Phase Duration Description Alpha 6 months Oct to Mar. Early testing, semver-major allowed  Current 6 months Apr to Oct. Stabilization  LTS 30 months Long-term support with security fixes  EOL Infinity The project no longer provides any support  Total support: 36 months from first Current release to End of Life (EOL).\n\nTimeline  Node.js 26 Schedule (existing model) Milestone Date 26.0.0 April 2026  Enters LTS October 2026  Maintenance October 2027  End of Life April 2029  Node.js 26 follows the existing schedule. This is the last release line under the current model.",
+            "rank": 1,
+            "date_evidence": "undated",
+            "saved_at": "2026-04-02T12:31:08Z"
+          },
+          {
+            "url": "https://github.com/nodejs/Release?tab=readme-ov-file",
+            "domain": "github.com",
+            "title": "GitHub - nodejs/Release: Node.js Release Working Group",
+            "snippet": "Release Working Group Release schedule Release Status Codename Initial Release Active LTS Start Maintenance Start End-of-life 20.x Maintenance LTS Iron 2023-04-18 2023-10-24 2024-10-22 2026-04-30  22.x Maintenance LTS Jod 2024-04-24 2024-10-29 2025-10-21 2027-04-30  24.x Active LTS Krypton 2025-05-06 2025-10-28 2026-10-20 2028-04-30  25.x Current  2025-10-15 - 2026-04-01 2026-06-01  Dates are subject to change.         The Release schedule is available also as a JSON file. Release Phases There are three phases that a Node.js release can be in: ‘Current’, ‘Active Long Term Support (LTS)’, and ‘Maintenance’. Odd-numbered release lines are not promoted to LTS - they will not go through the ‘Active LTS’ or ‘Maintenance’ phases.\n\nRelease Plan New semver-major releases of Node.js are branched from main every six months. New even-numbered versions are released in April and odd-numbered versions in October. In coordination with a new odd-numbered major release, the previous even-numbered major version will transition to Long Term Support. The transition to Long Term Support will happen in a semver-minor release and should happen after the new major version is released. Every even (LTS) major version will be actively maintained for 12 months from the date it enters LTS coverage. Following those 12 months of active support, the major version will transition into “maintenance” mode for 18 months. Prior to Node.js 12, the active period was 18 months and the maintenance period 12 months. See Releases Phases for details of which changes are expected to land during each release phase. The exact date that a release will be moved to LTS, moved between LTS modes, or deprecated will be chosen no later than the first day of the month it is to change.",
+            "rank": 2,
+            "date_evidence": "undated",
+            "saved_at": "2026-03-21T22:02:31Z"
+          },
+          {
+            "url": "https://javascriptweekly.com/link/181405/web",
+            "domain": "javascriptweekly.com",
+            "title": "Node.js — Evolving the Node.js Release Schedule",
+            "snippet": "Evolving the Node.js Release Schedule Node.js Releasers Starting with 27.x, Node.js will move from two major releases per year to one. This post explains what’s changing, why, and what it means for users. For the full discussion and background, see nodejs/Release#1113. TL;DR: If you already only upgrade to LTS versions, little changes beyond version numbering. LTS support windows remain similar, and now every release becomes LTS.\n\nWhat’s Changing As of October 2026: One major release per year (April), with LTS promotion in October. Every release becomes LTS. No more odd/even distinction - Node.js 27 will become LTS. Alpha channel for early testing with semver-major changes allowed. Version numbers align with the year of the first Current release and transition to LTS: 27.0.0 in 2027, 28.0.0 in 2028. Reduced Releasers’ burden. New Schedule Phase Duration Description Alpha 5 months Oct to Mar. Early testing, semver-major allowed  Current 6 months Apr to Oct. Stabilization  LTS 29 months Long-term support with security fixes  EOL Infinity The project no longer provides any support  Total support: 35 months from release to End of Life (EOL).\n\nTimeline  Node.js 26 Schedule (existing model) Milestone Date 26.0.0 April 2026  Enters LTS October 2026  Maintenance October 2027  End of Life April 2029  Node.js 26 follows the existing schedule. This is the last release line under the current model.",
+            "rank": 3,
+            "date_evidence": "undated",
+            "saved_at": "2026-03-06T00:14:02Z"
+          },
+          {
+            "url": "https://nodeweekly.com/link/181550/web",
+            "domain": "nodeweekly.com",
+            "title": "Node.js — Evolving the Node.js Release Schedule",
+            "snippet": "Evolving the Node.js Release Schedule Node.js Releasers Starting with 27.x, Node.js will move from two major releases per year to one. This post explains what’s changing, why, and what it means for users.\n\nWhat’s Changing As of October 2026: One major release per year (April), with LTS promotion in October. Every release becomes LTS. No more odd/even distinction - Node.js 27 will become LTS. Alpha channel for early testing with semver-major changes allowed. Version numbers align with the year of the first Current release and transition to LTS: 27.0.0 in 2027, 28.0.0 in 2028. Reduced Releasers’ burden. New Schedule Phase Duration Description Alpha 5 months Oct to Mar. Early testing, semver-major allowed  Current 6 months Apr to Oct. Stabilization  LTS 29 months Long-term support with security fixes  EOL Infinity The project no longer provides any support  Total support: 35 months from release to End of Life (EOL).\n\nTimeline  Node.js 26 Schedule (existing model) Milestone Date 26.0.0 April 2026  Enters LTS October 2026  Maintenance October 2027  End of Life April 2029  Node.js 26 follows the existing schedule. This is the last release line under the current model.",
+            "rank": 4,
+            "date_evidence": "undated",
+            "saved_at": "2026-03-07T15:42:30Z"
+          },
+          {
+            "url": "https://github.com/nodejs/Release/blob/main/README.md",
+            "domain": "github.com",
+            "title": "Release/README.md at main · nodejs/Release",
+            "snippet": "Release Working Group Release schedule Release Status Codename Initial Release Active LTS Start Maintenance Start End-of-life 20.x Maintenance LTS Iron 2023-04-18 2023-10-24 2024-10-22 2026-04-30  22.x Maintenance LTS Jod 2024-04-24 2024-10-29 2025-10-21 2027-04-30  24.x Active LTS Krypton 2025-05-06 2025-10-28 2026-10-20 2028-04-30  25.x Current  2025-10-15 - 2026-04-01 2026-06-01  Dates are subject to change.         The Release schedule is available also as a JSON file. Release Phases There are three phases that a Node.js release can be in: ‘Current’, ‘Active Long Term Support (LTS)’, and ‘Maintenance’. Odd-numbered release lines are not promoted to LTS - they will not go through the ‘Active LTS’ or ‘Maintenance’ phases.\n\nRelease Plan New semver-major releases of Node.js are branched from main every six months. New even-numbered versions are released in April and odd-numbered versions in October. In coordination with a new odd-numbered major release, the previous even-numbered major version will transition to Long Term Support. The transition to Long Term Support will happen in a semver-minor release and should happen after the new major version is released. Every even (LTS) major version will be actively maintained for 12 months from the date it enters LTS coverage. Following those 12 months of active support, the major version will transition into “maintenance” mode for 18 months.",
+            "rank": 5,
+            "date_evidence": "undated",
+            "saved_at": "2026-03-28T23:58:23Z"
+          }
+        ],
+        "usage": {
+          "search_calls": 1
+        },
+        "cost_micros": 4000,
+        "cost_source": "modeled",
+        "latency": {
+          "ttfb_ms": 1198,
+          "total_ms": 1199
+        },
+        "status": "ok"
+      }
+    ],
+    "signals": {
+      "referee": [
+        {
+          "provider": "keenable",
+          "status": "ok",
+          "has_answer": false,
+          "is_refusal": false,
+          "answer_words": 0,
+          "citation_count": 5,
+          "distinct_domains": 4,
+          "citation_density": 0,
+          "dead_citations": 0,
+          "unknown_citations": 5,
+          "recency_ok": true,
+          "dated_citations": 0,
+          "latency_ms": 1199,
+          "cost_micros": 4000,
+          "score": 0.8333333333333334
+        }
+      ],
+      "consensus": {
+        "per_candidate": [
+          {
+            "provider": "keenable",
+            "overlap": 0,
+            "coverage": 1,
+            "corroborated_citations": 0,
+            "orphan_citations": 5,
+            "outlier": false
+          }
+        ],
+        "union_domains": 4,
+        "shared_domains": 0,
+        "agreement_ratio": 0,
+        "contested": false
+      },
+      "ranking": [
+        {
+          "index": 0,
+          "provider": "keenable",
+          "score": 2.444444444444444,
+          "base_score": 2.444444444444444
+        }
+      ]
+    },
+    "decision": {
+      "mode": "rank",
+      "tier": "balanced",
+      "provider_set": "keenable",
+      "providers": [
+        "keenable"
+      ],
+      "propensity": 1,
+      "router_version": "none",
+      "ranker_version": "fallback-heuristic-v1",
+      "requested": true,
+      "build": {
+        "version": "28897de",
+        "config_hash": "d90ae7bb2dff"
+      },
+      "rank": {
+        "mode": "auto",
+        "status": "off",
+        "latency_ms": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_micros": 0,
+        "used_objective": false,
+        "pages_ranked": 0,
+        "seed": 0,
+        "pool_pages": 5,
+        "protected_pages": 0,
+        "ids_dropped": 0,
+        "exclusive_pages": 5,
+        "top3_shared": {
+          "keenable": 0
+        }
+      }
+    },
+    "usage": {
+      "cost_micros": 4000,
+      "latency_ms": 1202,
+      "cache_hit": false,
+      "deadline_hit": false,
+      "byok": false,
+      "rank_cost_micros": 0
+    },
+    "merged": [
+      {
+        "result_id": "r_e5f73dcdf0340fd86ff749dc72ef7782",
+        "source_id": "s_951de23e1a9df2bdbc8f42bdffad318d",
+        "url": "https://nodejs.org/en/blog/announcements/evolving-the-nodejs-release-schedule",
+        "canonical_url": "https://nodejs.org/en/blog/announcements/evolving-the-nodejs-release-schedule",
+        "domain": "nodejs.org",
+        "title": "Node.js — Evolving the Node.js Release Schedule",
+        "excerpt": "Evolving the Node.js Release Schedule Node.js Releasers Starting with 27.x, Node.js will move from two major releases per year to one. This post explains what’s changing, why, and what it means for users. For the full discussion and background, see nodejs/Release#1113. TL;DR: If you already only upgrade to LTS versions, little changes beyond version numbering. LTS support windows remain similar, and now every release becomes LTS.\n\nWhat’s Changing As of October 2026: One major release per year (April), with LTS promotion in October. Every release becomes LTS. No more odd/even distinction - Node.js 27 will become LTS. Alpha channel for early testing with semver-major changes allowed. Alpha versioning follows semver prerelease format (e.g., 27.0.0-alpha.1). Version numbers align with the calendar year of their initial Current release: 27.0.0 in 2027, 28.0.0 in 2028. Reduced Releasers’ burden. New Schedule Phase Duration Description Alpha 6 months Oct to Mar. Early testing, semver-major allowed  Current 6 months Apr to Oct. Stabilization  LTS 30 months Long-term support with security fixes  EOL Infinity The project no longer provides any support  Total support: 36 months from first Cu…",
+        "excerpts": [
+          "Evolving the Node.js Release Schedule Node.js Releasers Starting with 27.x, Node.js will move from two major releases per year to one. This post explains what’s changing, why, and what it means for users. For the full discussion and background, see nodejs/Release#1113. TL;DR: If you already only upgrade to LTS versions, little changes beyond version numbering. LTS support windows remain similar, and now every release becomes LTS.\n\nWhat’s Changing As of October 2026: One major release per year (April), with LTS promotion in October. Every release becomes LTS. No more odd/even distinction - Node.js 27 will become LTS. Alpha channel for early testing with semver-major changes allowed. Alpha versioning follows semver prerelease format (e.g., 27.0.0-alpha.1). Version numbers align with the calendar year of their initial Current release: 27.0.0 in 2027, 28.0.0 in 2028. Reduced Releasers’ burden. New Schedule Phase Duration Description Alpha 6 months Oct to Mar. Early testing, semver-major allowed  Current 6 months Apr to Oct. Stabilization  LTS 30 months Long-term support with security fixes  EOL Infinity The project no longer provides any support  Total support: 36 months from first Cu…"
+        ],
+        "date_evidence": "undated",
+        "best_rank": 1,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 1
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.5
+      },
+      {
+        "result_id": "r_2f7f8de95dd4dd76063762f845b839a8",
+        "source_id": "s_50cb6a29b304d24c89782d8a04f5bc55",
+        "url": "https://github.com/nodejs/Release?tab=readme-ov-file",
+        "canonical_url": "https://github.com/nodejs/Release?tab=readme-ov-file",
+        "domain": "github.com",
+        "title": "GitHub - nodejs/Release: Node.js Release Working Group",
+        "excerpt": "Release Working Group Release schedule Release Status Codename Initial Release Active LTS Start Maintenance Start End-of-life 20.x Maintenance LTS Iron 2023-04-18 2023-10-24 2024-10-22 2026-04-30  22.x Maintenance LTS Jod 2024-04-24 2024-10-29 2025-10-21 2027-04-30  24.x Active LTS Krypton 2025-05-06 2025-10-28 2026-10-20 2028-04-30  25.x Current  2025-10-15 - 2026-04-01 2026-06-01  Dates are subject to change.         The Release schedule is available also as a JSON file. Release Phases There are three phases that a Node.js release can be in: ‘Current’, ‘Active Long Term Support (LTS)’, and ‘Maintenance’. Odd-numbered release lines are not promoted to LTS - they will not go through the ‘Active LTS’ or ‘Maintenance’ phases.\n\nRelease Plan New semver-major releases of Node.js are branched from main every six months. New even-numbered versions are released in April and odd-numbered versions in October. In coordination with a new odd-numbered major release, the previous even-numbered major version will transition to Long Term Support. The transition to Long Term Support will happen in a semver-minor release and should happen after the new major version is released. Every even (LTS) ma…",
+        "excerpts": [
+          "Release Working Group Release schedule Release Status Codename Initial Release Active LTS Start Maintenance Start End-of-life 20.x Maintenance LTS Iron 2023-04-18 2023-10-24 2024-10-22 2026-04-30  22.x Maintenance LTS Jod 2024-04-24 2024-10-29 2025-10-21 2027-04-30  24.x Active LTS Krypton 2025-05-06 2025-10-28 2026-10-20 2028-04-30  25.x Current  2025-10-15 - 2026-04-01 2026-06-01  Dates are subject to change.         The Release schedule is available also as a JSON file. Release Phases There are three phases that a Node.js release can be in: ‘Current’, ‘Active Long Term Support (LTS)’, and ‘Maintenance’. Odd-numbered release lines are not promoted to LTS - they will not go through the ‘Active LTS’ or ‘Maintenance’ phases.\n\nRelease Plan New semver-major releases of Node.js are branched from main every six months. New even-numbered versions are released in April and odd-numbered versions in October. In coordination with a new odd-numbered major release, the previous even-numbered major version will transition to Long Term Support. The transition to Long Term Support will happen in a semver-minor release and should happen after the new major version is released. Every even (LTS) ma…"
+        ],
+        "date_evidence": "undated",
+        "best_rank": 2,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 2
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.333333333333334
+      },
+      {
+        "result_id": "r_6e43cc9a243ac6299a86437467bb65d0",
+        "source_id": "s_6c4d2821a6883703e7bb777e2aa0c824",
+        "url": "https://javascriptweekly.com/link/181405/web",
+        "canonical_url": "https://javascriptweekly.com/link/181405/web",
+        "domain": "javascriptweekly.com",
+        "title": "Node.js — Evolving the Node.js Release Schedule",
+        "excerpt": "Evolving the Node.js Release Schedule Node.js Releasers Starting with 27.x, Node.js will move from two major releases per year to one. This post explains what’s changing, why, and what it means for users. For the full discussion and background, see nodejs/Release#1113. TL;DR: If you already only upgrade to LTS versions, little changes beyond version numbering. LTS support windows remain similar, and now every release becomes LTS.\n\nWhat’s Changing As of October 2026: One major release per year (April), with LTS promotion in October. Every release becomes LTS. No more odd/even distinction - Node.js 27 will become LTS. Alpha channel for early testing with semver-major changes allowed. Version numbers align with the year of the first Current release and transition to LTS: 27.0.0 in 2027, 28.0.0 in 2028. Reduced Releasers’ burden. New Schedule Phase Duration Description Alpha 5 months Oct to Mar. Early testing, semver-major allowed  Current 6 months Apr to Oct. Stabilization  LTS 29 months Long-term support with security fixes  EOL Infinity The project no longer provides any support  Total support: 35 months from release to End of Life (EOL).\n\nTimeline  Node.js 26 Schedule (existing mo…",
+        "excerpts": [
+          "Evolving the Node.js Release Schedule Node.js Releasers Starting with 27.x, Node.js will move from two major releases per year to one. This post explains what’s changing, why, and what it means for users. For the full discussion and background, see nodejs/Release#1113. TL;DR: If you already only upgrade to LTS versions, little changes beyond version numbering. LTS support windows remain similar, and now every release becomes LTS.\n\nWhat’s Changing As of October 2026: One major release per year (April), with LTS promotion in October. Every release becomes LTS. No more odd/even distinction - Node.js 27 will become LTS. Alpha channel for early testing with semver-major changes allowed. Version numbers align with the year of the first Current release and transition to LTS: 27.0.0 in 2027, 28.0.0 in 2028. Reduced Releasers’ burden. New Schedule Phase Duration Description Alpha 5 months Oct to Mar. Early testing, semver-major allowed  Current 6 months Apr to Oct. Stabilization  LTS 29 months Long-term support with security fixes  EOL Infinity The project no longer provides any support  Total support: 35 months from release to End of Life (EOL).\n\nTimeline  Node.js 26 Schedule (existing mo…"
+        ],
+        "date_evidence": "undated",
+        "best_rank": 3,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 3
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.25
+      },
+      {
+        "result_id": "r_d452a98e71cc1f3daad961d02f74e6ac",
+        "source_id": "s_ae27e2de1a103eb961a2f54984242e2f",
+        "url": "https://nodeweekly.com/link/181550/web",
+        "canonical_url": "https://nodeweekly.com/link/181550/web",
+        "domain": "nodeweekly.com",
+        "title": "Node.js — Evolving the Node.js Release Schedule",
+        "excerpt": "Evolving the Node.js Release Schedule Node.js Releasers Starting with 27.x, Node.js will move from two major releases per year to one. This post explains what’s changing, why, and what it means for users.\n\nWhat’s Changing As of October 2026: One major release per year (April), with LTS promotion in October. Every release becomes LTS. No more odd/even distinction - Node.js 27 will become LTS. Alpha channel for early testing with semver-major changes allowed. Version numbers align with the year of the first Current release and transition to LTS: 27.0.0 in 2027, 28.0.0 in 2028. Reduced Releasers’ burden. New Schedule Phase Duration Description Alpha 5 months Oct to Mar. Early testing, semver-major allowed  Current 6 months Apr to Oct. Stabilization  LTS 29 months Long-term support with security fixes  EOL Infinity The project no longer provides any support  Total support: 35 months from release to End of Life (EOL).\n\nTimeline  Node.js 26 Schedule (existing model) Milestone Date 26.0.0 April 2026  Enters LTS October 2026  Maintenance October 2027  End of Life April 2029  Node.js 26 follows the existing schedule. This is the last release line under the current model.",
+        "excerpts": [
+          "Evolving the Node.js Release Schedule Node.js Releasers Starting with 27.x, Node.js will move from two major releases per year to one. This post explains what’s changing, why, and what it means for users.\n\nWhat’s Changing As of October 2026: One major release per year (April), with LTS promotion in October. Every release becomes LTS. No more odd/even distinction - Node.js 27 will become LTS. Alpha channel for early testing with semver-major changes allowed. Version numbers align with the year of the first Current release and transition to LTS: 27.0.0 in 2027, 28.0.0 in 2028. Reduced Releasers’ burden. New Schedule Phase Duration Description Alpha 5 months Oct to Mar. Early testing, semver-major allowed  Current 6 months Apr to Oct. Stabilization  LTS 29 months Long-term support with security fixes  EOL Infinity The project no longer provides any support  Total support: 35 months from release to End of Life (EOL).\n\nTimeline  Node.js 26 Schedule (existing model) Milestone Date 26.0.0 April 2026  Enters LTS October 2026  Maintenance October 2027  End of Life April 2029  Node.js 26 follows the existing schedule. This is the last release line under the current model."
+        ],
+        "date_evidence": "undated",
+        "best_rank": 4,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 4
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.2
+      },
+      {
+        "result_id": "r_5af89814cc722299c250f54f55b11098",
+        "source_id": "s_f662a02795122f554d96b23fafb27306",
+        "url": "https://github.com/nodejs/Release/blob/main/README.md",
+        "canonical_url": "https://github.com/nodejs/Release/blob/main/README.md",
+        "domain": "github.com",
+        "title": "Release/README.md at main · nodejs/Release",
+        "excerpt": "Release Working Group Release schedule Release Status Codename Initial Release Active LTS Start Maintenance Start End-of-life 20.x Maintenance LTS Iron 2023-04-18 2023-10-24 2024-10-22 2026-04-30  22.x Maintenance LTS Jod 2024-04-24 2024-10-29 2025-10-21 2027-04-30  24.x Active LTS Krypton 2025-05-06 2025-10-28 2026-10-20 2028-04-30  25.x Current  2025-10-15 - 2026-04-01 2026-06-01  Dates are subject to change.         The Release schedule is available also as a JSON file. Release Phases There are three phases that a Node.js release can be in: ‘Current’, ‘Active Long Term Support (LTS)’, and ‘Maintenance’. Odd-numbered release lines are not promoted to LTS - they will not go through the ‘Active LTS’ or ‘Maintenance’ phases.\n\nRelease Plan New semver-major releases of Node.js are branched from main every six months. New even-numbered versions are released in April and odd-numbered versions in October. In coordination with a new odd-numbered major release, the previous even-numbered major version will transition to Long Term Support. The transition to Long Term Support will happen in a semver-minor release and should happen after the new major version is released. Every even (LTS) ma…",
+        "excerpts": [
+          "Release Working Group Release schedule Release Status Codename Initial Release Active LTS Start Maintenance Start End-of-life 20.x Maintenance LTS Iron 2023-04-18 2023-10-24 2024-10-22 2026-04-30  22.x Maintenance LTS Jod 2024-04-24 2024-10-29 2025-10-21 2027-04-30  24.x Active LTS Krypton 2025-05-06 2025-10-28 2026-10-20 2028-04-30  25.x Current  2025-10-15 - 2026-04-01 2026-06-01  Dates are subject to change.         The Release schedule is available also as a JSON file. Release Phases There are three phases that a Node.js release can be in: ‘Current’, ‘Active Long Term Support (LTS)’, and ‘Maintenance’. Odd-numbered release lines are not promoted to LTS - they will not go through the ‘Active LTS’ or ‘Maintenance’ phases.\n\nRelease Plan New semver-major releases of Node.js are branched from main every six months. New even-numbered versions are released in April and odd-numbered versions in October. In coordination with a new odd-numbered major release, the previous even-numbered major version will transition to Long Term Support. The transition to Long Term Support will happen in a semver-minor release and should happen after the new major version is released. Every even (LTS) ma…"
+        ],
+        "date_evidence": "undated",
+        "best_rank": 5,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 5
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.166666666666666
+      }
+    ],
+    "indexes": {
+      "selected": 1,
+      "ok": 1,
+      "pending": 0,
+      "by_provider": [
+        {
+          "provider": "keenable",
+          "status": "ok",
+          "results": 5,
+          "latency_ms": 1199
+        }
+      ]
+    },
+    "coverage": {
+      "pages": 5,
+      "exclusive": 5,
+      "corroborated": 0,
+      "by_group": {
+        "keenable": 5
+      },
+      "exclusive_by_group": {
+        "keenable": 5
+      },
+      "groups": 1
+    },
+    "merged_limit": 12,
+    "merged_total": 5,
+    "filters_applied": {
+      "as_of": {
+        "cutoff": "2026-04-15T00:00:00Z",
+        "dropped": 0,
+        "published_before": 0,
+        "same_day": 0,
+        "undated": 5,
+        "saved_after": 0,
+        "source": "key"
+      }
+    },
+    "as_of": "2026-04-15T00:00:00Z",
+    "use": "training"
+  },
+  "use": "training"
+}

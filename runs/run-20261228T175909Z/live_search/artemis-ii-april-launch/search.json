@@ -1,0 +1,445 @@
+{
+  "request_id": "01a2bdd0-3c0c-75e2-ab1b-707b3c90e050",
+  "as_of": null,
+  "candidates": [
+    {
+      "provider": "keenable",
+      "kind": "retrieval",
+      "status": "ok",
+      "citations": [
+        {
+          "url": "https://theguardian.com/science/2026/mar/13/nasa-artemis-ii-moon-mission-launch-april",
+          "title": "Nasa ‘on track’ for Artemis II moon mission launch as soon as 1 April",
+          "snippet": "# Nasa ‘on track’ for Artemis II moon mission launch as soon as 1 April\nThis article is more than 9 months old\nUS space agency says it is working towards new date after February launch delayed by technical difficulties\nNasa has said the long-delayed launch of [Artemis II](https://www.theguardian.com/science/artemis-ii), the first crewed flyby mission to the moon in more than 50 years, could happen as soon as 1 April.\n“We are on track for a launch as early as April 1, and we are working toward that date,” Lori Glaze, a senior Nasa official, told a press conference on Thursday. Technical difficulties [delayed a launch](https://www.theguardian.com/us-news/2026/feb/21/nasa-artemis-ii-rocket-launch) originally expected in February.\n\nThe first launch window would be Wednesday 1 April at 6.24pm (22.24 GMT), with several others available in the following days.",
+          "published": "2026-03-13T08:03:27+00:00",
+          "date_evidence": null,
+          "saved_at": null
+        },
+        {
+          "url": "https://edition.cnn.com/2026/03/12/science/nasa-artemis-2-launch-date-risk-assessment",
+          "title": "NASA sets launch date for historic moon mission after meeting to review risks to crew",
+          "snippet": "# Unanimous vote in risk assessment clears way for 4 astronauts to launch on moon mission\nNASA has finished a crucial risk assessment ahead of its upcoming lunar flyby mission, and during a news conference Thursday, the agency revealed a new target launch date and discussed how officials evaluated the dangers the mission’s four-person crew will face.\nThe agency is now aiming to launch the historic mission, called Artemis II, on April 1 as soon as 6:24 p.m. ET. In the event of a delay, there are six additional windows for lift off next month on April 2, 3, 4, 5, 6 and 30.",
+          "published": "2026-03-13T00:34:05+00:00",
+          "date_evidence": null,
+          "saved_at": null
+        },
+        {
+          "url": "https://forbes.com/sites/jamiecartereurope/2026/02/21/nasa-artemis-2-moon-mission-delayed-to-april-after-rocket-issue",
+          "title": "NASA Artemis 2 Moon Mission Delayed To April After Rocket Issue",
+          "snippet": "— the first crewed lunar mission since Apollo 17 in 1972 — after a problem was found with its Space Launch System rocket.\nWith plans to rollback\n\nThe next first available time and date for Artemis II to launch is between 6:24 and 10:24 p.m. EDT on Wednesday, Apr. 1, 2026 — the night of the full “Pink Moon.” The full moon will rise in the Orlando region at 7:36 p.m. EDT that day, during the launch window.\n\nThere are five potential launch dates available in April for Artemis 2, according to [NASA](https://www.nasa.gov/wp-content/uploads/2026/01/artemis-ii-mission-availability.pdf?emrc=6984e1253cca3):\n- 6:24-10:24 p.m. EDT on Wednesday, Apr. 1.\n- 8:00 p.m. EDT on Friday, Apr. 3 to 00:00 a.m. EDT on Saturday, Apr. 4.\n- 8:53 p.m. EDT on Saturday, Apr. 4 to 00:53 a.m. EDT on Sunday, Apr. 5.\n- 9:40 p.m. EDT on Sunday, Apr. 5 to 1:40 a.m. EDT on Monday, Apr. 6.\n- 10:36 p.m. EDT on Monday, Apr. 6 to 2:36 a.m. EDT on Tuesday, Apr. 7.\n\n- Artemis II (target April 2026): First crewed flight around the moon with four astronauts. Will test Orion systems in deep space but not land on the surface.",
+          "published": "2026-02-21T21:38:46+00:00",
+          "date_evidence": null,
+          "saved_at": null
+        },
+        {
+          "url": "https://npr.org/2026/03/12/nx-s1-5746128/nasa-artemis-ii-april-launch",
+          "title": "NASA targets Artemis II crewed moon mission for April 1 launch",
+          "snippet": "**NASA sets Artemis II crewed moon mission launch for April 1** **A six-day launch window opens on April 1 from NASA's Kennedy Space Center in Florida. The lunar orbital mission would be the first time humans have returned to the moon since Apollo 17 in 1972.**\n# NASA targets Artemis II crewed moon mission for April 1 launch\n![NASA employees brief the media on Thursday at the Kennedy Space Center in Cape Canaveral, Fla. about the delayed Artemis II mission. The news conference focused on revisions and fixes being done to the rocket components.](https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3425x2347+0+0/resize/1100/quality/50/format/jpeg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fe7%2F0c%2F9dbaadd94167a5c53ffcc354d7a6%2Fgettyimages-2265601908.jpg)\nORLANDO — After a critical pre-flight review, NASA is targeting a launch of [Artemis II](https://www.npr.org/2026/01/17/g-s1-106406/nasa-rolls-out-artemis-ii) as early as April 1 to send four astronauts on a 10-day mission around the moon and back.\n\nat the start of the month to launch: April 1-6. Once the mission does launch, it will mark the",
+          "published": "2026-03-12T21:33:15+00:00",
+          "date_evidence": null,
+          "saved_at": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Artemis_II",
+          "title": "Artemis II",
+          "snippet": "in March 2026, NASA announced that the upper-stage helium-flow problem, which had previously necessitated a rollback for repairs, had been fixed and was undergoing validation. On March 12, after a Flight Readiness Review (FRR), NASA cleared Artemis II's rocket for an April launch following these repairs, with the review polling 'go' to proceed toward an April 1 launch attempt. NASA stated that the team and hardware were ready. Seven two-hour launch windows were announced for April 1–6 and April 30, with the first launch window being on April 1, 2026. On March 18, NASA announced that the Artemis II Space Launch System (SLS) rocket and Orion spacecraft would be rolled out the next day to Launch Pad 39B at the agency's Kennedy Space Center in Florida.\n\nArtemis II lifts off from Launch Complex 39B at NASA's Kennedy Space Center in Florida on April 1, 2026\nThe crew arrived at Kennedy Space Center on March 27, and the launch countdown began on March 30. The mission launched aboard an SLS rocket on April 1 from Kennedy Space Center's Launch Complex 39B at 22:35:12 UTC (6:35:12 p.m. EDT, local time at the launch site). It was the first crewed launch from LC-39B since STS-116 in 2006.",
+          "published": "2026-12-02T22:46:12+00:00",
+          "date_evidence": null,
+          "saved_at": null
+        }
+      ],
+      "answer": null
+    }
+  ],
+  "merged": [
+    {
+      "url": "https://theguardian.com/science/2026/mar/13/nasa-artemis-ii-moon-mission-launch-april",
+      "title": "Nasa ‘on track’ for Artemis II moon mission launch as soon as 1 April",
+      "snippet": "# Nasa ‘on track’ for Artemis II moon mission launch as soon as 1 April\nThis article is more than 9 months old\nUS space agency says it is working towards new date after February launch delayed by technical difficulties\nNasa has said the long-delayed launch of [Artemis II](https://www.theguardian.com/science/artemis-ii), the first crewed flyby mission to the moon in more than 50 years, could happen as soon as 1 April.\n“We are on track for a launch as early as April 1, and we are working toward that date,” Lori Glaze, a senior Nasa official, told a press conference on Thursday. Technical difficulties [delayed a launch](https://www.theguardian.com/us-news/2026/feb/21/nasa-artemis-ii-rocket-launch) originally expected in February.\n\nThe first launch window would be Wednesday 1 April at 6.24pm (22.24 GMT), with several others available in the following days.",
+      "published": "2026-03-13T08:03:27+00:00",
+      "date_evidence": null,
+      "canonical_url": "https://theguardian.com/science/2026/mar/13/nasa-artemis-ii-moon-mission-launch-april",
+      "source_id": "s_c403b8b597ab57a9fdbb2724464ef62b",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 1,
+          "form": null
+        }
+      ]
+    },
+    {
+      "url": "https://edition.cnn.com/2026/03/12/science/nasa-artemis-2-launch-date-risk-assessment",
+      "title": "NASA sets launch date for historic moon mission after meeting to review risks to crew",
+      "snippet": "# Unanimous vote in risk assessment clears way for 4 astronauts to launch on moon mission\nNASA has finished a crucial risk assessment ahead of its upcoming lunar flyby mission, and during a news conference Thursday, the agency revealed a new target launch date and discussed how officials evaluated the dangers the mission’s four-person crew will face.\nThe agency is now aiming to launch the historic mission, called Artemis II, on April 1 as soon as 6:24 p.m. ET. In the event of a delay, there are six additional windows for lift off next month on April 2, 3, 4, 5, 6 and 30.",
+      "published": "2026-03-13T00:34:05+00:00",
+      "date_evidence": null,
+      "canonical_url": "https://edition.cnn.com/2026/03/12/science/nasa-artemis-2-launch-date-risk-assessment",
+      "source_id": "s_09288ad4eb8436740844f6c7dea561e7",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 2,
+          "form": null
+        }
+      ]
+    },
+    {
+      "url": "https://forbes.com/sites/jamiecartereurope/2026/02/21/nasa-artemis-2-moon-mission-delayed-to-april-after-rocket-issue",
+      "title": "NASA Artemis 2 Moon Mission Delayed To April After Rocket Issue",
+      "snippet": "— the first crewed lunar mission since Apollo 17 in 1972 — after a problem was found with its Space Launch System rocket.\nWith plans to rollback\n\nThe next first available time and date for Artemis II to launch is between 6:24 and 10:24 p.m. EDT on Wednesday, Apr. 1, 2026 — the night of the full “Pink Moon.” The full moon will rise in the Orlando region at 7:36 p.m. EDT that day, during the launch window.\n\nThere are five potential launch dates available in April for Artemis 2, according to [NASA](https://www.nasa.gov/wp-content/uploads/2026/01/artemis-ii-mission-availability.pdf?emrc=6984e1253cca3):\n- 6:24-10:24 p.m. EDT on Wednesday, Apr. 1.\n- 8:00 p.m. EDT on Friday, Apr. 3 to 00:00 a.m. EDT on Saturday, Apr. 4.\n- 8:53 p.m. EDT on Saturday, Apr. 4 to 00:53 a.m. EDT on Sunday, Apr. 5.\n- 9:40 p.m. EDT on Sunday, Apr. 5 to 1:40 a.m. EDT on Monday, Apr. 6.\n- 10:36 p.m. EDT on Monday, Apr. 6 to 2:36 a.m. EDT on Tuesday, Apr. 7.\n\n- Artemis II (target April 2026): First crewed flight around the moon with four astronauts. Will test Orion systems in deep space but not land on the surface.",
+      "published": "2026-02-21T21:38:46+00:00",
+      "date_evidence": null,
+      "canonical_url": "https://forbes.com/sites/jamiecartereurope/2026/02/21/nasa-artemis-2-moon-mission-delayed-to-april-after-rocket-issue",
+      "source_id": "s_c566e84269ecec55ffe02b7dbcd4115e",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 3,
+          "form": null
+        }
+      ]
+    },
+    {
+      "url": "https://npr.org/2026/03/12/nx-s1-5746128/nasa-artemis-ii-april-launch",
+      "title": "NASA targets Artemis II crewed moon mission for April 1 launch",
+      "snippet": "**NASA sets Artemis II crewed moon mission launch for April 1** **A six-day launch window opens on April 1 from NASA's Kennedy Space Center in Florida. The lunar orbital mission would be the first time humans have returned to the moon since Apollo 17 in 1972.**\n# NASA targets Artemis II crewed moon mission for April 1 launch\n![NASA employees brief the media on Thursday at the Kennedy Space Center in Cape Canaveral, Fla. about the delayed Artemis II mission. The news conference focused on revisions and fixes being done to the rocket components.](https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3425x2347+0+0/resize/1100/quality/50/format/jpeg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fe7%2F0c%2F9dbaadd94167a5c53ffcc354d7a6%2Fgettyimages-2265601908.jpg)\nORLANDO — After a critical pre-flight review, NASA is targeting a launch of [Artemis II](https://www.npr.org/2026/01/17/g-s1-106406/nasa-rolls-out-artemis-ii) as early as April 1 to send four astronauts on a 10-day mission around the moon and back.\n\nat the start of the month to launch: April 1-6. Once the mission does launch, it will mark the",
+      "published": "2026-03-12T21:33:15+00:00",
+      "date_evidence": null,
+      "canonical_url": "https://npr.org/2026/03/12/nx-s1-5746128/nasa-artemis-ii-april-launch",
+      "source_id": "s_08353c2493a79253df76e26718fc7990",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 4,
+          "form": null
+        }
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Artemis_II",
+      "title": "Artemis II",
+      "snippet": "in March 2026, NASA announced that the upper-stage helium-flow problem, which had previously necessitated a rollback for repairs, had been fixed and was undergoing validation. On March 12, after a Flight Readiness Review (FRR), NASA cleared Artemis II's rocket for an April launch following these repairs, with the review polling 'go' to proceed toward an April 1 launch attempt. NASA stated that the team and hardware were ready. Seven two-hour launch windows were announced for April 1–6 and April 30, with the first launch window being on April 1, 2026. On March 18, NASA announced that the Artemis II Space Launch System (SLS) rocket and Orion spacecraft would be rolled out the next day to Launch Pad 39B at the agency's Kennedy Space Center in Florida.\n\nArtemis II lifts off from Launch Complex 39B at NASA's Kennedy Space Center in Florida on April 1, 2026\nThe crew arrived at Kennedy Space Center on March 27, and the launch countdown began on March 30. The mission launched aboard an SLS rocket on April 1 from Kennedy Space Center's Launch Complex 39B at 22:35:12 UTC (6:35:12 p.m. EDT, local time at the launch site). It was the first crewed launch from LC-39B since STS-116 in 2006.",
+      "published": "2026-12-02T22:46:12+00:00",
+      "date_evidence": null,
+      "canonical_url": "https://en.wikipedia.org/wiki/Artemis_II",
+      "source_id": "s_80253ed9b40ec3625185747ec74c0015",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 5,
+          "form": null
+        }
+      ]
+    }
+  ],
+  "filters_applied": null,
+  "usage": {
+    "cost_micros": 4000,
+    "cache_hit": false,
+    "latency_ms": 319
+  },
+  "raw": {
+    "request_id": "01a2bdd0-3c0c-75e2-ab1b-707b3c90e050",
+    "query": "NASA Artemis II launch date 2026 April delay",
+    "chosen": 0,
+    "candidates": [
+      {
+        "provider": "keenable",
+        "model": "pro",
+        "kind": "retrieval",
+        "tier": "extended",
+        "route": "keenable",
+        "citations": [
+          {
+            "url": "https://theguardian.com/science/2026/mar/13/nasa-artemis-ii-moon-mission-launch-april",
+            "domain": "theguardian.com",
+            "title": "Nasa ‘on track’ for Artemis II moon mission launch as soon as 1 April",
+            "snippet": "# Nasa ‘on track’ for Artemis II moon mission launch as soon as 1 April\nThis article is more than 9 months old\nUS space agency says it is working towards new date after February launch delayed by technical difficulties\nNasa has said the long-delayed launch of [Artemis II](https://www.theguardian.com/science/artemis-ii), the first crewed flyby mission to the moon in more than 50 years, could happen as soon as 1 April.\n“We are on track for a launch as early as April 1, and we are working toward that date,” Lori Glaze, a senior Nasa official, told a press conference on Thursday. Technical difficulties [delayed a launch](https://www.theguardian.com/us-news/2026/feb/21/nasa-artemis-ii-rocket-launch) originally expected in February.\n\nThe first launch window would be Wednesday 1 April at 6.24pm (22.24 GMT), with several others available in the following days.",
+            "rank": 1,
+            "published": "2026-03-13T08:03:27Z"
+          },
+          {
+            "url": "https://edition.cnn.com/2026/03/12/science/nasa-artemis-2-launch-date-risk-assessment",
+            "domain": "cnn.com",
+            "title": "NASA sets launch date for historic moon mission after meeting to review risks to crew",
+            "snippet": "# Unanimous vote in risk assessment clears way for 4 astronauts to launch on moon mission\nNASA has finished a crucial risk assessment ahead of its upcoming lunar flyby mission, and during a news conference Thursday, the agency revealed a new target launch date and discussed how officials evaluated the dangers the mission’s four-person crew will face.\nThe agency is now aiming to launch the historic mission, called Artemis II, on April 1 as soon as 6:24 p.m. ET. In the event of a delay, there are six additional windows for lift off next month on April 2, 3, 4, 5, 6 and 30.",
+            "rank": 2,
+            "published": "2026-03-13T00:34:05Z"
+          },
+          {
+            "url": "https://forbes.com/sites/jamiecartereurope/2026/02/21/nasa-artemis-2-moon-mission-delayed-to-april-after-rocket-issue",
+            "domain": "forbes.com",
+            "title": "NASA Artemis 2 Moon Mission Delayed To April After Rocket Issue",
+            "snippet": "— the first crewed lunar mission since Apollo 17 in 1972 — after a problem was found with its Space Launch System rocket.\nWith plans to rollback\n\nThe next first available time and date for Artemis II to launch is between 6:24 and 10:24 p.m. EDT on Wednesday, Apr. 1, 2026 — the night of the full “Pink Moon.” The full moon will rise in the Orlando region at 7:36 p.m. EDT that day, during the launch window.\n\nThere are five potential launch dates available in April for Artemis 2, according to [NASA](https://www.nasa.gov/wp-content/uploads/2026/01/artemis-ii-mission-availability.pdf?emrc=6984e1253cca3):\n- 6:24-10:24 p.m. EDT on Wednesday, Apr. 1.\n- 8:00 p.m. EDT on Friday, Apr. 3 to 00:00 a.m. EDT on Saturday, Apr. 4.\n- 8:53 p.m. EDT on Saturday, Apr. 4 to 00:53 a.m. EDT on Sunday, Apr. 5.\n- 9:40 p.m. EDT on Sunday, Apr. 5 to 1:40 a.m. EDT on Monday, Apr. 6.\n- 10:36 p.m. EDT on Monday, Apr. 6 to 2:36 a.m. EDT on Tuesday, Apr. 7.\n\n- Artemis II (target April 2026): First crewed flight around the moon with four astronauts. Will test Orion systems in deep space but not land on the surface.",
+            "rank": 3,
+            "published": "2026-02-21T21:38:46Z"
+          },
+          {
+            "url": "https://npr.org/2026/03/12/nx-s1-5746128/nasa-artemis-ii-april-launch",
+            "domain": "npr.org",
+            "title": "NASA targets Artemis II crewed moon mission for April 1 launch",
+            "snippet": "**NASA sets Artemis II crewed moon mission launch for April 1** **A six-day launch window opens on April 1 from NASA's Kennedy Space Center in Florida. The lunar orbital mission would be the first time humans have returned to the moon since Apollo 17 in 1972.**\n# NASA targets Artemis II crewed moon mission for April 1 launch\n![NASA employees brief the media on Thursday at the Kennedy Space Center in Cape Canaveral, Fla. about the delayed Artemis II mission. The news conference focused on revisions and fixes being done to the rocket components.](https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3425x2347+0+0/resize/1100/quality/50/format/jpeg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fe7%2F0c%2F9dbaadd94167a5c53ffcc354d7a6%2Fgettyimages-2265601908.jpg)\nORLANDO — After a critical pre-flight review, NASA is targeting a launch of [Artemis II](https://www.npr.org/2026/01/17/g-s1-106406/nasa-rolls-out-artemis-ii) as early as April 1 to send four astronauts on a 10-day mission around the moon and back.\n\nat the start of the month to launch: April 1-6. Once the mission does launch, it will mark the",
+            "rank": 4,
+            "published": "2026-03-12T21:33:15Z"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Artemis_II",
+            "domain": "wikipedia.org",
+            "title": "Artemis II",
+            "snippet": "in March 2026, NASA announced that the upper-stage helium-flow problem, which had previously necessitated a rollback for repairs, had been fixed and was undergoing validation. On March 12, after a Flight Readiness Review (FRR), NASA cleared Artemis II's rocket for an April launch following these repairs, with the review polling 'go' to proceed toward an April 1 launch attempt. NASA stated that the team and hardware were ready. Seven two-hour launch windows were announced for April 1–6 and April 30, with the first launch window being on April 1, 2026. On March 18, NASA announced that the Artemis II Space Launch System (SLS) rocket and Orion spacecraft would be rolled out the next day to Launch Pad 39B at the agency's Kennedy Space Center in Florida.\n\nArtemis II lifts off from Launch Complex 39B at NASA's Kennedy Space Center in Florida on April 1, 2026\nThe crew arrived at Kennedy Space Center on March 27, and the launch countdown began on March 30. The mission launched aboard an SLS rocket on April 1 from Kennedy Space Center's Launch Complex 39B at 22:35:12 UTC (6:35:12 p.m. EDT, local time at the launch site). It was the first crewed launch from LC-39B since STS-116 in 2006.",
+            "rank": 5,
+            "published": "2026-12-02T22:46:12Z"
+          }
+        ],
+        "usage": {
+          "search_calls": 1
+        },
+        "cost_micros": 4000,
+        "cost_source": "modeled",
+        "latency": {
+          "ttfb_ms": 314,
+          "total_ms": 315
+        },
+        "status": "ok"
+      }
+    ],
+    "signals": {
+      "referee": [
+        {
+          "provider": "keenable",
+          "status": "ok",
+          "has_answer": false,
+          "is_refusal": false,
+          "answer_words": 0,
+          "citation_count": 5,
+          "distinct_domains": 5,
+          "citation_density": 0,
+          "dead_citations": 0,
+          "unknown_citations": 5,
+          "recency_ok": true,
+          "dated_citations": 5,
+          "latency_ms": 315,
+          "cost_micros": 4000,
+          "score": 0.8333333333333334
+        }
+      ],
+      "consensus": {
+        "per_candidate": [
+          {
+            "provider": "keenable",
+            "overlap": 0,
+            "coverage": 1,
+            "corroborated_citations": 0,
+            "orphan_citations": 5,
+            "outlier": false
+          }
+        ],
+        "union_domains": 5,
+        "shared_domains": 0,
+        "agreement_ratio": 0,
+        "contested": false
+      },
+      "ranking": [
+        {
+          "index": 0,
+          "provider": "keenable",
+          "score": 2.466666666666667,
+          "base_score": 2.466666666666667
+        }
+      ]
+    },
+    "decision": {
+      "mode": "rank",
+      "tier": "balanced",
+      "provider_set": "keenable",
+      "providers": [
+        "keenable"
+      ],
+      "propensity": 1,
+      "router_version": "none",
+      "ranker_version": "fallback-heuristic-v1",
+      "requested": true,
+      "build": {
+        "version": "28897de",
+        "config_hash": "d90ae7bb2dff"
+      },
+      "rank": {
+        "mode": "auto",
+        "status": "off",
+        "latency_ms": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_micros": 0,
+        "used_objective": false,
+        "pages_ranked": 0,
+        "seed": 0,
+        "pool_pages": 5,
+        "protected_pages": 0,
+        "ids_dropped": 0,
+        "exclusive_pages": 5,
+        "top3_shared": {
+          "keenable": 0
+        }
+      }
+    },
+    "usage": {
+      "cost_micros": 4000,
+      "latency_ms": 319,
+      "cache_hit": false,
+      "deadline_hit": false,
+      "byok": false,
+      "rank_cost_micros": 0
+    },
+    "merged": [
+      {
+        "result_id": "r_c70cd919b6a09d72fe81cde5caee61d8",
+        "source_id": "s_c403b8b597ab57a9fdbb2724464ef62b",
+        "url": "https://theguardian.com/science/2026/mar/13/nasa-artemis-ii-moon-mission-launch-april",
+        "canonical_url": "https://theguardian.com/science/2026/mar/13/nasa-artemis-ii-moon-mission-launch-april",
+        "domain": "theguardian.com",
+        "title": "Nasa ‘on track’ for Artemis II moon mission launch as soon as 1 April",
+        "excerpt": "# Nasa ‘on track’ for Artemis II moon mission launch as soon as 1 April\nThis article is more than 9 months old\nUS space agency says it is working towards new date after February launch delayed by technical difficulties\nNasa has said the long-delayed launch of [Artemis II](https://www.theguardian.com/science/artemis-ii), the first crewed flyby mission to the moon in more than 50 years, could happen as soon as 1 April.\n“We are on track for a launch as early as April 1, and we are working toward that date,” Lori Glaze, a senior Nasa official, told a press conference on Thursday. Technical difficulties [delayed a launch](https://www.theguardian.com/us-news/2026/feb/21/nasa-artemis-ii-rocket-launch) originally expected in February.\n\nThe first launch window would be Wednesday 1 April at 6.24pm (22.24 GMT), with several others available in the following days.",
+        "excerpts": [
+          "# Nasa ‘on track’ for Artemis II moon mission launch as soon as 1 April\nThis article is more than 9 months old\nUS space agency says it is working towards new date after February launch delayed by technical difficulties\nNasa has said the long-delayed launch of [Artemis II](https://www.theguardian.com/science/artemis-ii), the first crewed flyby mission to the moon in more than 50 years, could happen as soon as 1 April.\n“We are on track for a launch as early as April 1, and we are working toward that date,” Lori Glaze, a senior Nasa official, told a press conference on Thursday. Technical difficulties [delayed a launch](https://www.theguardian.com/us-news/2026/feb/21/nasa-artemis-ii-rocket-launch) originally expected in February.\n\nThe first launch window would be Wednesday 1 April at 6.24pm (22.24 GMT), with several others available in the following days."
+        ],
+        "published": "2026-03-13T08:03:27Z",
+        "best_rank": 1,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 1
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.5
+      },
+      {
+        "result_id": "r_1bfe4f7fd1478af9beee88e6f4641369",
+        "source_id": "s_09288ad4eb8436740844f6c7dea561e7",
+        "url": "https://edition.cnn.com/2026/03/12/science/nasa-artemis-2-launch-date-risk-assessment",
+        "canonical_url": "https://edition.cnn.com/2026/03/12/science/nasa-artemis-2-launch-date-risk-assessment",
+        "domain": "cnn.com",
+        "title": "NASA sets launch date for historic moon mission after meeting to review risks to crew",
+        "excerpt": "# Unanimous vote in risk assessment clears way for 4 astronauts to launch on moon mission\nNASA has finished a crucial risk assessment ahead of its upcoming lunar flyby mission, and during a news conference Thursday, the agency revealed a new target launch date and discussed how officials evaluated the dangers the mission’s four-person crew will face.\nThe agency is now aiming to launch the historic mission, called Artemis II, on April 1 as soon as 6:24 p.m. ET. In the event of a delay, there are six additional windows for lift off next month on April 2, 3, 4, 5, 6 and 30.",
+        "excerpts": [
+          "# Unanimous vote in risk assessment clears way for 4 astronauts to launch on moon mission\nNASA has finished a crucial risk assessment ahead of its upcoming lunar flyby mission, and during a news conference Thursday, the agency revealed a new target launch date and discussed how officials evaluated the dangers the mission’s four-person crew will face.\nThe agency is now aiming to launch the historic mission, called Artemis II, on April 1 as soon as 6:24 p.m. ET. In the event of a delay, there are six additional windows for lift off next month on April 2, 3, 4, 5, 6 and 30."
+        ],
+        "published": "2026-03-13T00:34:05Z",
+        "best_rank": 2,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 2
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.333333333333334
+      },
+      {
+        "result_id": "r_bd992b4c5518117b5d65abdd32abf7e8",
+        "source_id": "s_c566e84269ecec55ffe02b7dbcd4115e",
+        "url": "https://forbes.com/sites/jamiecartereurope/2026/02/21/nasa-artemis-2-moon-mission-delayed-to-april-after-rocket-issue",
+        "canonical_url": "https://forbes.com/sites/jamiecartereurope/2026/02/21/nasa-artemis-2-moon-mission-delayed-to-april-after-rocket-issue",
+        "domain": "forbes.com",
+        "title": "NASA Artemis 2 Moon Mission Delayed To April After Rocket Issue",
+        "excerpt": "— the first crewed lunar mission since Apollo 17 in 1972 — after a problem was found with its Space Launch System rocket.\nWith plans to rollback\n\nThe next first available time and date for Artemis II to launch is between 6:24 and 10:24 p.m. EDT on Wednesday, Apr. 1, 2026 — the night of the full “Pink Moon.” The full moon will rise in the Orlando region at 7:36 p.m. EDT that day, during the launch window.\n\nThere are five potential launch dates available in April for Artemis 2, according to [NASA](https://www.nasa.gov/wp-content/uploads/2026/01/artemis-ii-mission-availability.pdf?emrc=6984e1253cca3):\n- 6:24-10:24 p.m. EDT on Wednesday, Apr. 1.\n- 8:00 p.m. EDT on Friday, Apr. 3 to 00:00 a.m. EDT on Saturday, Apr. 4.\n- 8:53 p.m. EDT on Saturday, Apr. 4 to 00:53 a.m. EDT on Sunday, Apr. 5.\n- 9:40 p.m. EDT on Sunday, Apr. 5 to 1:40 a.m. EDT on Monday, Apr. 6.\n- 10:36 p.m. EDT on Monday, Apr. 6 to 2:36 a.m. EDT on Tuesday, Apr. 7.\n\n- Artemis II (target April 2026): First crewed flight around the moon with four astronauts. Will test Orion systems in deep space but not land on the surface.",
+        "excerpts": [
+          "— the first crewed lunar mission since Apollo 17 in 1972 — after a problem was found with its Space Launch System rocket.\nWith plans to rollback\n\nThe next first available time and date for Artemis II to launch is between 6:24 and 10:24 p.m. EDT on Wednesday, Apr. 1, 2026 — the night of the full “Pink Moon.” The full moon will rise in the Orlando region at 7:36 p.m. EDT that day, during the launch window.\n\nThere are five potential launch dates available in April for Artemis 2, according to [NASA](https://www.nasa.gov/wp-content/uploads/2026/01/artemis-ii-mission-availability.pdf?emrc=6984e1253cca3):\n- 6:24-10:24 p.m. EDT on Wednesday, Apr. 1.\n- 8:00 p.m. EDT on Friday, Apr. 3 to 00:00 a.m. EDT on Saturday, Apr. 4.\n- 8:53 p.m. EDT on Saturday, Apr. 4 to 00:53 a.m. EDT on Sunday, Apr. 5.\n- 9:40 p.m. EDT on Sunday, Apr. 5 to 1:40 a.m. EDT on Monday, Apr. 6.\n- 10:36 p.m. EDT on Monday, Apr. 6 to 2:36 a.m. EDT on Tuesday, Apr. 7.\n\n- Artemis II (target April 2026): First crewed flight around the moon with four astronauts. Will test Orion systems in deep space but not land on the surface."
+        ],
+        "published": "2026-02-21T21:38:46Z",
+        "best_rank": 3,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 3
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.25
+      },
+      {
+        "result_id": "r_800676deb21b3d26d7e8f23af8fa83e7",
+        "source_id": "s_08353c2493a79253df76e26718fc7990",
+        "url": "https://npr.org/2026/03/12/nx-s1-5746128/nasa-artemis-ii-april-launch",
+        "canonical_url": "https://npr.org/2026/03/12/nx-s1-5746128/nasa-artemis-ii-april-launch",
+        "domain": "npr.org",
+        "title": "NASA targets Artemis II crewed moon mission for April 1 launch",
+        "excerpt": "**NASA sets Artemis II crewed moon mission launch for April 1** **A six-day launch window opens on April 1 from NASA's Kennedy Space Center in Florida. The lunar orbital mission would be the first time humans have returned to the moon since Apollo 17 in 1972.**\n# NASA targets Artemis II crewed moon mission for April 1 launch\n![NASA employees brief the media on Thursday at the Kennedy Space Center in Cape Canaveral, Fla. about the delayed Artemis II mission. The news conference focused on revisions and fixes being done to the rocket components.](https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3425x2347+0+0/resize/1100/quality/50/format/jpeg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fe7%2F0c%2F9dbaadd94167a5c53ffcc354d7a6%2Fgettyimages-2265601908.jpg)\nORLANDO — After a critical pre-flight review, NASA is targeting a launch of [Artemis II](https://www.npr.org/2026/01/17/g-s1-106406/nasa-rolls-out-artemis-ii) as early as April 1 to send four astronauts on a 10-day mission around the moon and back.\n\nat the start of the month to launch: April 1-6. Once the mission does launch, it will mark the",
+        "excerpts": [
+          "**NASA sets Artemis II crewed moon mission launch for April 1** **A six-day launch window opens on April 1 from NASA's Kennedy Space Center in Florida. The lunar orbital mission would be the first time humans have returned to the moon since Apollo 17 in 1972.**\n# NASA targets Artemis II crewed moon mission for April 1 launch\n![NASA employees brief the media on Thursday at the Kennedy Space Center in Cape Canaveral, Fla. about the delayed Artemis II mission. The news conference focused on revisions and fixes being done to the rocket components.](https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3425x2347+0+0/resize/1100/quality/50/format/jpeg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fe7%2F0c%2F9dbaadd94167a5c53ffcc354d7a6%2Fgettyimages-2265601908.jpg)\nORLANDO — After a critical pre-flight review, NASA is targeting a launch of [Artemis II](https://www.npr.org/2026/01/17/g-s1-106406/nasa-rolls-out-artemis-ii) as early as April 1 to send four astronauts on a 10-day mission around the moon and back.\n\nat the start of the month to launch: April 1-6. Once the mission does launch, it will mark the"
+        ],
+        "published": "2026-03-12T21:33:15Z",
+        "best_rank": 4,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 4
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.2
+      },
+      {
+        "result_id": "r_39fce64a8b64d8ef1dbad822421f90db",
+        "source_id": "s_80253ed9b40ec3625185747ec74c0015",
+        "url": "https://en.wikipedia.org/wiki/Artemis_II",
+        "canonical_url": "https://en.wikipedia.org/wiki/Artemis_II",
+        "domain": "wikipedia.org",
+        "title": "Artemis II",
+        "excerpt": "in March 2026, NASA announced that the upper-stage helium-flow problem, which had previously necessitated a rollback for repairs, had been fixed and was undergoing validation. On March 12, after a Flight Readiness Review (FRR), NASA cleared Artemis II's rocket for an April launch following these repairs, with the review polling 'go' to proceed toward an April 1 launch attempt. NASA stated that the team and hardware were ready. Seven two-hour launch windows were announced for April 1–6 and April 30, with the first launch window being on April 1, 2026. On March 18, NASA announced that the Artemis II Space Launch System (SLS) rocket and Orion spacecraft would be rolled out the next day to Launch Pad 39B at the agency's Kennedy Space Center in Florida.\n\nArtemis II lifts off from Launch Complex 39B at NASA's Kennedy Space Center in Florida on April 1, 2026\nThe crew arrived at Kennedy Space Center on March 27, and the launch countdown began on March 30. The mission launched aboard an SLS rocket on April 1 from Kennedy Space Center's Launch Complex 39B at 22:35:12 UTC (6:35:12 p.m. EDT, local time at the launch site). It was the first crewed launch from LC-39B since STS-116 in 2006.",
+        "excerpts": [
+          "in March 2026, NASA announced that the upper-stage helium-flow problem, which had previously necessitated a rollback for repairs, had been fixed and was undergoing validation. On March 12, after a Flight Readiness Review (FRR), NASA cleared Artemis II's rocket for an April launch following these repairs, with the review polling 'go' to proceed toward an April 1 launch attempt. NASA stated that the team and hardware were ready. Seven two-hour launch windows were announced for April 1–6 and April 30, with the first launch window being on April 1, 2026. On March 18, NASA announced that the Artemis II Space Launch System (SLS) rocket and Orion spacecraft would be rolled out the next day to Launch Pad 39B at the agency's Kennedy Space Center in Florida.\n\nArtemis II lifts off from Launch Complex 39B at NASA's Kennedy Space Center in Florida on April 1, 2026\nThe crew arrived at Kennedy Space Center on March 27, and the launch countdown began on March 30. The mission launched aboard an SLS rocket on April 1 from Kennedy Space Center's Launch Complex 39B at 22:35:12 UTC (6:35:12 p.m. EDT, local time at the launch site). It was the first crewed launch from LC-39B since STS-116 in 2006."
+        ],
+        "published": "2026-12-02T22:46:12Z",
+        "best_rank": 5,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 5
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.166666666666666
+      }
+    ],
+    "indexes": {
+      "selected": 1,
+      "ok": 1,
+      "pending": 0,
+      "by_provider": [
+        {
+          "provider": "keenable",
+          "status": "ok",
+          "results": 5,
+          "latency_ms": 315
+        }
+      ]
+    },
+    "coverage": {
+      "pages": 5,
+      "exclusive": 5,
+      "corroborated": 0,
+      "by_group": {
+        "keenable": 5
+      },
+      "exclusive_by_group": {
+        "keenable": 5
+      },
+      "groups": 1
+    },
+    "merged_limit": 12,
+    "merged_total": 5
+  },
+  "use": null
+}

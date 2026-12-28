@@ -1,0 +1,483 @@
+{
+  "request_id": "01a2bdcf-2b28-7157-ad22-dbc278da7b32",
+  "as_of": "2026-03-15T00:00:00+00:00",
+  "candidates": [
+    {
+      "provider": "keenable",
+      "kind": "retrieval",
+      "status": "ok",
+      "citations": [
+        {
+          "url": "https://theguardian.com/science/2026/mar/13/nasa-artemis-ii-moon-mission-launch-april",
+          "title": "Nasa ‘on track’ for Artemis II moon mission launch as soon as 1 April",
+          "snippet": "Nasa ‘on track’ for Artemis II moon mission launch as soon as 1 April US space agency says it is working towards new date after February launch delayed by technical difficulties Nasa has said the long-delayed launch of Artemis II, the first crewed flyby mission to the moon in more than 50 years, could happen as soon as 1 April. “We are on track for a launch as early as April 1, and we are working toward that date,” Lori Glaze, a senior Nasa official, told a press conference on Thursday. Technical difficulties delayed a launch originally expected in February. “It’s a test flight, and it is not without risk, but our team and our hardware are ready,” she said. “Just keep in mind we still have work [to do].” The US space agency announced in February a sudden revamp of the Artemis programme, including the addition of a test mission before an eventual lunar landing. The first launch window would be Wednesday 1 April at 6.24pm (22.24 GMT), with several others available in the following days. “We would anticipate on the order of about four opportunities within that six-day period,” Glaze said.",
+          "published": "2026-03-13T08:03:27+00:00",
+          "date_evidence": "published_before",
+          "saved_at": "2026-03-13T15:22:14+00:00"
+        },
+        {
+          "url": "https://bbc.com/news/articles/c4g8qp42rq6o",
+          "title": "Artemis II: Nasa targets early April for Moon mission",
+          "snippet": "Artemis II: Nasa targets early April for Moon mission Rebecca MorelleScience Editor NASA Nasa says it’s on track to launch its Artemis II mission in early April, which will see astronauts fly around the Moon for the first time in more than 50 years. The rocket had been set to blast off in March, but after a helium leak was discovered it was returned to the Vehicle Assembly Building in Cape Canaveral, Florida, for repairs. Nasa says it’s confident the problem is fixed, and is planning to roll the rocket back out to the launchpad on 19 March, with the earliest possible launch date of 1 April.\n\nShe added there was still work to do before Nasa confirmed a launch date. “I am comfortable and the agency is comfortable with targeting April 1 as our first opportunity, just keep in mind we still have work to go,” said Glaze. “There are still things that need to be done within the Vehicle Assembly Building and out at the pad, and as always, we’ll always be guided by what the hardware is telling us, and we will launch when we’re ready.” Nasa is under pressure to launch the Artemis II mission. It has already been delayed by two years after problems were found with the heat shield on the first Artemis mission, which saw the Space Launch System and Orion capsule fly to the Moon without any people onboard. In December 2024, the space agency set a deadline to launch Artemis II before the end of April 2026. “At this point, we’re very focused on April,” said Glaze.",
+          "published": "2026-03-12T21:21:11+00:00",
+          "date_evidence": "published_before",
+          "saved_at": "2026-03-12T21:45:51+00:00"
+        },
+        {
+          "url": "https://cnn.com/2026/03/12/science/nasa-artemis-2-launch-date-risk-assessment",
+          "title": "NASA sets launch date for historic moon mission after meeting to review risks to crew",
+          "snippet": "NASA has finished a crucial risk assessment ahead of its upcoming lunar flyby mission, and during a news conference Thursday, the agency revealed a new target launch date and discussed how officials evaluated the dangers the mission’s four-person crew will face. The agency is now aiming to launch the historic mission, called Artemis II, on April 1 as soon as 6:24 p.m. ET. In the event of a delay, there are six additional windows for lift off next month on April 2, 3, 4, 5, 6 and 30.\n\nThe space agency now plans to return the SLS rocket to its launch site on March 19. The trip is a slow-moving process that takes about 10 to 12 hours to complete.",
+          "published": "2026-03-13T00:34:05+00:00",
+          "date_evidence": "published_before",
+          "saved_at": "2026-03-13T06:18:20+00:00"
+        },
+        {
+          "url": "https://cbsnews.com/news/nasa-artemis-ii-moon-mission-april-1",
+          "title": "NASA ready for another shot at Artemis II moon mission with possible April 1 launch",
+          "snippet": "NASA ready for another shot at Artemis II moon mission with possible April 1 launch NASA plans to haul its Artemis II moon rocket back out to its seaside launch pad next week to ready the huge booster for blastoff as early as April 1 on a delayed-but-historic flight to send four astronauts on a nine-day trip around the moon, the agency announced Thursday.\n\nBased on the ever-changing positions of the moon and Earth, along with a complex mix of mission objectives, NASA must launch Artemis II by April 6, or the flight will slip another month or so. For an April 1 launch, liftoff is expected at 6:24 p.m. EDT, followed by splashdown in the Pacific Ocean nine days later. NASA workers had hoped to launch the Space Launch System rocket, the Orion crew capsule and its four passengers — Artemis II commander Reid Wiseman, Victor Glover, Christina Koch and Canadian astronaut Jeremy Hansen — in early February. But the long-awaited flight was delayed by hydrogen fuel leaks and, more recently, by problems with the rocket’s upper stage propellant pressurization system.\n\nNASA’s Artemis program, established during the first Trump administration, is aimed at returning astronauts to the surface of the moon. The original target was 2024, but budget shortfalls, the COVID pandemic and a variety of other issues triggered repeated delays, eventually pushing the first moon landing to 2028. That’s still the case even though NASA revised the near-term launch sequence two weeks ago. As before, the agency plans to launch the Artemis II crew on the first piloted test flight of an SLS rocket and Orion capsule as early as April 1.",
+          "published": "2026-03-12T23:02:00+00:00",
+          "date_evidence": "published_before",
+          "saved_at": "2026-03-13T07:16:02+00:00"
+        },
+        {
+          "url": "https://cbsnews.com/news/nasas-artemis-ii-rocket-new-problem-expected-to-bump-moonshot-early-april",
+          "title": "NASA's Artemis II rocket hit by new problem, bumps moonshot into early April",
+          "snippet": "NASA’s Artemis II rocket hit by new problem, bumps moonshot into early April Engineers ran into problems repressurizing the Artemis II moon rocket’s upper stage helium tanks overnight Friday, a problem that will require rolling the huge rocket off the launch pad and back to its processing hangar for troubleshooting. The work will push the already delayed mission from March into early April, NASA officials said Saturday.\n\n“We will begin preparations for rollback, and this will take the March launch window out of consideration.” A NASA spokesperson confirmed to CBS News that a March launch is no longer possible and the teams have switched to rollback preparations.\n\nThe current launch period ends on March 11. The available launch dates next month are April 1, 3, 4, 5 and 6. Wiseman, Glover, Koch and Hansen originally hoped to launch early this month, but hydrogen leaks detected during an initial “wet dress countdown” rehearsal ultimately pushed the flight to March.",
+          "published": "2026-02-21T17:50:00+00:00",
+          "date_evidence": "published_before",
+          "saved_at": "2026-03-14T03:52:02+00:00"
+        }
+      ],
+      "answer": null
+    }
+  ],
+  "merged": [
+    {
+      "url": "https://theguardian.com/science/2026/mar/13/nasa-artemis-ii-moon-mission-launch-april",
+      "title": "Nasa ‘on track’ for Artemis II moon mission launch as soon as 1 April",
+      "snippet": "Nasa ‘on track’ for Artemis II moon mission launch as soon as 1 April US space agency says it is working towards new date after February launch delayed by technical difficulties Nasa has said the long-delayed launch of Artemis II, the first crewed flyby mission to the moon in more than 50 years, could happen as soon as 1 April. “We are on track for a launch as early as April 1, and we are working toward that date,” Lori Glaze, a senior Nasa official, told a press conference on Thursday. Technical difficulties delayed a launch originally expected in February. “It’s a test flight, and it is not without risk, but our team and our hardware are ready,” she said. “Just keep in mind we still have work [to do].” The US space agency announced in February a sudden revamp of the Artemis programme, including the addition of a test mission before an eventual lunar landing. The first launch window would be Wednesday 1 April at 6.24pm (22.24 GMT), with several others available in the following days. “We would anticipate on the order of about four opportunities within that six-day period,” Glaze said.",
+      "published": "2026-03-13T08:03:27+00:00",
+      "date_evidence": "published_before",
+      "canonical_url": "https://theguardian.com/science/2026/mar/13/nasa-artemis-ii-moon-mission-launch-april",
+      "source_id": "s_c403b8b597ab57a9fdbb2724464ef62b",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 1,
+          "form": null
+        }
+      ]
+    },
+    {
+      "url": "https://bbc.com/news/articles/c4g8qp42rq6o",
+      "title": "Artemis II: Nasa targets early April for Moon mission",
+      "snippet": "Artemis II: Nasa targets early April for Moon mission Rebecca MorelleScience Editor NASA Nasa says it’s on track to launch its Artemis II mission in early April, which will see astronauts fly around the Moon for the first time in more than 50 years. The rocket had been set to blast off in March, but after a helium leak was discovered it was returned to the Vehicle Assembly Building in Cape Canaveral, Florida, for repairs. Nasa says it’s confident the problem is fixed, and is planning to roll the rocket back out to the launchpad on 19 March, with the earliest possible launch date of 1 April.\n\nShe added there was still work to do before Nasa confirmed a launch date. “I am comfortable and the agency is comfortable with targeting April 1 as our first opportunity, just keep in mind we still have work to go,” said Glaze. “There are still things that need to be done within the Vehicle Assembly Building and out at the pad, and as always, we’ll always be guided by what the hardware is telling us, and we will launch when we’re ready.” Nasa is under pressure to launch the Artemis II mission. It has already been delayed by two years after problems were found with the heat shield on the first…",
+      "published": "2026-03-12T21:21:11+00:00",
+      "date_evidence": "published_before",
+      "canonical_url": "https://bbc.com/news/articles/c4g8qp42rq6o",
+      "source_id": "s_26cd3fe67a783fcd91f995a8eb85158e",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 2,
+          "form": null
+        }
+      ]
+    },
+    {
+      "url": "https://cnn.com/2026/03/12/science/nasa-artemis-2-launch-date-risk-assessment",
+      "title": "NASA sets launch date for historic moon mission after meeting to review risks to crew",
+      "snippet": "NASA has finished a crucial risk assessment ahead of its upcoming lunar flyby mission, and during a news conference Thursday, the agency revealed a new target launch date and discussed how officials evaluated the dangers the mission’s four-person crew will face. The agency is now aiming to launch the historic mission, called Artemis II, on April 1 as soon as 6:24 p.m. ET. In the event of a delay, there are six additional windows for lift off next month on April 2, 3, 4, 5, 6 and 30.\n\nThe space agency now plans to return the SLS rocket to its launch site on March 19. The trip is a slow-moving process that takes about 10 to 12 hours to complete.",
+      "published": "2026-03-13T00:34:05+00:00",
+      "date_evidence": "published_before",
+      "canonical_url": "https://cnn.com/2026/03/12/science/nasa-artemis-2-launch-date-risk-assessment",
+      "source_id": "s_041c0b6503df9c903850858aeb4f344f",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 3,
+          "form": null
+        }
+      ]
+    },
+    {
+      "url": "https://cbsnews.com/news/nasa-artemis-ii-moon-mission-april-1",
+      "title": "NASA ready for another shot at Artemis II moon mission with possible April 1 launch",
+      "snippet": "NASA ready for another shot at Artemis II moon mission with possible April 1 launch NASA plans to haul its Artemis II moon rocket back out to its seaside launch pad next week to ready the huge booster for blastoff as early as April 1 on a delayed-but-historic flight to send four astronauts on a nine-day trip around the moon, the agency announced Thursday.\n\nBased on the ever-changing positions of the moon and Earth, along with a complex mix of mission objectives, NASA must launch Artemis II by April 6, or the flight will slip another month or so. For an April 1 launch, liftoff is expected at 6:24 p.m. EDT, followed by splashdown in the Pacific Ocean nine days later. NASA workers had hoped to launch the Space Launch System rocket, the Orion crew capsule and its four passengers — Artemis II commander Reid Wiseman, Victor Glover, Christina Koch and Canadian astronaut Jeremy Hansen — in early February. But the long-awaited flight was delayed by hydrogen fuel leaks and, more recently, by problems with the rocket’s upper stage propellant pressurization system.\n\nNASA’s Artemis program, established during the first Trump administration, is aimed at returning astronauts to the surface of th…",
+      "published": "2026-03-12T23:02:00+00:00",
+      "date_evidence": "published_before",
+      "canonical_url": "https://cbsnews.com/news/nasa-artemis-ii-moon-mission-april-1",
+      "source_id": "s_7f00b5e162fa79a3d3d2eee15259d409",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 4,
+          "form": null
+        }
+      ]
+    },
+    {
+      "url": "https://cbsnews.com/news/nasas-artemis-ii-rocket-new-problem-expected-to-bump-moonshot-early-april",
+      "title": "NASA's Artemis II rocket hit by new problem, bumps moonshot into early April",
+      "snippet": "NASA’s Artemis II rocket hit by new problem, bumps moonshot into early April Engineers ran into problems repressurizing the Artemis II moon rocket’s upper stage helium tanks overnight Friday, a problem that will require rolling the huge rocket off the launch pad and back to its processing hangar for troubleshooting. The work will push the already delayed mission from March into early April, NASA officials said Saturday.\n\n“We will begin preparations for rollback, and this will take the March launch window out of consideration.” A NASA spokesperson confirmed to CBS News that a March launch is no longer possible and the teams have switched to rollback preparations.\n\nThe current launch period ends on March 11. The available launch dates next month are April 1, 3, 4, 5 and 6. Wiseman, Glover, Koch and Hansen originally hoped to launch early this month, but hydrogen leaks detected during an initial “wet dress countdown” rehearsal ultimately pushed the flight to March.",
+      "published": "2026-02-21T17:50:00+00:00",
+      "date_evidence": "published_before",
+      "canonical_url": "https://cbsnews.com/news/nasas-artemis-ii-rocket-new-problem-expected-to-bump-moonshot-early-april",
+      "source_id": "s_65e7c95e5e1586f9b5ecb700d82894d2",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 5,
+          "form": null
+        }
+      ]
+    }
+  ],
+  "filters_applied": {
+    "cutoff": "2026-03-15T00:00:00+00:00",
+    "source": "key",
+    "dropped": 0,
+    "dropped_undated": null,
+    "published_before": 5,
+    "same_day": 0,
+    "undated": 0
+  },
+  "usage": {
+    "cost_micros": 4000,
+    "cache_hit": false,
+    "latency_ms": 762
+  },
+  "raw": {
+    "request_id": "01a2bdcf-2b28-7157-ad22-dbc278da7b32",
+    "query": "NASA Artemis II launch date 2026 April delay",
+    "chosen": 0,
+    "candidates": [
+      {
+        "provider": "keenable",
+        "model": "time-machine",
+        "kind": "retrieval",
+        "tier": "extended",
+        "route": "keenable-time-machine",
+        "saved_basis": "capture",
+        "saved_precision": "second",
+        "citations": [
+          {
+            "url": "https://theguardian.com/science/2026/mar/13/nasa-artemis-ii-moon-mission-launch-april",
+            "domain": "theguardian.com",
+            "title": "Nasa ‘on track’ for Artemis II moon mission launch as soon as 1 April",
+            "snippet": "Nasa ‘on track’ for Artemis II moon mission launch as soon as 1 April US space agency says it is working towards new date after February launch delayed by technical difficulties Nasa has said the long-delayed launch of Artemis II, the first crewed flyby mission to the moon in more than 50 years, could happen as soon as 1 April. “We are on track for a launch as early as April 1, and we are working toward that date,” Lori Glaze, a senior Nasa official, told a press conference on Thursday. Technical difficulties delayed a launch originally expected in February. “It’s a test flight, and it is not without risk, but our team and our hardware are ready,” she said. “Just keep in mind we still have work [to do].” The US space agency announced in February a sudden revamp of the Artemis programme, including the addition of a test mission before an eventual lunar landing. The first launch window would be Wednesday 1 April at 6.24pm (22.24 GMT), with several others available in the following days. “We would anticipate on the order of about four opportunities within that six-day period,” Glaze said.",
+            "rank": 1,
+            "published": "2026-03-13T08:03:27Z",
+            "date_evidence": "published_before",
+            "saved_at": "2026-03-13T15:22:14Z"
+          },
+          {
+            "url": "https://bbc.com/news/articles/c4g8qp42rq6o",
+            "domain": "bbc.com",
+            "title": "Artemis II: Nasa targets early April for Moon mission",
+            "snippet": "Artemis II: Nasa targets early April for Moon mission Rebecca MorelleScience Editor NASA Nasa says it’s on track to launch its Artemis II mission in early April, which will see astronauts fly around the Moon for the first time in more than 50 years. The rocket had been set to blast off in March, but after a helium leak was discovered it was returned to the Vehicle Assembly Building in Cape Canaveral, Florida, for repairs. Nasa says it’s confident the problem is fixed, and is planning to roll the rocket back out to the launchpad on 19 March, with the earliest possible launch date of 1 April.\n\nShe added there was still work to do before Nasa confirmed a launch date. “I am comfortable and the agency is comfortable with targeting April 1 as our first opportunity, just keep in mind we still have work to go,” said Glaze. “There are still things that need to be done within the Vehicle Assembly Building and out at the pad, and as always, we’ll always be guided by what the hardware is telling us, and we will launch when we’re ready.” Nasa is under pressure to launch the Artemis II mission. It has already been delayed by two years after problems were found with the heat shield on the first Artemis mission, which saw the Space Launch System and Orion capsule fly to the Moon without any people onboard. In December 2024, the space agency set a deadline to launch Artemis II before the end of April 2026. “At this point, we’re very focused on April,” said Glaze.",
+            "rank": 2,
+            "published": "2026-03-12T21:21:11Z",
+            "date_evidence": "published_before",
+            "saved_at": "2026-03-12T21:45:51Z"
+          },
+          {
+            "url": "https://cnn.com/2026/03/12/science/nasa-artemis-2-launch-date-risk-assessment",
+            "domain": "cnn.com",
+            "title": "NASA sets launch date for historic moon mission after meeting to review risks to crew",
+            "snippet": "NASA has finished a crucial risk assessment ahead of its upcoming lunar flyby mission, and during a news conference Thursday, the agency revealed a new target launch date and discussed how officials evaluated the dangers the mission’s four-person crew will face. The agency is now aiming to launch the historic mission, called Artemis II, on April 1 as soon as 6:24 p.m. ET. In the event of a delay, there are six additional windows for lift off next month on April 2, 3, 4, 5, 6 and 30.\n\nThe space agency now plans to return the SLS rocket to its launch site on March 19. The trip is a slow-moving process that takes about 10 to 12 hours to complete.",
+            "rank": 3,
+            "published": "2026-03-13T00:34:05Z",
+            "date_evidence": "published_before",
+            "saved_at": "2026-03-13T06:18:20Z"
+          },
+          {
+            "url": "https://cbsnews.com/news/nasa-artemis-ii-moon-mission-april-1",
+            "domain": "cbsnews.com",
+            "title": "NASA ready for another shot at Artemis II moon mission with possible April 1 launch",
+            "snippet": "NASA ready for another shot at Artemis II moon mission with possible April 1 launch NASA plans to haul its Artemis II moon rocket back out to its seaside launch pad next week to ready the huge booster for blastoff as early as April 1 on a delayed-but-historic flight to send four astronauts on a nine-day trip around the moon, the agency announced Thursday.\n\nBased on the ever-changing positions of the moon and Earth, along with a complex mix of mission objectives, NASA must launch Artemis II by April 6, or the flight will slip another month or so. For an April 1 launch, liftoff is expected at 6:24 p.m. EDT, followed by splashdown in the Pacific Ocean nine days later. NASA workers had hoped to launch the Space Launch System rocket, the Orion crew capsule and its four passengers — Artemis II commander Reid Wiseman, Victor Glover, Christina Koch and Canadian astronaut Jeremy Hansen — in early February. But the long-awaited flight was delayed by hydrogen fuel leaks and, more recently, by problems with the rocket’s upper stage propellant pressurization system.\n\nNASA’s Artemis program, established during the first Trump administration, is aimed at returning astronauts to the surface of the moon. The original target was 2024, but budget shortfalls, the COVID pandemic and a variety of other issues triggered repeated delays, eventually pushing the first moon landing to 2028. That’s still the case even though NASA revised the near-term launch sequence two weeks ago. As before, the agency plans to launch the Artemis II crew on the first piloted test flight of an SLS rocket and Orion capsule as early as April 1.",
+            "rank": 4,
+            "published": "2026-03-12T23:02:00Z",
+            "date_evidence": "published_before",
+            "saved_at": "2026-03-13T07:16:02Z"
+          },
+          {
+            "url": "https://cbsnews.com/news/nasas-artemis-ii-rocket-new-problem-expected-to-bump-moonshot-early-april",
+            "domain": "cbsnews.com",
+            "title": "NASA's Artemis II rocket hit by new problem, bumps moonshot into early April",
+            "snippet": "NASA’s Artemis II rocket hit by new problem, bumps moonshot into early April Engineers ran into problems repressurizing the Artemis II moon rocket’s upper stage helium tanks overnight Friday, a problem that will require rolling the huge rocket off the launch pad and back to its processing hangar for troubleshooting. The work will push the already delayed mission from March into early April, NASA officials said Saturday.\n\n“We will begin preparations for rollback, and this will take the March launch window out of consideration.” A NASA spokesperson confirmed to CBS News that a March launch is no longer possible and the teams have switched to rollback preparations.\n\nThe current launch period ends on March 11. The available launch dates next month are April 1, 3, 4, 5 and 6. Wiseman, Glover, Koch and Hansen originally hoped to launch early this month, but hydrogen leaks detected during an initial “wet dress countdown” rehearsal ultimately pushed the flight to March.",
+            "rank": 5,
+            "published": "2026-02-21T17:50:00Z",
+            "date_evidence": "published_before",
+            "saved_at": "2026-03-14T03:52:02Z"
+          }
+        ],
+        "usage": {
+          "search_calls": 1
+        },
+        "cost_micros": 4000,
+        "cost_source": "modeled",
+        "latency": {
+          "ttfb_ms": 759,
+          "total_ms": 759
+        },
+        "status": "ok"
+      }
+    ],
+    "signals": {
+      "referee": [
+        {
+          "provider": "keenable",
+          "status": "ok",
+          "has_answer": false,
+          "is_refusal": false,
+          "answer_words": 0,
+          "citation_count": 5,
+          "distinct_domains": 4,
+          "citation_density": 0,
+          "dead_citations": 0,
+          "unknown_citations": 5,
+          "recency_ok": true,
+          "dated_citations": 5,
+          "latency_ms": 759,
+          "cost_micros": 4000,
+          "score": 0.8333333333333334
+        }
+      ],
+      "consensus": {
+        "per_candidate": [
+          {
+            "provider": "keenable",
+            "overlap": 0,
+            "coverage": 1,
+            "corroborated_citations": 0,
+            "orphan_citations": 5,
+            "outlier": false
+          }
+        ],
+        "union_domains": 4,
+        "shared_domains": 0,
+        "agreement_ratio": 0,
+        "contested": false
+      },
+      "ranking": [
+        {
+          "index": 0,
+          "provider": "keenable",
+          "score": 2.444444444444444,
+          "base_score": 2.444444444444444
+        }
+      ]
+    },
+    "decision": {
+      "mode": "rank",
+      "tier": "balanced",
+      "provider_set": "keenable",
+      "providers": [
+        "keenable"
+      ],
+      "propensity": 1,
+      "router_version": "none",
+      "ranker_version": "fallback-heuristic-v1",
+      "requested": true,
+      "build": {
+        "version": "28897de",
+        "config_hash": "d90ae7bb2dff"
+      },
+      "rank": {
+        "mode": "auto",
+        "status": "off",
+        "latency_ms": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_micros": 0,
+        "used_objective": false,
+        "pages_ranked": 0,
+        "seed": 0,
+        "pool_pages": 5,
+        "protected_pages": 0,
+        "ids_dropped": 0,
+        "exclusive_pages": 5,
+        "top3_shared": {
+          "keenable": 0
+        }
+      }
+    },
+    "usage": {
+      "cost_micros": 4000,
+      "latency_ms": 762,
+      "cache_hit": false,
+      "deadline_hit": false,
+      "byok": false,
+      "rank_cost_micros": 0
+    },
+    "merged": [
+      {
+        "result_id": "r_4a06ac243436a7d44c5da760fab0d3d5",
+        "source_id": "s_c403b8b597ab57a9fdbb2724464ef62b",
+        "url": "https://theguardian.com/science/2026/mar/13/nasa-artemis-ii-moon-mission-launch-april",
+        "canonical_url": "https://theguardian.com/science/2026/mar/13/nasa-artemis-ii-moon-mission-launch-april",
+        "domain": "theguardian.com",
+        "title": "Nasa ‘on track’ for Artemis II moon mission launch as soon as 1 April",
+        "excerpt": "Nasa ‘on track’ for Artemis II moon mission launch as soon as 1 April US space agency says it is working towards new date after February launch delayed by technical difficulties Nasa has said the long-delayed launch of Artemis II, the first crewed flyby mission to the moon in more than 50 years, could happen as soon as 1 April. “We are on track for a launch as early as April 1, and we are working toward that date,” Lori Glaze, a senior Nasa official, told a press conference on Thursday. Technical difficulties delayed a launch originally expected in February. “It’s a test flight, and it is not without risk, but our team and our hardware are ready,” she said. “Just keep in mind we still have work [to do].” The US space agency announced in February a sudden revamp of the Artemis programme, including the addition of a test mission before an eventual lunar landing. The first launch window would be Wednesday 1 April at 6.24pm (22.24 GMT), with several others available in the following days. “We would anticipate on the order of about four opportunities within that six-day period,” Glaze said.",
+        "excerpts": [
+          "Nasa ‘on track’ for Artemis II moon mission launch as soon as 1 April US space agency says it is working towards new date after February launch delayed by technical difficulties Nasa has said the long-delayed launch of Artemis II, the first crewed flyby mission to the moon in more than 50 years, could happen as soon as 1 April. “We are on track for a launch as early as April 1, and we are working toward that date,” Lori Glaze, a senior Nasa official, told a press conference on Thursday. Technical difficulties delayed a launch originally expected in February. “It’s a test flight, and it is not without risk, but our team and our hardware are ready,” she said. “Just keep in mind we still have work [to do].” The US space agency announced in February a sudden revamp of the Artemis programme, including the addition of a test mission before an eventual lunar landing. The first launch window would be Wednesday 1 April at 6.24pm (22.24 GMT), with several others available in the following days. “We would anticipate on the order of about four opportunities within that six-day period,” Glaze said."
+        ],
+        "published": "2026-03-13T08:03:27Z",
+        "date_evidence": "published_before",
+        "best_rank": 1,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 1
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.5
+      },
+      {
+        "result_id": "r_bcb2dce6993ada0e38e7a86a3e7f8bd1",
+        "source_id": "s_26cd3fe67a783fcd91f995a8eb85158e",
+        "url": "https://bbc.com/news/articles/c4g8qp42rq6o",
+        "canonical_url": "https://bbc.com/news/articles/c4g8qp42rq6o",
+        "domain": "bbc.com",
+        "title": "Artemis II: Nasa targets early April for Moon mission",
+        "excerpt": "Artemis II: Nasa targets early April for Moon mission Rebecca MorelleScience Editor NASA Nasa says it’s on track to launch its Artemis II mission in early April, which will see astronauts fly around the Moon for the first time in more than 50 years. The rocket had been set to blast off in March, but after a helium leak was discovered it was returned to the Vehicle Assembly Building in Cape Canaveral, Florida, for repairs. Nasa says it’s confident the problem is fixed, and is planning to roll the rocket back out to the launchpad on 19 March, with the earliest possible launch date of 1 April.\n\nShe added there was still work to do before Nasa confirmed a launch date. “I am comfortable and the agency is comfortable with targeting April 1 as our first opportunity, just keep in mind we still have work to go,” said Glaze. “There are still things that need to be done within the Vehicle Assembly Building and out at the pad, and as always, we’ll always be guided by what the hardware is telling us, and we will launch when we’re ready.” Nasa is under pressure to launch the Artemis II mission. It has already been delayed by two years after problems were found with the heat shield on the first…",
+        "excerpts": [
+          "Artemis II: Nasa targets early April for Moon mission Rebecca MorelleScience Editor NASA Nasa says it’s on track to launch its Artemis II mission in early April, which will see astronauts fly around the Moon for the first time in more than 50 years. The rocket had been set to blast off in March, but after a helium leak was discovered it was returned to the Vehicle Assembly Building in Cape Canaveral, Florida, for repairs. Nasa says it’s confident the problem is fixed, and is planning to roll the rocket back out to the launchpad on 19 March, with the earliest possible launch date of 1 April.\n\nShe added there was still work to do before Nasa confirmed a launch date. “I am comfortable and the agency is comfortable with targeting April 1 as our first opportunity, just keep in mind we still have work to go,” said Glaze. “There are still things that need to be done within the Vehicle Assembly Building and out at the pad, and as always, we’ll always be guided by what the hardware is telling us, and we will launch when we’re ready.” Nasa is under pressure to launch the Artemis II mission. It has already been delayed by two years after problems were found with the heat shield on the first…"
+        ],
+        "published": "2026-03-12T21:21:11Z",
+        "date_evidence": "published_before",
+        "best_rank": 2,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 2
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.333333333333334
+      },
+      {
+        "result_id": "r_01703c72c098c36894e5bf3264c7f6e7",
+        "source_id": "s_041c0b6503df9c903850858aeb4f344f",
+        "url": "https://cnn.com/2026/03/12/science/nasa-artemis-2-launch-date-risk-assessment",
+        "canonical_url": "https://cnn.com/2026/03/12/science/nasa-artemis-2-launch-date-risk-assessment",
+        "domain": "cnn.com",
+        "title": "NASA sets launch date for historic moon mission after meeting to review risks to crew",
+        "excerpt": "NASA has finished a crucial risk assessment ahead of its upcoming lunar flyby mission, and during a news conference Thursday, the agency revealed a new target launch date and discussed how officials evaluated the dangers the mission’s four-person crew will face. The agency is now aiming to launch the historic mission, called Artemis II, on April 1 as soon as 6:24 p.m. ET. In the event of a delay, there are six additional windows for lift off next month on April 2, 3, 4, 5, 6 and 30.\n\nThe space agency now plans to return the SLS rocket to its launch site on March 19. The trip is a slow-moving process that takes about 10 to 12 hours to complete.",
+        "excerpts": [
+          "NASA has finished a crucial risk assessment ahead of its upcoming lunar flyby mission, and during a news conference Thursday, the agency revealed a new target launch date and discussed how officials evaluated the dangers the mission’s four-person crew will face. The agency is now aiming to launch the historic mission, called Artemis II, on April 1 as soon as 6:24 p.m. ET. In the event of a delay, there are six additional windows for lift off next month on April 2, 3, 4, 5, 6 and 30.\n\nThe space agency now plans to return the SLS rocket to its launch site on March 19. The trip is a slow-moving process that takes about 10 to 12 hours to complete."
+        ],
+        "published": "2026-03-13T00:34:05Z",
+        "date_evidence": "published_before",
+        "best_rank": 3,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 3
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.25
+      },
+      {
+        "result_id": "r_c489205c1c42a97e7162e6dc872e1f41",
+        "source_id": "s_7f00b5e162fa79a3d3d2eee15259d409",
+        "url": "https://cbsnews.com/news/nasa-artemis-ii-moon-mission-april-1",
+        "canonical_url": "https://cbsnews.com/news/nasa-artemis-ii-moon-mission-april-1",
+        "domain": "cbsnews.com",
+        "title": "NASA ready for another shot at Artemis II moon mission with possible April 1 launch",
+        "excerpt": "NASA ready for another shot at Artemis II moon mission with possible April 1 launch NASA plans to haul its Artemis II moon rocket back out to its seaside launch pad next week to ready the huge booster for blastoff as early as April 1 on a delayed-but-historic flight to send four astronauts on a nine-day trip around the moon, the agency announced Thursday.\n\nBased on the ever-changing positions of the moon and Earth, along with a complex mix of mission objectives, NASA must launch Artemis II by April 6, or the flight will slip another month or so. For an April 1 launch, liftoff is expected at 6:24 p.m. EDT, followed by splashdown in the Pacific Ocean nine days later. NASA workers had hoped to launch the Space Launch System rocket, the Orion crew capsule and its four passengers — Artemis II commander Reid Wiseman, Victor Glover, Christina Koch and Canadian astronaut Jeremy Hansen — in early February. But the long-awaited flight was delayed by hydrogen fuel leaks and, more recently, by problems with the rocket’s upper stage propellant pressurization system.\n\nNASA’s Artemis program, established during the first Trump administration, is aimed at returning astronauts to the surface of th…",
+        "excerpts": [
+          "NASA ready for another shot at Artemis II moon mission with possible April 1 launch NASA plans to haul its Artemis II moon rocket back out to its seaside launch pad next week to ready the huge booster for blastoff as early as April 1 on a delayed-but-historic flight to send four astronauts on a nine-day trip around the moon, the agency announced Thursday.\n\nBased on the ever-changing positions of the moon and Earth, along with a complex mix of mission objectives, NASA must launch Artemis II by April 6, or the flight will slip another month or so. For an April 1 launch, liftoff is expected at 6:24 p.m. EDT, followed by splashdown in the Pacific Ocean nine days later. NASA workers had hoped to launch the Space Launch System rocket, the Orion crew capsule and its four passengers — Artemis II commander Reid Wiseman, Victor Glover, Christina Koch and Canadian astronaut Jeremy Hansen — in early February. But the long-awaited flight was delayed by hydrogen fuel leaks and, more recently, by problems with the rocket’s upper stage propellant pressurization system.\n\nNASA’s Artemis program, established during the first Trump administration, is aimed at returning astronauts to the surface of th…"
+        ],
+        "published": "2026-03-12T23:02:00Z",
+        "date_evidence": "published_before",
+        "best_rank": 4,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 4
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.2
+      },
+      {
+        "result_id": "r_4091ef518b3691ae30a9f40a5604f383",
+        "source_id": "s_65e7c95e5e1586f9b5ecb700d82894d2",
+        "url": "https://cbsnews.com/news/nasas-artemis-ii-rocket-new-problem-expected-to-bump-moonshot-early-april",
+        "canonical_url": "https://cbsnews.com/news/nasas-artemis-ii-rocket-new-problem-expected-to-bump-moonshot-early-april",
+        "domain": "cbsnews.com",
+        "title": "NASA's Artemis II rocket hit by new problem, bumps moonshot into early April",
+        "excerpt": "NASA’s Artemis II rocket hit by new problem, bumps moonshot into early April Engineers ran into problems repressurizing the Artemis II moon rocket’s upper stage helium tanks overnight Friday, a problem that will require rolling the huge rocket off the launch pad and back to its processing hangar for troubleshooting. The work will push the already delayed mission from March into early April, NASA officials said Saturday.\n\n“We will begin preparations for rollback, and this will take the March launch window out of consideration.” A NASA spokesperson confirmed to CBS News that a March launch is no longer possible and the teams have switched to rollback preparations.\n\nThe current launch period ends on March 11. The available launch dates next month are April 1, 3, 4, 5 and 6. Wiseman, Glover, Koch and Hansen originally hoped to launch early this month, but hydrogen leaks detected during an initial “wet dress countdown” rehearsal ultimately pushed the flight to March.",
+        "excerpts": [
+          "NASA’s Artemis II rocket hit by new problem, bumps moonshot into early April Engineers ran into problems repressurizing the Artemis II moon rocket’s upper stage helium tanks overnight Friday, a problem that will require rolling the huge rocket off the launch pad and back to its processing hangar for troubleshooting. The work will push the already delayed mission from March into early April, NASA officials said Saturday.\n\n“We will begin preparations for rollback, and this will take the March launch window out of consideration.” A NASA spokesperson confirmed to CBS News that a March launch is no longer possible and the teams have switched to rollback preparations.\n\nThe current launch period ends on March 11. The available launch dates next month are April 1, 3, 4, 5 and 6. Wiseman, Glover, Koch and Hansen originally hoped to launch early this month, but hydrogen leaks detected during an initial “wet dress countdown” rehearsal ultimately pushed the flight to March."
+        ],
+        "published": "2026-02-21T17:50:00Z",
+        "date_evidence": "published_before",
+        "best_rank": 5,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 5
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.166666666666666
+      }
+    ],
+    "indexes": {
+      "selected": 1,
+      "ok": 1,
+      "pending": 0,
+      "by_provider": [
+        {
+          "provider": "keenable",
+          "status": "ok",
+          "results": 5,
+          "latency_ms": 759
+        }
+      ]
+    },
+    "coverage": {
+      "pages": 5,
+      "exclusive": 5,
+      "corroborated": 0,
+      "by_group": {
+        "keenable": 5
+      },
+      "exclusive_by_group": {
+        "keenable": 5
+      },
+      "groups": 1
+    },
+    "merged_limit": 12,
+    "merged_total": 5,
+    "filters_applied": {
+      "as_of": {
+        "cutoff": "2026-03-15T00:00:00Z",
+        "dropped": 0,
+        "published_before": 5,
+        "same_day": 0,
+        "undated": 0,
+        "saved_after": 0,
+        "source": "key"
+      }
+    },
+    "as_of": "2026-03-15T00:00:00Z",
+    "use": "training"
+  },
+  "use": "training"
+}

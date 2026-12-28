@@ -1,0 +1,9 @@
+{
+  "probability": 0.85,
+  "reasoning": "Node.js typically follows a predictable release and LTS schedule, with major versions released every six months and promoted to LTS approximately six months after initial release. Given the briefing date in April 2026, it is likely that Node.js 26, if released around late 2025 or early 2026, would be promoted to LTS before June 1, 2026.",
+  "citations": [],
+  "searches": 0,
+  "reads": 0,
+  "results": 0,
+  "elapsed_seconds": 0.0
+}

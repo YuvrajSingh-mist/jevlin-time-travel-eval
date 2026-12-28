@@ -1,0 +1,24 @@
+{
+  "id": "677ebec2-7bf5-4d8b-add6-e6b87713e844",
+  "as_of": "2026-03-01T00:00:00+00:00",
+  "budget": {
+    "searches": 2,
+    "reads": 3,
+    "spend_micros": 100000
+  },
+  "used": {
+    "searches": 0,
+    "reads": 0,
+    "spend_micros": 0
+  },
+  "scopes": [
+    "search",
+    "read"
+  ],
+  "group_id": null,
+  "label": "tt-eval-oscars-picture-2026",
+  "parent_key_id": "a32ab3d8-282f-4130-919e-3b886c3baa7f",
+  "created_at": "2026-12-28T17:59:48.309834+00:00",
+  "expires_at": "2026-12-28T18:29:48+00:00",
+  "active": true
+}

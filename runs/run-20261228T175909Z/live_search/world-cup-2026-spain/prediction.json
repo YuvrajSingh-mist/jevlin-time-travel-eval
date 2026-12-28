@@ -1,0 +1,13 @@
+{
+  "probability": 0.58,
+  "reasoning": "Spain is currently the favorite to win the 2026 FIFA World Cup with market probabilities around 56-58% after reaching the final and defeating strong teams like France in the semifinals. Their strong defensive record and consistent knockout stage performance support this high probability. However, uncertainty remains as they face Argentina in the final, which tempers the probability below certainty.",
+  "citations": [
+    "https://worldcup2026odds.com/teams/spain-odds",
+    "https://espn.com/espn/print?id=48386952"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 15.14,
+  "provider": "keenable"
+}

@@ -1,0 +1,15 @@
+{
+  "probability": 0.0,
+  "reasoning": "Arsenal reached the 2026 UEFA Champions League final but lost to Paris Saint-Germain in a penalty shootout after a 1-1 draw in extra time. PSG won the shootout 4-3, confirming Arsenal did not win the final. Therefore, Arsenal did not win the 2026 UEFA Champions League.",
+  "citations": [
+    "https://en.wikipedia.org/wiki/2026%20UEFA%20Champions%20League%20final",
+    "https://aljazeera.com/sports/2026/5/30/psg-beat-arsenal-to-win-back-to-back-champions-league-titles-after-shootout",
+    "https://olympics.com/en/news/football-uefa-mens-champions-league-final-2026-arsenal-psg-results",
+    "https://reuters.com/sports/soccer/psg-retain-champions-league-title-with-shoot-out-win-over-arsenal-2026-05-30"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 6.25,
+  "provider": "keenable"
+}

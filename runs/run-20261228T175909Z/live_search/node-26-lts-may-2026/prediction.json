@@ -1,0 +1,15 @@
+{
+  "probability": 1.0,
+  "reasoning": "Node.js 26 was officially promoted to Long-Term Support (LTS) status on October 28, 2026, as version 26.13.0 'Lithium'. This is before the June 1, 2026 cutoff date, confirming that Node.js 26 will be LTS by that time. The release schedule and multiple sources confirm this LTS promotion date.",
+  "citations": [
+    "https://github.com/nodejs/Release?tab=readme-ov-file",
+    "https://github.com/nodejs/nodejs.org/blob/main/apps/site/pages/en/blog/release/v26.13.0.md",
+    "https://devopen.io/nodejs-26-lts",
+    "https://osseva.io/blog/nodejs-lts-schedule"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 6.7,
+  "provider": "keenable"
+}

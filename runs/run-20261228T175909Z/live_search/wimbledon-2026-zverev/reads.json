@@ -1,0 +1,87 @@
+{
+  "request_id": "01a2bdd0-b2b8-7494-b8b7-66722285cb30",
+  "as_of": null,
+  "pages": [
+    {
+      "url": "https://kalshi.com/markets/kxatp/mens-tournament-winner/kxatp-26wim",
+      "source_id": "s_71cc17ae53bdd022213b96c3f76377a0",
+      "status": "ok",
+      "provider": "tavily",
+      "title": "Jannik Sinner vs. Alexander Zverev Jul 12: Final Score & Market Recap | Kalshi",
+      "text": "\n# Wimbledon Men's Singles · Final Sinner vs Zverev\n\n## Jannik Sinner\n\n## Novak Djokovic\n\n## Alexander Zverev\n\n## Jannik Sinner vs. Alexander Zverev Odds\n\nFinal: Jannik Sinner beat Alexander Zverev 3 sets to 1. Traders on Kalshi had Jannik Sinner at 83% to win before the match.\n",
+      "offset": 0,
+      "next_offset": null,
+      "content_length": 279,
+      "reason": null,
+      "saved_at": null,
+      "saved_basis": null,
+      "saved_precision": null,
+      "copy_ref": null,
+      "published": null,
+      "date_evidence": null,
+      "attribution": null,
+      "tried": null
+    },
+    {
+      "url": "https://espn.com/betting/tennis/story/_/id/49072110/wimbledon-championship-odds-tennis-2026",
+      "source_id": "s_522f4f110821a024c874532485c8af52",
+      "status": "ok",
+      "provider": "tavily",
+      "title": "Wimbledon odds: Sinner odds-on to win men's title while women's side wide open - ESPN",
+      "text": "## ESPN\n\n# Wimbledon odds: Sinner odds-on to win men's title while women's side wide open\n\nSerena Williams once dominated women's tennis and attempted a comeback at the 2026 Wimbledon Championships as a 35-1 long shot before being ousted in the first round.\n\nWithout prime Serena, women's tennis has instead become a paragon of parity: The four remaining contenders for the Wimbledon title are +200 or longer, with Karolina Muchova leading the way, followed by Marta Kostyuk (+240), Coco Gauff (+250) and Linda Noskova (+350). The top five pretournament favorites - Aryna Sabalenka (+350), Elena Rybakina (+600), Iga Swiatek (+900), Jessica Pegula (10-1) and Mirra Andreeva (10-1) - have all been eliminated.\n\n## Editor's Picks\n\n## Wimbledon 2026: Schedule, how to watch, more Keith Jenkins\n\nIt's in contrast to the men's side, where Jannik Sinner has maintain his odds-on status throughout the tournament, improving from -175 at the start to -250 headed into the semifinals; he'll face off against all-time great Novak Djokovic, who holds +650 odds to win his record-extending 25th major title. Reigning French Open champion Alexander Zverev is the second-favorite at +320 after coming into Wimbledon at 14-1, while Cinderella story Arthur Fery has jumped all the way from 500-1 to 22-1.\n\n*Men's and women's odds by DK Sports have been updated and my differ from those stated above.*\n\n## 2026 Wimbeldon Championship Odds\n\n| (Seed) Women | Win | Finals | (Seed) Men | Win | Finals |\n| --- | --- | --- | --- | --- | --- |\n| (10) Karolina Muchova | +200 | -124 | (1) Jannik Sinner | -250 | -461 |\n| (12) Marta Kostyuk | +240 | -130 | (2) Alexander Zverev | +320 | -650 |\n| (7) Coco Gauff | +250 | +102 | (7) Novak Djokovic | +650 | +342 |\n| (9) Linda Noskova | +350 | +107 | Arthur Fery | 22-1 | +454 |",
+      "offset": 0,
+      "next_offset": null,
+      "content_length": 1800,
+      "reason": null,
+      "saved_at": null,
+      "saved_basis": null,
+      "saved_precision": null,
+      "copy_ref": null,
+      "published": null,
+      "date_evidence": null,
+      "attribution": null,
+      "tried": null
+    }
+  ],
+  "usage": {
+    "cost_micros": 4000,
+    "cache_hit": null,
+    "latency_ms": 1288
+  },
+  "raw": {
+    "request_id": "01a2bdd0-b2b8-7494-b8b7-66722285cb30",
+    "pages": [
+      {
+        "source_id": "s_71cc17ae53bdd022213b96c3f76377a0",
+        "url": "https://kalshi.com/markets/kxatp/mens-tournament-winner/kxatp-26wim",
+        "title": "Jannik Sinner vs. Alexander Zverev Jul 12: Final Score & Market Recap | Kalshi",
+        "status": "ok",
+        "content": "\n# Wimbledon Men's Singles · Final Sinner vs Zverev\n\n## Jannik Sinner\n\n## Novak Djokovic\n\n## Alexander Zverev\n\n## Jannik Sinner vs. Alexander Zverev Odds\n\nFinal: Jannik Sinner beat Alexander Zverev 3 sets to 1. Traders on Kalshi had Jannik Sinner at 83% to win before the match.\n",
+        "offset": 0,
+        "next_offset": null,
+        "content_length": 279,
+        "provider": "tavily",
+        "cached": false,
+        "cost_micros": 2000
+      },
+      {
+        "source_id": "s_522f4f110821a024c874532485c8af52",
+        "url": "https://espn.com/betting/tennis/story/_/id/49072110/wimbledon-championship-odds-tennis-2026",
+        "title": "Wimbledon odds: Sinner odds-on to win men's title while women's side wide open - ESPN",
+        "status": "ok",
+        "content": "## ESPN\n\n# Wimbledon odds: Sinner odds-on to win men's title while women's side wide open\n\nSerena Williams once dominated women's tennis and attempted a comeback at the 2026 Wimbledon Championships as a 35-1 long shot before being ousted in the first round.\n\nWithout prime Serena, women's tennis has instead become a paragon of parity: The four remaining contenders for the Wimbledon title are +200 or longer, with Karolina Muchova leading the way, followed by Marta Kostyuk (+240), Coco Gauff (+250) and Linda Noskova (+350). The top five pretournament favorites - Aryna Sabalenka (+350), Elena Rybakina (+600), Iga Swiatek (+900), Jessica Pegula (10-1) and Mirra Andreeva (10-1) - have all been eliminated.\n\n## Editor's Picks\n\n## Wimbledon 2026: Schedule, how to watch, more Keith Jenkins\n\nIt's in contrast to the men's side, where Jannik Sinner has maintain his odds-on status throughout the tournament, improving from -175 at the start to -250 headed into the semifinals; he'll face off against all-time great Novak Djokovic, who holds +650 odds to win his record-extending 25th major title. Reigning French Open champion Alexander Zverev is the second-favorite at +320 after coming into Wimbledon at 14-1, while Cinderella story Arthur Fery has jumped all the way from 500-1 to 22-1.\n\n*Men's and women's odds by DK Sports have been updated and my differ from those stated above.*\n\n## 2026 Wimbeldon Championship Odds\n\n| (Seed) Women | Win | Finals | (Seed) Men | Win | Finals |\n| --- | --- | --- | --- | --- | --- |\n| (10) Karolina Muchova | +200 | -124 | (1) Jannik Sinner | -250 | -461 |\n| (12) Marta Kostyuk | +240 | -130 | (2) Alexander Zverev | +320 | -650 |\n| (7) Coco Gauff | +250 | +102 | (7) Novak Djokovic | +650 | +342 |\n| (9) Linda Noskova | +350 | +107 | Arthur Fery | 22-1 | +454 |",
+        "offset": 0,
+        "next_offset": null,
+        "content_length": 1800,
+        "provider": "tavily",
+        "cached": false,
+        "cost_micros": 2000
+      }
+    ],
+    "usage": {
+      "cost_micros": 4000,
+      "latency_ms": 1288
+    }
+  },
+  "use": null
+}

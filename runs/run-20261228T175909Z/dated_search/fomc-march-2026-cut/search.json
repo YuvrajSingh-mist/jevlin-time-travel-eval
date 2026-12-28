@@ -1,0 +1,477 @@
+{
+  "request_id": "01a2bdcf-13c5-71fd-af45-8a2a5b2a455b",
+  "as_of": "2026-03-01T00:00:00+00:00",
+  "candidates": [
+    {
+      "provider": "keenable",
+      "kind": "retrieval",
+      "status": "ok",
+      "citations": [
+        {
+          "url": "https://am.jpmorgan.com/us/en/asset-management/institutional/insights/market-insights/market-updates/on-the-minds-of-investors/when-will-the-federal-reserve-start-cutting-interest-rates",
+          "title": "When will the Federal Reserve start cutting interest rates?",
+          "snippet": "All things considered; we stick to our base case for three rate reductions this year beginning in June. As widely anticipated, the Federal Open Market Committee (FOMC) voted to leave the Federal funds rate unchanged at a target range of 5.25%-5.50% at its March meeting. The statement language was largely unchanged, with slight adjustments acknowledging the recent labor market strength and maintained its commentary that inflation has eased but remains elevated.\n\nImportantly, there is still a clear bias to cut rates from the committee. At the press conference, Federal Reserve (Fed) Chairman Jerome Powell emphasized this message; the committee views current policy rates as restrictive, which should allow inflation to return to trend over time. That said, the committee will be cautious about cutting interest rates prematurely if growth remains strong and labor markets remain tight. When asked about the balance sheet, Chairman Powell indicated that a decision to slow quantitative tightening would be made “fairly soon,” as a slower pace of balance sheet reduction would reduce the risk of short-term rate volatility bringing quantitative tightening to a premature end.",
+          "published": null,
+          "date_evidence": "undated",
+          "saved_at": "2024-12-04T18:36:00+00:00"
+        },
+        {
+          "url": "https://livemint.com/global/the-fed-pencils-in-2-rate-cuts-anything-could-happen/amp-11742439538453.html",
+          "title": "The Fed pencils in 2 rate cuts. Anything could happen. | Mint",
+          "snippet": "The Fed pencils in 2 rate cuts. Anything could happen. The central bank is leaving itself room to navigate, given economic and policy uncertainty.   Gift this article  Fed officials essentially project stagflation this year, with both lower growth and higher inflation. Fed officials essentially project stagflation this year, with both lower growth and higher inflation. Federal Reserve officials didn’t alter interest rates this week, and investors shouldn’t get too comfortable with their projections for two rate cuts later this year. That is because the economic outlook remains highly uncertain, a point Fed Chair Jerome Powell made repeatedly at a press conference Wednesday following the March 18-19 Federal Open Market Committee Meeting. Federal Reserve officials didn’t alter interest rates this week, and investors shouldn’t get too comfortable with their projections for two rate cuts later this year. That is because the economic outlook remains highly uncertain, a point Fed Chair Jerome Powell made repeatedly at a press conference Wednesday following the March 18-19 Federal Open Market Committee Meeting. FOMC members voted unanimously on Wednesday to hold the target range for the federal-funds rate at 4.25% to 4.5%, and once again penciled in a median forecast for two rate cuts in 2025, as they did in December. But significant changes, announced and expected, in federal policies on trade, immigration, and fiscal spending mean rate expectations could change later this year.",
+          "published": "2025-03-20T03:11:28+00:00",
+          "date_evidence": "published_before",
+          "saved_at": "2025-03-20T13:35:25+00:00"
+        },
+        {
+          "url": "https://english.moef.go.kr/pc/selectTbPressCenterDtl.do?boardCd=N0001&seq=5813",
+          "title": "Ministry of Economy and Finance",
+          "snippet": "Deputy Prime Minister Choi Sang-mok presided over the Emergency Meeting on Macroeconomic and Financial Stability[1] on March 21 in Seoul to review the U.S. Federal Open Market Committee (FOMC)’s decision to maintain interest rates and its implications on the financial markets at home and abroad as well as government’s responses. At the FOMC meeting, the Federal Reserve (Fed) determined to keep its benchmark rate on hold (a range of 5.25%-5.5%) for the fifth consecutive time and maintained its projection for 75 basis point rate cut this year. The Fed Chair Jerome Powell pointed out during the press conference that the interest rate is at its peak, noting that it would be appropriate to start a policy shift at some point this year.",
+          "published": null,
+          "date_evidence": "undated",
+          "saved_at": "2024-11-11T18:21:20+00:00"
+        },
+        {
+          "url": "https://centralbanking.com/central-banks/monetary-policy/7972529/fomc-holds-rates-amid-uncertainty-and-stagflation-risks",
+          "title": "FOMC holds rates amid uncertainty and stagflation risks",
+          "snippet": "The US Federal Open Market Committee (FOMC) voted unanimously today (March 19) to hold the target for the federal funds rate at 4.25–4.5%. The median expected federal funds rates for 2025, 2026, 2027 and the long run were all unchanged from December at 3.9%, 3.4%, 3.1% and 3% respectively. The chair of the Federal Reserve, Jerome Powell, said there had been little change in the projected path of policy because weaker growth and higher inflation were offsetting each other somewhat.",
+          "published": "2025-03-19T21:18:00+00:00",
+          "date_evidence": "published_before",
+          "saved_at": "2025-09-06T13:50:29+00:00"
+        },
+        {
+          "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/on-the-minds-of-investors/what-is-next-for-the-federal-reserve",
+          "title": "What is next for the Federal Reserve?",
+          "snippet": "At its first meeting of 2026, the Federal Open Market Committee (FOMC) voted to leave the federal funds rate unchanged at a target range of 3.50%–3.75%. There were two dissents, with Governors Miran and Waller voting in favor of a 25bp rate cut.\n\nFrom here, we think the Federal Reserve is well positioned to remain on hold through 1H26, at least. Changes to the statement language imply that the Committee views the challenges facing its inflation and employment mandates as balanced and current policy as near neutral.",
+          "published": null,
+          "date_evidence": "undated",
+          "saved_at": "2026-02-09T08:13:55+00:00"
+        }
+      ],
+      "answer": null
+    }
+  ],
+  "merged": [
+    {
+      "url": "https://am.jpmorgan.com/us/en/asset-management/institutional/insights/market-insights/market-updates/on-the-minds-of-investors/when-will-the-federal-reserve-start-cutting-interest-rates",
+      "title": "When will the Federal Reserve start cutting interest rates?",
+      "snippet": "All things considered; we stick to our base case for three rate reductions this year beginning in June. As widely anticipated, the Federal Open Market Committee (FOMC) voted to leave the Federal funds rate unchanged at a target range of 5.25%-5.50% at its March meeting. The statement language was largely unchanged, with slight adjustments acknowledging the recent labor market strength and maintained its commentary that inflation has eased but remains elevated.\n\nImportantly, there is still a clear bias to cut rates from the committee. At the press conference, Federal Reserve (Fed) Chairman Jerome Powell emphasized this message; the committee views current policy rates as restrictive, which should allow inflation to return to trend over time. That said, the committee will be cautious about cutting interest rates prematurely if growth remains strong and labor markets remain tight. When asked about the balance sheet, Chairman Powell indicated that a decision to slow quantitative tightening would be made “fairly soon,” as a slower pace of balance sheet reduction would reduce the risk of short-term rate volatility bringing quantitative tightening to a premature end.",
+      "published": null,
+      "date_evidence": "undated",
+      "canonical_url": "https://am.jpmorgan.com/us/en/asset-management/institutional/insights/market-insights/market-updates/on-the-minds-of-investors/when-will-the-federal-reserve-start-cutting-interest-rates",
+      "source_id": "s_561f3e62aa4a81975a202a2359b78dbf",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 1,
+          "form": null
+        }
+      ]
+    },
+    {
+      "url": "https://livemint.com/global/the-fed-pencils-in-2-rate-cuts-anything-could-happen/amp-11742439538453.html",
+      "title": "The Fed pencils in 2 rate cuts. Anything could happen. | Mint",
+      "snippet": "The Fed pencils in 2 rate cuts. Anything could happen. The central bank is leaving itself room to navigate, given economic and policy uncertainty.   Gift this article  Fed officials essentially project stagflation this year, with both lower growth and higher inflation. Fed officials essentially project stagflation this year, with both lower growth and higher inflation. Federal Reserve officials didn’t alter interest rates this week, and investors shouldn’t get too comfortable with their projections for two rate cuts later this year. That is because the economic outlook remains highly uncertain, a point Fed Chair Jerome Powell made repeatedly at a press conference Wednesday following the March 18-19 Federal Open Market Committee Meeting. Federal Reserve officials didn’t alter interest rates this week, and investors shouldn’t get too comfortable with their projections for two rate cuts later this year. That is because the economic outlook remains highly uncertain, a point Fed Chair Jerome Powell made repeatedly at a press conference Wednesday following the March 18-19 Federal Open Market Committee Meeting. FOMC members voted unanimously on Wednesday to hold the target range for the…",
+      "published": "2025-03-20T03:11:28+00:00",
+      "date_evidence": "published_before",
+      "canonical_url": "https://livemint.com/global/the-fed-pencils-in-2-rate-cuts-anything-could-happen/amp-11742439538453.html",
+      "source_id": "s_883ef33e0f23fa8053d337b4c4bbce36",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 2,
+          "form": null
+        }
+      ]
+    },
+    {
+      "url": "https://english.moef.go.kr/pc/selectTbPressCenterDtl.do?boardCd=N0001&seq=5813",
+      "title": "Ministry of Economy and Finance",
+      "snippet": "Deputy Prime Minister Choi Sang-mok presided over the Emergency Meeting on Macroeconomic and Financial Stability[1] on March 21 in Seoul to review the U.S. Federal Open Market Committee (FOMC)’s decision to maintain interest rates and its implications on the financial markets at home and abroad as well as government’s responses. At the FOMC meeting, the Federal Reserve (Fed) determined to keep its benchmark rate on hold (a range of 5.25%-5.5%) for the fifth consecutive time and maintained its projection for 75 basis point rate cut this year. The Fed Chair Jerome Powell pointed out during the press conference that the interest rate is at its peak, noting that it would be appropriate to start a policy shift at some point this year.",
+      "published": null,
+      "date_evidence": "undated",
+      "canonical_url": "https://english.moef.go.kr/pc/selectTbPressCenterDtl.do?boardCd=N0001&seq=5813",
+      "source_id": "s_424bf224ab7e9f8ec2e742bc3ce97e42",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 3,
+          "form": null
+        }
+      ]
+    },
+    {
+      "url": "https://centralbanking.com/central-banks/monetary-policy/7972529/fomc-holds-rates-amid-uncertainty-and-stagflation-risks",
+      "title": "FOMC holds rates amid uncertainty and stagflation risks",
+      "snippet": "The US Federal Open Market Committee (FOMC) voted unanimously today (March 19) to hold the target for the federal funds rate at 4.25–4.5%. The median expected federal funds rates for 2025, 2026, 2027 and the long run were all unchanged from December at 3.9%, 3.4%, 3.1% and 3% respectively. The chair of the Federal Reserve, Jerome Powell, said there had been little change in the projected path of policy because weaker growth and higher inflation were offsetting each other somewhat.",
+      "published": "2025-03-19T21:18:00+00:00",
+      "date_evidence": "published_before",
+      "canonical_url": "https://centralbanking.com/central-banks/monetary-policy/7972529/fomc-holds-rates-amid-uncertainty-and-stagflation-risks",
+      "source_id": "s_2b9dbba1bbe293b8d84e9d7f722e19ab",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 4,
+          "form": null
+        }
+      ]
+    },
+    {
+      "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/on-the-minds-of-investors/what-is-next-for-the-federal-reserve",
+      "title": "What is next for the Federal Reserve?",
+      "snippet": "At its first meeting of 2026, the Federal Open Market Committee (FOMC) voted to leave the federal funds rate unchanged at a target range of 3.50%–3.75%. There were two dissents, with Governors Miran and Waller voting in favor of a 25bp rate cut.\n\nFrom here, we think the Federal Reserve is well positioned to remain on hold through 1H26, at least. Changes to the statement language imply that the Committee views the challenges facing its inflation and employment mandates as balanced and current policy as near neutral.",
+      "published": null,
+      "date_evidence": "undated",
+      "canonical_url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/on-the-minds-of-investors/what-is-next-for-the-federal-reserve",
+      "source_id": "s_2d859d88be473bd6789f508ed464ee76",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 5,
+          "form": null
+        }
+      ]
+    }
+  ],
+  "filters_applied": {
+    "cutoff": "2026-03-01T00:00:00+00:00",
+    "source": "key",
+    "dropped": 0,
+    "dropped_undated": null,
+    "published_before": 2,
+    "same_day": 0,
+    "undated": 3
+  },
+  "usage": {
+    "cost_micros": 4000,
+    "cache_hit": false,
+    "latency_ms": 678
+  },
+  "raw": {
+    "request_id": "01a2bdcf-13c5-71fd-af45-8a2a5b2a455b",
+    "query": "Federal Reserve FOMC March 2026 interest rate decision cut hold",
+    "chosen": 0,
+    "candidates": [
+      {
+        "provider": "keenable",
+        "model": "time-machine",
+        "kind": "retrieval",
+        "tier": "extended",
+        "route": "keenable-time-machine",
+        "saved_basis": "capture",
+        "saved_precision": "second",
+        "citations": [
+          {
+            "url": "https://am.jpmorgan.com/us/en/asset-management/institutional/insights/market-insights/market-updates/on-the-minds-of-investors/when-will-the-federal-reserve-start-cutting-interest-rates",
+            "domain": "jpmorgan.com",
+            "title": "When will the Federal Reserve start cutting interest rates?",
+            "snippet": "All things considered; we stick to our base case for three rate reductions this year beginning in June. As widely anticipated, the Federal Open Market Committee (FOMC) voted to leave the Federal funds rate unchanged at a target range of 5.25%-5.50% at its March meeting. The statement language was largely unchanged, with slight adjustments acknowledging the recent labor market strength and maintained its commentary that inflation has eased but remains elevated.\n\nImportantly, there is still a clear bias to cut rates from the committee. At the press conference, Federal Reserve (Fed) Chairman Jerome Powell emphasized this message; the committee views current policy rates as restrictive, which should allow inflation to return to trend over time. That said, the committee will be cautious about cutting interest rates prematurely if growth remains strong and labor markets remain tight. When asked about the balance sheet, Chairman Powell indicated that a decision to slow quantitative tightening would be made “fairly soon,” as a slower pace of balance sheet reduction would reduce the risk of short-term rate volatility bringing quantitative tightening to a premature end.",
+            "rank": 1,
+            "date_evidence": "undated",
+            "saved_at": "2024-12-04T18:36:00Z"
+          },
+          {
+            "url": "https://livemint.com/global/the-fed-pencils-in-2-rate-cuts-anything-could-happen/amp-11742439538453.html",
+            "domain": "livemint.com",
+            "title": "The Fed pencils in 2 rate cuts. Anything could happen. | Mint",
+            "snippet": "The Fed pencils in 2 rate cuts. Anything could happen. The central bank is leaving itself room to navigate, given economic and policy uncertainty.   Gift this article  Fed officials essentially project stagflation this year, with both lower growth and higher inflation. Fed officials essentially project stagflation this year, with both lower growth and higher inflation. Federal Reserve officials didn’t alter interest rates this week, and investors shouldn’t get too comfortable with their projections for two rate cuts later this year. That is because the economic outlook remains highly uncertain, a point Fed Chair Jerome Powell made repeatedly at a press conference Wednesday following the March 18-19 Federal Open Market Committee Meeting. Federal Reserve officials didn’t alter interest rates this week, and investors shouldn’t get too comfortable with their projections for two rate cuts later this year. That is because the economic outlook remains highly uncertain, a point Fed Chair Jerome Powell made repeatedly at a press conference Wednesday following the March 18-19 Federal Open Market Committee Meeting. FOMC members voted unanimously on Wednesday to hold the target range for the federal-funds rate at 4.25% to 4.5%, and once again penciled in a median forecast for two rate cuts in 2025, as they did in December. But significant changes, announced and expected, in federal policies on trade, immigration, and fiscal spending mean rate expectations could change later this year.",
+            "rank": 2,
+            "published": "2025-03-20T03:11:28Z",
+            "date_evidence": "published_before",
+            "saved_at": "2025-03-20T13:35:25Z"
+          },
+          {
+            "url": "https://english.moef.go.kr/pc/selectTbPressCenterDtl.do?boardCd=N0001&seq=5813",
+            "domain": "go.kr",
+            "title": "Ministry of Economy and Finance",
+            "snippet": "Deputy Prime Minister Choi Sang-mok presided over the Emergency Meeting on Macroeconomic and Financial Stability[1] on March 21 in Seoul to review the U.S. Federal Open Market Committee (FOMC)’s decision to maintain interest rates and its implications on the financial markets at home and abroad as well as government’s responses. At the FOMC meeting, the Federal Reserve (Fed) determined to keep its benchmark rate on hold (a range of 5.25%-5.5%) for the fifth consecutive time and maintained its projection for 75 basis point rate cut this year. The Fed Chair Jerome Powell pointed out during the press conference that the interest rate is at its peak, noting that it would be appropriate to start a policy shift at some point this year.",
+            "rank": 3,
+            "date_evidence": "undated",
+            "saved_at": "2024-11-11T18:21:20Z"
+          },
+          {
+            "url": "https://centralbanking.com/central-banks/monetary-policy/7972529/fomc-holds-rates-amid-uncertainty-and-stagflation-risks",
+            "domain": "centralbanking.com",
+            "title": "FOMC holds rates amid uncertainty and stagflation risks",
+            "snippet": "The US Federal Open Market Committee (FOMC) voted unanimously today (March 19) to hold the target for the federal funds rate at 4.25–4.5%. The median expected federal funds rates for 2025, 2026, 2027 and the long run were all unchanged from December at 3.9%, 3.4%, 3.1% and 3% respectively. The chair of the Federal Reserve, Jerome Powell, said there had been little change in the projected path of policy because weaker growth and higher inflation were offsetting each other somewhat.",
+            "rank": 4,
+            "published": "2025-03-19T21:18:00Z",
+            "date_evidence": "published_before",
+            "saved_at": "2025-09-06T13:50:29Z"
+          },
+          {
+            "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/on-the-minds-of-investors/what-is-next-for-the-federal-reserve",
+            "domain": "jpmorgan.com",
+            "title": "What is next for the Federal Reserve?",
+            "snippet": "At its first meeting of 2026, the Federal Open Market Committee (FOMC) voted to leave the federal funds rate unchanged at a target range of 3.50%–3.75%. There were two dissents, with Governors Miran and Waller voting in favor of a 25bp rate cut.\n\nFrom here, we think the Federal Reserve is well positioned to remain on hold through 1H26, at least. Changes to the statement language imply that the Committee views the challenges facing its inflation and employment mandates as balanced and current policy as near neutral.",
+            "rank": 5,
+            "date_evidence": "undated",
+            "saved_at": "2026-02-09T08:13:55Z"
+          }
+        ],
+        "usage": {
+          "search_calls": 1
+        },
+        "cost_micros": 4000,
+        "cost_source": "modeled",
+        "latency": {
+          "ttfb_ms": 673,
+          "total_ms": 673
+        },
+        "status": "ok"
+      }
+    ],
+    "signals": {
+      "referee": [
+        {
+          "provider": "keenable",
+          "status": "ok",
+          "has_answer": false,
+          "is_refusal": false,
+          "answer_words": 0,
+          "citation_count": 5,
+          "distinct_domains": 4,
+          "citation_density": 0,
+          "dead_citations": 0,
+          "unknown_citations": 5,
+          "recency_ok": true,
+          "dated_citations": 2,
+          "latency_ms": 673,
+          "cost_micros": 4000,
+          "score": 0.8333333333333334
+        }
+      ],
+      "consensus": {
+        "per_candidate": [
+          {
+            "provider": "keenable",
+            "overlap": 0,
+            "coverage": 1,
+            "corroborated_citations": 0,
+            "orphan_citations": 5,
+            "outlier": false
+          }
+        ],
+        "union_domains": 4,
+        "shared_domains": 0,
+        "agreement_ratio": 0,
+        "contested": false
+      },
+      "ranking": [
+        {
+          "index": 0,
+          "provider": "keenable",
+          "score": 2.444444444444444,
+          "base_score": 2.444444444444444
+        }
+      ]
+    },
+    "decision": {
+      "mode": "rank",
+      "tier": "balanced",
+      "provider_set": "keenable",
+      "providers": [
+        "keenable"
+      ],
+      "propensity": 1,
+      "router_version": "none",
+      "ranker_version": "fallback-heuristic-v1",
+      "requested": true,
+      "build": {
+        "version": "28897de",
+        "config_hash": "d90ae7bb2dff"
+      },
+      "rank": {
+        "mode": "auto",
+        "status": "off",
+        "latency_ms": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_micros": 0,
+        "used_objective": false,
+        "pages_ranked": 0,
+        "seed": 0,
+        "pool_pages": 5,
+        "protected_pages": 0,
+        "ids_dropped": 0,
+        "exclusive_pages": 5,
+        "top3_shared": {
+          "keenable": 0
+        }
+      }
+    },
+    "usage": {
+      "cost_micros": 4000,
+      "latency_ms": 678,
+      "cache_hit": false,
+      "deadline_hit": false,
+      "byok": false,
+      "rank_cost_micros": 0
+    },
+    "merged": [
+      {
+        "result_id": "r_c8eabee7fab024b8c405764373e1fe91",
+        "source_id": "s_561f3e62aa4a81975a202a2359b78dbf",
+        "url": "https://am.jpmorgan.com/us/en/asset-management/institutional/insights/market-insights/market-updates/on-the-minds-of-investors/when-will-the-federal-reserve-start-cutting-interest-rates",
+        "canonical_url": "https://am.jpmorgan.com/us/en/asset-management/institutional/insights/market-insights/market-updates/on-the-minds-of-investors/when-will-the-federal-reserve-start-cutting-interest-rates",
+        "domain": "jpmorgan.com",
+        "title": "When will the Federal Reserve start cutting interest rates?",
+        "excerpt": "All things considered; we stick to our base case for three rate reductions this year beginning in June. As widely anticipated, the Federal Open Market Committee (FOMC) voted to leave the Federal funds rate unchanged at a target range of 5.25%-5.50% at its March meeting. The statement language was largely unchanged, with slight adjustments acknowledging the recent labor market strength and maintained its commentary that inflation has eased but remains elevated.\n\nImportantly, there is still a clear bias to cut rates from the committee. At the press conference, Federal Reserve (Fed) Chairman Jerome Powell emphasized this message; the committee views current policy rates as restrictive, which should allow inflation to return to trend over time. That said, the committee will be cautious about cutting interest rates prematurely if growth remains strong and labor markets remain tight. When asked about the balance sheet, Chairman Powell indicated that a decision to slow quantitative tightening would be made “fairly soon,” as a slower pace of balance sheet reduction would reduce the risk of short-term rate volatility bringing quantitative tightening to a premature end.",
+        "excerpts": [
+          "All things considered; we stick to our base case for three rate reductions this year beginning in June. As widely anticipated, the Federal Open Market Committee (FOMC) voted to leave the Federal funds rate unchanged at a target range of 5.25%-5.50% at its March meeting. The statement language was largely unchanged, with slight adjustments acknowledging the recent labor market strength and maintained its commentary that inflation has eased but remains elevated.\n\nImportantly, there is still a clear bias to cut rates from the committee. At the press conference, Federal Reserve (Fed) Chairman Jerome Powell emphasized this message; the committee views current policy rates as restrictive, which should allow inflation to return to trend over time. That said, the committee will be cautious about cutting interest rates prematurely if growth remains strong and labor markets remain tight. When asked about the balance sheet, Chairman Powell indicated that a decision to slow quantitative tightening would be made “fairly soon,” as a slower pace of balance sheet reduction would reduce the risk of short-term rate volatility bringing quantitative tightening to a premature end."
+        ],
+        "date_evidence": "undated",
+        "best_rank": 1,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 1
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.5
+      },
+      {
+        "result_id": "r_446eddc3adbae57e08d42fd8a6e754aa",
+        "source_id": "s_883ef33e0f23fa8053d337b4c4bbce36",
+        "url": "https://livemint.com/global/the-fed-pencils-in-2-rate-cuts-anything-could-happen/amp-11742439538453.html",
+        "canonical_url": "https://livemint.com/global/the-fed-pencils-in-2-rate-cuts-anything-could-happen/amp-11742439538453.html",
+        "domain": "livemint.com",
+        "title": "The Fed pencils in 2 rate cuts. Anything could happen. | Mint",
+        "excerpt": "The Fed pencils in 2 rate cuts. Anything could happen. The central bank is leaving itself room to navigate, given economic and policy uncertainty.   Gift this article  Fed officials essentially project stagflation this year, with both lower growth and higher inflation. Fed officials essentially project stagflation this year, with both lower growth and higher inflation. Federal Reserve officials didn’t alter interest rates this week, and investors shouldn’t get too comfortable with their projections for two rate cuts later this year. That is because the economic outlook remains highly uncertain, a point Fed Chair Jerome Powell made repeatedly at a press conference Wednesday following the March 18-19 Federal Open Market Committee Meeting. Federal Reserve officials didn’t alter interest rates this week, and investors shouldn’t get too comfortable with their projections for two rate cuts later this year. That is because the economic outlook remains highly uncertain, a point Fed Chair Jerome Powell made repeatedly at a press conference Wednesday following the March 18-19 Federal Open Market Committee Meeting. FOMC members voted unanimously on Wednesday to hold the target range for the…",
+        "excerpts": [
+          "The Fed pencils in 2 rate cuts. Anything could happen. The central bank is leaving itself room to navigate, given economic and policy uncertainty.   Gift this article  Fed officials essentially project stagflation this year, with both lower growth and higher inflation. Fed officials essentially project stagflation this year, with both lower growth and higher inflation. Federal Reserve officials didn’t alter interest rates this week, and investors shouldn’t get too comfortable with their projections for two rate cuts later this year. That is because the economic outlook remains highly uncertain, a point Fed Chair Jerome Powell made repeatedly at a press conference Wednesday following the March 18-19 Federal Open Market Committee Meeting. Federal Reserve officials didn’t alter interest rates this week, and investors shouldn’t get too comfortable with their projections for two rate cuts later this year. That is because the economic outlook remains highly uncertain, a point Fed Chair Jerome Powell made repeatedly at a press conference Wednesday following the March 18-19 Federal Open Market Committee Meeting. FOMC members voted unanimously on Wednesday to hold the target range for the…"
+        ],
+        "published": "2025-03-20T03:11:28Z",
+        "date_evidence": "published_before",
+        "best_rank": 2,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 2
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.333333333333334
+      },
+      {
+        "result_id": "r_39e2071b9658b650a1bd087b534e4989",
+        "source_id": "s_424bf224ab7e9f8ec2e742bc3ce97e42",
+        "url": "https://english.moef.go.kr/pc/selectTbPressCenterDtl.do?boardCd=N0001&seq=5813",
+        "canonical_url": "https://english.moef.go.kr/pc/selectTbPressCenterDtl.do?boardCd=N0001&seq=5813",
+        "domain": "go.kr",
+        "title": "Ministry of Economy and Finance",
+        "excerpt": "Deputy Prime Minister Choi Sang-mok presided over the Emergency Meeting on Macroeconomic and Financial Stability[1] on March 21 in Seoul to review the U.S. Federal Open Market Committee (FOMC)’s decision to maintain interest rates and its implications on the financial markets at home and abroad as well as government’s responses. At the FOMC meeting, the Federal Reserve (Fed) determined to keep its benchmark rate on hold (a range of 5.25%-5.5%) for the fifth consecutive time and maintained its projection for 75 basis point rate cut this year. The Fed Chair Jerome Powell pointed out during the press conference that the interest rate is at its peak, noting that it would be appropriate to start a policy shift at some point this year.",
+        "excerpts": [
+          "Deputy Prime Minister Choi Sang-mok presided over the Emergency Meeting on Macroeconomic and Financial Stability[1] on March 21 in Seoul to review the U.S. Federal Open Market Committee (FOMC)’s decision to maintain interest rates and its implications on the financial markets at home and abroad as well as government’s responses. At the FOMC meeting, the Federal Reserve (Fed) determined to keep its benchmark rate on hold (a range of 5.25%-5.5%) for the fifth consecutive time and maintained its projection for 75 basis point rate cut this year. The Fed Chair Jerome Powell pointed out during the press conference that the interest rate is at its peak, noting that it would be appropriate to start a policy shift at some point this year."
+        ],
+        "date_evidence": "undated",
+        "best_rank": 3,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 3
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.25
+      },
+      {
+        "result_id": "r_ca03de9ad4ff18075a99cb04b6b70e37",
+        "source_id": "s_2b9dbba1bbe293b8d84e9d7f722e19ab",
+        "url": "https://centralbanking.com/central-banks/monetary-policy/7972529/fomc-holds-rates-amid-uncertainty-and-stagflation-risks",
+        "canonical_url": "https://centralbanking.com/central-banks/monetary-policy/7972529/fomc-holds-rates-amid-uncertainty-and-stagflation-risks",
+        "domain": "centralbanking.com",
+        "title": "FOMC holds rates amid uncertainty and stagflation risks",
+        "excerpt": "The US Federal Open Market Committee (FOMC) voted unanimously today (March 19) to hold the target for the federal funds rate at 4.25–4.5%. The median expected federal funds rates for 2025, 2026, 2027 and the long run were all unchanged from December at 3.9%, 3.4%, 3.1% and 3% respectively. The chair of the Federal Reserve, Jerome Powell, said there had been little change in the projected path of policy because weaker growth and higher inflation were offsetting each other somewhat.",
+        "excerpts": [
+          "The US Federal Open Market Committee (FOMC) voted unanimously today (March 19) to hold the target for the federal funds rate at 4.25–4.5%. The median expected federal funds rates for 2025, 2026, 2027 and the long run were all unchanged from December at 3.9%, 3.4%, 3.1% and 3% respectively. The chair of the Federal Reserve, Jerome Powell, said there had been little change in the projected path of policy because weaker growth and higher inflation were offsetting each other somewhat."
+        ],
+        "published": "2025-03-19T21:18:00Z",
+        "date_evidence": "published_before",
+        "best_rank": 4,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 4
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.2
+      },
+      {
+        "result_id": "r_34336de81a15b6d2262d3604834436f6",
+        "source_id": "s_2d859d88be473bd6789f508ed464ee76",
+        "url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/on-the-minds-of-investors/what-is-next-for-the-federal-reserve",
+        "canonical_url": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/on-the-minds-of-investors/what-is-next-for-the-federal-reserve",
+        "domain": "jpmorgan.com",
+        "title": "What is next for the Federal Reserve?",
+        "excerpt": "At its first meeting of 2026, the Federal Open Market Committee (FOMC) voted to leave the federal funds rate unchanged at a target range of 3.50%–3.75%. There were two dissents, with Governors Miran and Waller voting in favor of a 25bp rate cut.\n\nFrom here, we think the Federal Reserve is well positioned to remain on hold through 1H26, at least. Changes to the statement language imply that the Committee views the challenges facing its inflation and employment mandates as balanced and current policy as near neutral.",
+        "excerpts": [
+          "At its first meeting of 2026, the Federal Open Market Committee (FOMC) voted to leave the federal funds rate unchanged at a target range of 3.50%–3.75%. There were two dissents, with Governors Miran and Waller voting in favor of a 25bp rate cut.\n\nFrom here, we think the Federal Reserve is well positioned to remain on hold through 1H26, at least. Changes to the statement language imply that the Committee views the challenges facing its inflation and employment mandates as balanced and current policy as near neutral."
+        ],
+        "date_evidence": "undated",
+        "best_rank": 5,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 5
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.166666666666666
+      }
+    ],
+    "indexes": {
+      "selected": 1,
+      "ok": 1,
+      "pending": 0,
+      "by_provider": [
+        {
+          "provider": "keenable",
+          "status": "ok",
+          "results": 5,
+          "latency_ms": 673
+        }
+      ]
+    },
+    "coverage": {
+      "pages": 5,
+      "exclusive": 5,
+      "corroborated": 0,
+      "by_group": {
+        "keenable": 5
+      },
+      "exclusive_by_group": {
+        "keenable": 5
+      },
+      "groups": 1
+    },
+    "merged_limit": 12,
+    "merged_total": 5,
+    "filters_applied": {
+      "as_of": {
+        "cutoff": "2026-03-01T00:00:00Z",
+        "dropped": 0,
+        "published_before": 2,
+        "same_day": 0,
+        "undated": 3,
+        "saved_after": 0,
+        "source": "key"
+      }
+    },
+    "as_of": "2026-03-01T00:00:00Z",
+    "use": "training"
+  },
+  "use": "training"
+}

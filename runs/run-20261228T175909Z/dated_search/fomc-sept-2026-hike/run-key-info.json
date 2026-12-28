@@ -1,0 +1,24 @@
+{
+  "id": "5f4ef5c1-6148-4bcc-a154-fccb97cccad5",
+  "as_of": "2026-09-01T00:00:00+00:00",
+  "budget": {
+    "searches": 2,
+    "reads": 3,
+    "spend_micros": 100000
+  },
+  "used": {
+    "searches": 0,
+    "reads": 0,
+    "spend_micros": 0
+  },
+  "scopes": [
+    "search",
+    "read"
+  ],
+  "group_id": null,
+  "label": "tt-eval-fomc-sept-2026-hike",
+  "parent_key_id": "a32ab3d8-282f-4130-919e-3b886c3baa7f",
+  "created_at": "2026-12-28T18:00:31.899309+00:00",
+  "expires_at": "2026-12-28T18:30:31+00:00",
+  "active": true
+}

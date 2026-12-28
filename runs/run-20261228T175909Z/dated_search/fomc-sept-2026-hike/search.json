@@ -1,0 +1,483 @@
+{
+  "request_id": "01a2bdcf-a6f0-75cc-ac46-240542bb9102",
+  "as_of": "2026-09-01T00:00:00+00:00",
+  "candidates": [
+    {
+      "provider": "keenable",
+      "kind": "retrieval",
+      "status": "ok",
+      "citations": [
+        {
+          "url": "https://finance.yahoo.com/economy/policy/articles/treasuries-jolted-fed-hold-trims-181549130.html",
+          "title": "Treasuries Jolted as Fed Hold Trims September Hike Bets",
+          "snippet": "# Treasuries Jolted as Fed Hold Trims September Hike Bets\n(Bloomberg) -- US Treasury yields shifted dramatically after the Federal Reserve kept interest rates steady, pushing bond traders to pare back their expectations for a hike in September.\n\nThe moves on Wednesday pushed yields on two-year US government notes — which are most sensitive to changes in the Fed's policy — lower by two basis points to 4.26%, while the 30-year yield was higher by five basis points at 5.14%. The decision offered a dose of clarity to a deeply divided market that had seen traders betting on a 40% chance of a hike earlier in the day.\nInterest-rate swaps now reflect a roughly 70% probability that officials led by Chairman Kevin Warsh boost borrowing costs at their next rate meet in September. They see a hike priced in by October.\nIn the second policy statement released under Warsh, officials held back from offering much guidance on their plans for further policy moves, reiterating the central bank's commitment to price stability. Policymakers voted 9-3 to hold the benchmark federal funds rate in a range of 3.5% to 3.75%. Dallas Fed President Lorie Logan, Cleveland's Beth Hammack and Minneapolis Fed chief Neel Kashkari dissented in favor of raising rates by a quarter percentage point.\n\n\"The early trade is just relief that Fed didn't move today,\" said Jack McIntyre, portfolio manager at Brandywine Global Investment Management. The dissents \"show you the bias of the FOMC, and unless the inflation and employment data soften meaningfully between now and September, then that meeting is in play for a hike.\"",
+          "published": "2026-07-29T18:15:49+00:00",
+          "date_evidence": "published_before",
+          "saved_at": "2026-07-29T19:16:45+00:00"
+        },
+        {
+          "url": "https://cnbc.com/2026/08/05/feds-kashkari-says-now-is-the-time-to-start-slowly-moving-rates-up.html",
+          "title": "Fed's Kashkari says 'now is the time to start slowly moving' rates up",
+          "snippet": "Markets Fed’s Kashkari says ‘now is the time to start slowly moving’ rates up Key Points Minneapolis Fed President Neel Kashkari told CNBC on Wednesday that he thinks the central bank should “start slowly moving up” interest rates. Kashkari was one of three dissenters at last week’s policy meeting who voted against the decision to hold benchmark rates steady. The policymaker noted that Fed Chairman Kevin Warsh told him, “Do what you think is the right thing to do for the economy.” Minneapolis Federal Reserve President Neel Kashkari said Wednesday that he thinks higher interest rates are needed now to bring down inflation and avoid more drastic increases later. In a CNBC interview, the central bank official called for a gradual approach that could start in September, though he did not commit to a timetable. Kashkari was one of three dissenters at last week’s Federal Open Market Committee meeting who wanted a quarter percentage point rate hike. However, the other nine voters disagreed, voting to hold the benchmark funds rate in a range between 3.5%-3.75%.\n\nThe FOMC has been on hold all year as officials deliberate over the proper approach to policy with the labor market stabilizing but inflation holding well above the Fed’s 2% target.\n\nHe added that he’s not sure what the committee will do at its Sept. 15-16 meeting and said coming data points will be key. Markets pricing is titled slightly toward a rate hike next month, with a better chance coming in October. “I’m not calling for a dramatic increase in interest rates,” he said. “I’m simply saying I don’t see evidence of monetary policy [being] marginally restrictive right now, and I think we have more work to do to get inflation back down. And I would rather get going now in small steps than wait till later, then we have a really entrenched inflation problem and have to raise rates aggressively.”",
+          "published": "2026-08-05T12:11:17+00:00",
+          "date_evidence": "published_before",
+          "saved_at": "2026-08-20T07:49:10+00:00"
+        },
+        {
+          "url": "https://investing.com/analysis/fed-holds-rates-but-hawkish-dissent-strengthens-the-case-for-september-hike-200684828",
+          "title": "Fed Holds Rates but Hawkish Dissent Strengthens the Case for September Hike",
+          "snippet": "FOMC Statement FOMC Press Statement: The Federal Open Market Committee approved the following statement for release by a 9 – 3 vote: The Committee decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent, in support of the Federal Reserve’s dual mandate. The Committee is continuing its policy of maintaining ample reserves in the banking system. Economic activity is expanding at a solid pace despite elevated uncertainty that owes, in part, to the conflict in the Middle East. Productivity growth and capital investment are strong. Job gains have kept pace with the workforce, and the unemployment rate has changed little. Inflation remains elevated relative to the Committee’s 2 percent goal, in part reflecting supply shocks that have driven price increases in certain sectors, including energy. The Committee will deliver price stability. Voting against the monetary policy action were Beth M. Hammack, Neel Kashkari, and Lorie K. Logan, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting.  Unless we see some very good inflation data in the next 48 days the Fed is going to hike rates. There is no August meeting. The meets next on September 16, 48 days from today. I expect a hike unless there is a labor market collapse. Earlier today I took a snapshot o expectations through March of 2027. Tomorrow, I will do a comparison to see what changed.",
+          "published": "2026-07-29T19:25:04+00:00",
+          "date_evidence": "published_before",
+          "saved_at": "2026-07-29T19:48:18+00:00"
+        },
+        {
+          "url": "https://investing.com/analysis/fomc-recap-fed-holds-but-not-quite-the-hawkish-hold-traders-expected-200684842",
+          "title": "FOMC Recap: Fed Holds, but Not Quite the ’Hawkish Hold’ Traders Expected",
+          "snippet": "Federal Reserve, FOMC Key Points The Federal Reserve’s FOMC held interest rates in the 3.50-3.75% range, as expected, in a 9-3 vote.\n\nFOMC Interest Rate Decision The Federal Reserve’s FOMC kept unchanged in the 3.50-3.75% range, as expected. The vote was 9-3, with Beth Hammack, Neel Kashkari, and Lorie Logan dissenting. There were no other changes to monetary policy at today’s meeting.",
+          "published": "2026-07-30T06:35:30+00:00",
+          "date_evidence": "published_before",
+          "saved_at": "2026-07-30T06:44:03+00:00"
+        },
+        {
+          "url": "https://livemint.com/market/stock-market-news/us-federal-reserve-holds-rates-steady-for-fifth-consecutive-meeting-11785346712831.html",
+          "title": "US Federal Reserve holds rates steady for fifth consecutive meeting: 5 key takeaways",
+          "snippet": "As widely expected, the U.S. Federal Reserve, led by Chair Kevin Warsh, left interest rates unchanged on Thursday. It was the fifth straight policy meeting at which policymakers opted to keep rates steady while awaiting greater clarity on the inflation outlook and the broader economic trajectory before making any changes to monetary policy. The decision was announced following the conclusion of the Federal Reserve’s two-day Federal Open Market Committee (FOMC) meeting. The central bank of the world’s largest economy kept the benchmark interest rate unchanged at 3.50%-3.75%, while its outlook for inflation, unemployment, and economic activity remained largely unchanged from the June meeting. While traders on Wall Street saw a 33% chance the Fed would hike rates Wednesday to tamp down inflation, most expected policymakers to hold off, reluctant to risk disrupting financial markets. But 76% foresee a rate hike in September. A month ago, only 59% of traders expected a September rate increase, AP reported, citing data from CME. Three Fed officials dissent on rate decision Three of the 12 policymakers dissented from the majority decision, calling for a 25-basis-point rate hike. Voting against the monetary policy action were Beth M. Hammack, Neel Kashkari, and Lorie K. Logan, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting.",
+          "published": "2026-07-29T18:04:31+00:00",
+          "date_evidence": "published_before",
+          "saved_at": "2026-07-30T02:37:27+00:00"
+        }
+      ],
+      "answer": null
+    }
+  ],
+  "merged": [
+    {
+      "url": "https://finance.yahoo.com/economy/policy/articles/treasuries-jolted-fed-hold-trims-181549130.html",
+      "title": "Treasuries Jolted as Fed Hold Trims September Hike Bets",
+      "snippet": "# Treasuries Jolted as Fed Hold Trims September Hike Bets\n(Bloomberg) -- US Treasury yields shifted dramatically after the Federal Reserve kept interest rates steady, pushing bond traders to pare back their expectations for a hike in September.\n\nThe moves on Wednesday pushed yields on two-year US government notes — which are most sensitive to changes in the Fed's policy — lower by two basis points to 4.26%, while the 30-year yield was higher by five basis points at 5.14%. The decision offered a dose of clarity to a deeply divided market that had seen traders betting on a 40% chance of a hike earlier in the day.\nInterest-rate swaps now reflect a roughly 70% probability that officials led by Chairman Kevin Warsh boost borrowing costs at their next rate meet in September. They see a hike priced in by October.\nIn the second policy statement released under Warsh, officials held back from offering much guidance on their plans for further policy moves, reiterating the central bank's commitment to price stability. Policymakers voted 9-3 to hold the benchmark federal funds rate in a range of 3.5% to 3.75%. Dallas Fed President Lorie Logan, Cleveland's Beth Hammack and Minneapolis Fed chief…",
+      "published": "2026-07-29T18:15:49+00:00",
+      "date_evidence": "published_before",
+      "canonical_url": "https://finance.yahoo.com/economy/policy/articles/treasuries-jolted-fed-hold-trims-181549130.html",
+      "source_id": "s_10d09980a0c64a9b914080378ebebb2c",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 1,
+          "form": null
+        }
+      ]
+    },
+    {
+      "url": "https://cnbc.com/2026/08/05/feds-kashkari-says-now-is-the-time-to-start-slowly-moving-rates-up.html",
+      "title": "Fed's Kashkari says 'now is the time to start slowly moving' rates up",
+      "snippet": "Markets Fed’s Kashkari says ‘now is the time to start slowly moving’ rates up Key Points Minneapolis Fed President Neel Kashkari told CNBC on Wednesday that he thinks the central bank should “start slowly moving up” interest rates. Kashkari was one of three dissenters at last week’s policy meeting who voted against the decision to hold benchmark rates steady. The policymaker noted that Fed Chairman Kevin Warsh told him, “Do what you think is the right thing to do for the economy.” Minneapolis Federal Reserve President Neel Kashkari said Wednesday that he thinks higher interest rates are needed now to bring down inflation and avoid more drastic increases later. In a CNBC interview, the central bank official called for a gradual approach that could start in September, though he did not commit to a timetable. Kashkari was one of three dissenters at last week’s Federal Open Market Committee meeting who wanted a quarter percentage point rate hike. However, the other nine voters disagreed, voting to hold the benchmark funds rate in a range between 3.5%-3.75%.\n\nThe FOMC has been on hold all year as officials deliberate over the proper approach to policy with the labor market stabilizing…",
+      "published": "2026-08-05T12:11:17+00:00",
+      "date_evidence": "published_before",
+      "canonical_url": "https://cnbc.com/2026/08/05/feds-kashkari-says-now-is-the-time-to-start-slowly-moving-rates-up.html",
+      "source_id": "s_1aa58a9f631b35fbd2eb5b8cf254624a",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 2,
+          "form": null
+        }
+      ]
+    },
+    {
+      "url": "https://investing.com/analysis/fed-holds-rates-but-hawkish-dissent-strengthens-the-case-for-september-hike-200684828",
+      "title": "Fed Holds Rates but Hawkish Dissent Strengthens the Case for September Hike",
+      "snippet": "FOMC Statement FOMC Press Statement: The Federal Open Market Committee approved the following statement for release by a 9 – 3 vote: The Committee decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent, in support of the Federal Reserve’s dual mandate. The Committee is continuing its policy of maintaining ample reserves in the banking system. Economic activity is expanding at a solid pace despite elevated uncertainty that owes, in part, to the conflict in the Middle East. Productivity growth and capital investment are strong. Job gains have kept pace with the workforce, and the unemployment rate has changed little. Inflation remains elevated relative to the Committee’s 2 percent goal, in part reflecting supply shocks that have driven price increases in certain sectors, including energy. The Committee will deliver price stability. Voting against the monetary policy action were Beth M. Hammack, Neel Kashkari, and Lorie K. Logan, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting.  Unless we see some very good inflation data in the next 48 days the Fed is going to hike rates. There is no August…",
+      "published": "2026-07-29T19:25:04+00:00",
+      "date_evidence": "published_before",
+      "canonical_url": "https://investing.com/analysis/fed-holds-rates-but-hawkish-dissent-strengthens-the-case-for-september-hike-200684828",
+      "source_id": "s_eb04ce9b06be1f808a254f4018db3ba1",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 3,
+          "form": null
+        }
+      ]
+    },
+    {
+      "url": "https://investing.com/analysis/fomc-recap-fed-holds-but-not-quite-the-hawkish-hold-traders-expected-200684842",
+      "title": "FOMC Recap: Fed Holds, but Not Quite the ’Hawkish Hold’ Traders Expected",
+      "snippet": "Federal Reserve, FOMC Key Points The Federal Reserve’s FOMC held interest rates in the 3.50-3.75% range, as expected, in a 9-3 vote.\n\nFOMC Interest Rate Decision The Federal Reserve’s FOMC kept unchanged in the 3.50-3.75% range, as expected. The vote was 9-3, with Beth Hammack, Neel Kashkari, and Lorie Logan dissenting. There were no other changes to monetary policy at today’s meeting.",
+      "published": "2026-07-30T06:35:30+00:00",
+      "date_evidence": "published_before",
+      "canonical_url": "https://investing.com/analysis/fomc-recap-fed-holds-but-not-quite-the-hawkish-hold-traders-expected-200684842",
+      "source_id": "s_95a9f6292836eb4a5420fdf51c6c75ab",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 4,
+          "form": null
+        }
+      ]
+    },
+    {
+      "url": "https://livemint.com/market/stock-market-news/us-federal-reserve-holds-rates-steady-for-fifth-consecutive-meeting-11785346712831.html",
+      "title": "US Federal Reserve holds rates steady for fifth consecutive meeting: 5 key takeaways",
+      "snippet": "As widely expected, the U.S. Federal Reserve, led by Chair Kevin Warsh, left interest rates unchanged on Thursday. It was the fifth straight policy meeting at which policymakers opted to keep rates steady while awaiting greater clarity on the inflation outlook and the broader economic trajectory before making any changes to monetary policy. The decision was announced following the conclusion of the Federal Reserve’s two-day Federal Open Market Committee (FOMC) meeting. The central bank of the world’s largest economy kept the benchmark interest rate unchanged at 3.50%-3.75%, while its outlook for inflation, unemployment, and economic activity remained largely unchanged from the June meeting. While traders on Wall Street saw a 33% chance the Fed would hike rates Wednesday to tamp down inflation, most expected policymakers to hold off, reluctant to risk disrupting financial markets. But 76% foresee a rate hike in September. A month ago, only 59% of traders expected a September rate increase, AP reported, citing data from CME. Three Fed officials dissent on rate decision Three of the 12 policymakers dissented from the majority decision, calling for a 25-basis-point rate hike. Voting a…",
+      "published": "2026-07-29T18:04:31+00:00",
+      "date_evidence": "published_before",
+      "canonical_url": "https://livemint.com/market/stock-market-news/us-federal-reserve-holds-rates-steady-for-fifth-consecutive-meeting-11785346712831.html",
+      "source_id": "s_cf0375928ffdb43804e7190dc3efac9f",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 5,
+          "form": null
+        }
+      ]
+    }
+  ],
+  "filters_applied": {
+    "cutoff": "2026-09-01T00:00:00+00:00",
+    "source": "key",
+    "dropped": 0,
+    "dropped_undated": null,
+    "published_before": 5,
+    "same_day": 0,
+    "undated": 0
+  },
+  "usage": {
+    "cost_micros": 4000,
+    "cache_hit": false,
+    "latency_ms": 1160
+  },
+  "raw": {
+    "request_id": "01a2bdcf-a6f0-75cc-ac46-240542bb9102",
+    "query": "Federal Reserve FOMC September 2026 interest rate decision hike hold",
+    "chosen": 0,
+    "candidates": [
+      {
+        "provider": "keenable",
+        "model": "time-machine",
+        "kind": "retrieval",
+        "tier": "extended",
+        "route": "keenable-time-machine",
+        "saved_basis": "capture",
+        "saved_precision": "second",
+        "citations": [
+          {
+            "url": "https://finance.yahoo.com/economy/policy/articles/treasuries-jolted-fed-hold-trims-181549130.html",
+            "domain": "yahoo.com",
+            "title": "Treasuries Jolted as Fed Hold Trims September Hike Bets",
+            "snippet": "# Treasuries Jolted as Fed Hold Trims September Hike Bets\n(Bloomberg) -- US Treasury yields shifted dramatically after the Federal Reserve kept interest rates steady, pushing bond traders to pare back their expectations for a hike in September.\n\nThe moves on Wednesday pushed yields on two-year US government notes — which are most sensitive to changes in the Fed's policy — lower by two basis points to 4.26%, while the 30-year yield was higher by five basis points at 5.14%. The decision offered a dose of clarity to a deeply divided market that had seen traders betting on a 40% chance of a hike earlier in the day.\nInterest-rate swaps now reflect a roughly 70% probability that officials led by Chairman Kevin Warsh boost borrowing costs at their next rate meet in September. They see a hike priced in by October.\nIn the second policy statement released under Warsh, officials held back from offering much guidance on their plans for further policy moves, reiterating the central bank's commitment to price stability. Policymakers voted 9-3 to hold the benchmark federal funds rate in a range of 3.5% to 3.75%. Dallas Fed President Lorie Logan, Cleveland's Beth Hammack and Minneapolis Fed chief Neel Kashkari dissented in favor of raising rates by a quarter percentage point.\n\n\"The early trade is just relief that Fed didn't move today,\" said Jack McIntyre, portfolio manager at Brandywine Global Investment Management. The dissents \"show you the bias of the FOMC, and unless the inflation and employment data soften meaningfully between now and September, then that meeting is in play for a hike.\"",
+            "rank": 1,
+            "published": "2026-07-29T18:15:49Z",
+            "date_evidence": "published_before",
+            "saved_at": "2026-07-29T19:16:45Z"
+          },
+          {
+            "url": "https://cnbc.com/2026/08/05/feds-kashkari-says-now-is-the-time-to-start-slowly-moving-rates-up.html",
+            "domain": "cnbc.com",
+            "title": "Fed's Kashkari says 'now is the time to start slowly moving' rates up",
+            "snippet": "Markets Fed’s Kashkari says ‘now is the time to start slowly moving’ rates up Key Points Minneapolis Fed President Neel Kashkari told CNBC on Wednesday that he thinks the central bank should “start slowly moving up” interest rates. Kashkari was one of three dissenters at last week’s policy meeting who voted against the decision to hold benchmark rates steady. The policymaker noted that Fed Chairman Kevin Warsh told him, “Do what you think is the right thing to do for the economy.” Minneapolis Federal Reserve President Neel Kashkari said Wednesday that he thinks higher interest rates are needed now to bring down inflation and avoid more drastic increases later. In a CNBC interview, the central bank official called for a gradual approach that could start in September, though he did not commit to a timetable. Kashkari was one of three dissenters at last week’s Federal Open Market Committee meeting who wanted a quarter percentage point rate hike. However, the other nine voters disagreed, voting to hold the benchmark funds rate in a range between 3.5%-3.75%.\n\nThe FOMC has been on hold all year as officials deliberate over the proper approach to policy with the labor market stabilizing but inflation holding well above the Fed’s 2% target.\n\nHe added that he’s not sure what the committee will do at its Sept. 15-16 meeting and said coming data points will be key. Markets pricing is titled slightly toward a rate hike next month, with a better chance coming in October. “I’m not calling for a dramatic increase in interest rates,” he said. “I’m simply saying I don’t see evidence of monetary policy [being] marginally restrictive right now, and I think we have more work to do to get inflation back down. And I would rather get going now in small steps than wait till later, then we have a really entrenched inflation problem and have to raise rates aggressively.”",
+            "rank": 2,
+            "published": "2026-08-05T12:11:17Z",
+            "date_evidence": "published_before",
+            "saved_at": "2026-08-20T07:49:10Z"
+          },
+          {
+            "url": "https://investing.com/analysis/fed-holds-rates-but-hawkish-dissent-strengthens-the-case-for-september-hike-200684828",
+            "domain": "investing.com",
+            "title": "Fed Holds Rates but Hawkish Dissent Strengthens the Case for September Hike",
+            "snippet": "FOMC Statement FOMC Press Statement: The Federal Open Market Committee approved the following statement for release by a 9 – 3 vote: The Committee decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent, in support of the Federal Reserve’s dual mandate. The Committee is continuing its policy of maintaining ample reserves in the banking system. Economic activity is expanding at a solid pace despite elevated uncertainty that owes, in part, to the conflict in the Middle East. Productivity growth and capital investment are strong. Job gains have kept pace with the workforce, and the unemployment rate has changed little. Inflation remains elevated relative to the Committee’s 2 percent goal, in part reflecting supply shocks that have driven price increases in certain sectors, including energy. The Committee will deliver price stability. Voting against the monetary policy action were Beth M. Hammack, Neel Kashkari, and Lorie K. Logan, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting.  Unless we see some very good inflation data in the next 48 days the Fed is going to hike rates. There is no August meeting. The meets next on September 16, 48 days from today. I expect a hike unless there is a labor market collapse. Earlier today I took a snapshot o expectations through March of 2027. Tomorrow, I will do a comparison to see what changed.",
+            "rank": 3,
+            "published": "2026-07-29T19:25:04Z",
+            "date_evidence": "published_before",
+            "saved_at": "2026-07-29T19:48:18Z"
+          },
+          {
+            "url": "https://investing.com/analysis/fomc-recap-fed-holds-but-not-quite-the-hawkish-hold-traders-expected-200684842",
+            "domain": "investing.com",
+            "title": "FOMC Recap: Fed Holds, but Not Quite the ’Hawkish Hold’ Traders Expected",
+            "snippet": "Federal Reserve, FOMC Key Points The Federal Reserve’s FOMC held interest rates in the 3.50-3.75% range, as expected, in a 9-3 vote.\n\nFOMC Interest Rate Decision The Federal Reserve’s FOMC kept unchanged in the 3.50-3.75% range, as expected. The vote was 9-3, with Beth Hammack, Neel Kashkari, and Lorie Logan dissenting. There were no other changes to monetary policy at today’s meeting.",
+            "rank": 4,
+            "published": "2026-07-30T06:35:30Z",
+            "date_evidence": "published_before",
+            "saved_at": "2026-07-30T06:44:03Z"
+          },
+          {
+            "url": "https://livemint.com/market/stock-market-news/us-federal-reserve-holds-rates-steady-for-fifth-consecutive-meeting-11785346712831.html",
+            "domain": "livemint.com",
+            "title": "US Federal Reserve holds rates steady for fifth consecutive meeting: 5 key takeaways",
+            "snippet": "As widely expected, the U.S. Federal Reserve, led by Chair Kevin Warsh, left interest rates unchanged on Thursday. It was the fifth straight policy meeting at which policymakers opted to keep rates steady while awaiting greater clarity on the inflation outlook and the broader economic trajectory before making any changes to monetary policy. The decision was announced following the conclusion of the Federal Reserve’s two-day Federal Open Market Committee (FOMC) meeting. The central bank of the world’s largest economy kept the benchmark interest rate unchanged at 3.50%-3.75%, while its outlook for inflation, unemployment, and economic activity remained largely unchanged from the June meeting. While traders on Wall Street saw a 33% chance the Fed would hike rates Wednesday to tamp down inflation, most expected policymakers to hold off, reluctant to risk disrupting financial markets. But 76% foresee a rate hike in September. A month ago, only 59% of traders expected a September rate increase, AP reported, citing data from CME. Three Fed officials dissent on rate decision Three of the 12 policymakers dissented from the majority decision, calling for a 25-basis-point rate hike. Voting against the monetary policy action were Beth M. Hammack, Neel Kashkari, and Lorie K. Logan, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting.",
+            "rank": 5,
+            "published": "2026-07-29T18:04:31Z",
+            "date_evidence": "published_before",
+            "saved_at": "2026-07-30T02:37:27Z"
+          }
+        ],
+        "usage": {
+          "search_calls": 1
+        },
+        "cost_micros": 4000,
+        "cost_source": "modeled",
+        "latency": {
+          "ttfb_ms": 1156,
+          "total_ms": 1157
+        },
+        "status": "ok"
+      }
+    ],
+    "signals": {
+      "referee": [
+        {
+          "provider": "keenable",
+          "status": "ok",
+          "has_answer": false,
+          "is_refusal": false,
+          "answer_words": 0,
+          "citation_count": 5,
+          "distinct_domains": 4,
+          "citation_density": 0,
+          "dead_citations": 0,
+          "unknown_citations": 5,
+          "recency_ok": true,
+          "dated_citations": 5,
+          "latency_ms": 1157,
+          "cost_micros": 4000,
+          "score": 0.8333333333333334
+        }
+      ],
+      "consensus": {
+        "per_candidate": [
+          {
+            "provider": "keenable",
+            "overlap": 0,
+            "coverage": 1,
+            "corroborated_citations": 0,
+            "orphan_citations": 5,
+            "outlier": false
+          }
+        ],
+        "union_domains": 4,
+        "shared_domains": 0,
+        "agreement_ratio": 0,
+        "contested": false
+      },
+      "ranking": [
+        {
+          "index": 0,
+          "provider": "keenable",
+          "score": 2.444444444444444,
+          "base_score": 2.444444444444444
+        }
+      ]
+    },
+    "decision": {
+      "mode": "rank",
+      "tier": "balanced",
+      "provider_set": "keenable",
+      "providers": [
+        "keenable"
+      ],
+      "propensity": 1,
+      "router_version": "none",
+      "ranker_version": "fallback-heuristic-v1",
+      "requested": true,
+      "build": {
+        "version": "28897de",
+        "config_hash": "d90ae7bb2dff"
+      },
+      "rank": {
+        "mode": "auto",
+        "status": "off",
+        "latency_ms": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_micros": 0,
+        "used_objective": false,
+        "pages_ranked": 0,
+        "seed": 0,
+        "pool_pages": 5,
+        "protected_pages": 0,
+        "ids_dropped": 0,
+        "exclusive_pages": 5,
+        "top3_shared": {
+          "keenable": 0
+        }
+      }
+    },
+    "usage": {
+      "cost_micros": 4000,
+      "latency_ms": 1160,
+      "cache_hit": false,
+      "deadline_hit": false,
+      "byok": false,
+      "rank_cost_micros": 0
+    },
+    "merged": [
+      {
+        "result_id": "r_4b40bfe9b27bfdcfc26038ec76c5e991",
+        "source_id": "s_10d09980a0c64a9b914080378ebebb2c",
+        "url": "https://finance.yahoo.com/economy/policy/articles/treasuries-jolted-fed-hold-trims-181549130.html",
+        "canonical_url": "https://finance.yahoo.com/economy/policy/articles/treasuries-jolted-fed-hold-trims-181549130.html",
+        "domain": "yahoo.com",
+        "title": "Treasuries Jolted as Fed Hold Trims September Hike Bets",
+        "excerpt": "# Treasuries Jolted as Fed Hold Trims September Hike Bets\n(Bloomberg) -- US Treasury yields shifted dramatically after the Federal Reserve kept interest rates steady, pushing bond traders to pare back their expectations for a hike in September.\n\nThe moves on Wednesday pushed yields on two-year US government notes — which are most sensitive to changes in the Fed's policy — lower by two basis points to 4.26%, while the 30-year yield was higher by five basis points at 5.14%. The decision offered a dose of clarity to a deeply divided market that had seen traders betting on a 40% chance of a hike earlier in the day.\nInterest-rate swaps now reflect a roughly 70% probability that officials led by Chairman Kevin Warsh boost borrowing costs at their next rate meet in September. They see a hike priced in by October.\nIn the second policy statement released under Warsh, officials held back from offering much guidance on their plans for further policy moves, reiterating the central bank's commitment to price stability. Policymakers voted 9-3 to hold the benchmark federal funds rate in a range of 3.5% to 3.75%. Dallas Fed President Lorie Logan, Cleveland's Beth Hammack and Minneapolis Fed chief…",
+        "excerpts": [
+          "# Treasuries Jolted as Fed Hold Trims September Hike Bets\n(Bloomberg) -- US Treasury yields shifted dramatically after the Federal Reserve kept interest rates steady, pushing bond traders to pare back their expectations for a hike in September.\n\nThe moves on Wednesday pushed yields on two-year US government notes — which are most sensitive to changes in the Fed's policy — lower by two basis points to 4.26%, while the 30-year yield was higher by five basis points at 5.14%. The decision offered a dose of clarity to a deeply divided market that had seen traders betting on a 40% chance of a hike earlier in the day.\nInterest-rate swaps now reflect a roughly 70% probability that officials led by Chairman Kevin Warsh boost borrowing costs at their next rate meet in September. They see a hike priced in by October.\nIn the second policy statement released under Warsh, officials held back from offering much guidance on their plans for further policy moves, reiterating the central bank's commitment to price stability. Policymakers voted 9-3 to hold the benchmark federal funds rate in a range of 3.5% to 3.75%. Dallas Fed President Lorie Logan, Cleveland's Beth Hammack and Minneapolis Fed chief…"
+        ],
+        "published": "2026-07-29T18:15:49Z",
+        "date_evidence": "published_before",
+        "best_rank": 1,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 1
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.5
+      },
+      {
+        "result_id": "r_1d10ae057533285ff64670531eb48ceb",
+        "source_id": "s_1aa58a9f631b35fbd2eb5b8cf254624a",
+        "url": "https://cnbc.com/2026/08/05/feds-kashkari-says-now-is-the-time-to-start-slowly-moving-rates-up.html",
+        "canonical_url": "https://cnbc.com/2026/08/05/feds-kashkari-says-now-is-the-time-to-start-slowly-moving-rates-up.html",
+        "domain": "cnbc.com",
+        "title": "Fed's Kashkari says 'now is the time to start slowly moving' rates up",
+        "excerpt": "Markets Fed’s Kashkari says ‘now is the time to start slowly moving’ rates up Key Points Minneapolis Fed President Neel Kashkari told CNBC on Wednesday that he thinks the central bank should “start slowly moving up” interest rates. Kashkari was one of three dissenters at last week’s policy meeting who voted against the decision to hold benchmark rates steady. The policymaker noted that Fed Chairman Kevin Warsh told him, “Do what you think is the right thing to do for the economy.” Minneapolis Federal Reserve President Neel Kashkari said Wednesday that he thinks higher interest rates are needed now to bring down inflation and avoid more drastic increases later. In a CNBC interview, the central bank official called for a gradual approach that could start in September, though he did not commit to a timetable. Kashkari was one of three dissenters at last week’s Federal Open Market Committee meeting who wanted a quarter percentage point rate hike. However, the other nine voters disagreed, voting to hold the benchmark funds rate in a range between 3.5%-3.75%.\n\nThe FOMC has been on hold all year as officials deliberate over the proper approach to policy with the labor market stabilizing…",
+        "excerpts": [
+          "Markets Fed’s Kashkari says ‘now is the time to start slowly moving’ rates up Key Points Minneapolis Fed President Neel Kashkari told CNBC on Wednesday that he thinks the central bank should “start slowly moving up” interest rates. Kashkari was one of three dissenters at last week’s policy meeting who voted against the decision to hold benchmark rates steady. The policymaker noted that Fed Chairman Kevin Warsh told him, “Do what you think is the right thing to do for the economy.” Minneapolis Federal Reserve President Neel Kashkari said Wednesday that he thinks higher interest rates are needed now to bring down inflation and avoid more drastic increases later. In a CNBC interview, the central bank official called for a gradual approach that could start in September, though he did not commit to a timetable. Kashkari was one of three dissenters at last week’s Federal Open Market Committee meeting who wanted a quarter percentage point rate hike. However, the other nine voters disagreed, voting to hold the benchmark funds rate in a range between 3.5%-3.75%.\n\nThe FOMC has been on hold all year as officials deliberate over the proper approach to policy with the labor market stabilizing…"
+        ],
+        "published": "2026-08-05T12:11:17Z",
+        "date_evidence": "published_before",
+        "best_rank": 2,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 2
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.333333333333334
+      },
+      {
+        "result_id": "r_63ec628e1a44e4cb4166b62934981cd7",
+        "source_id": "s_eb04ce9b06be1f808a254f4018db3ba1",
+        "url": "https://investing.com/analysis/fed-holds-rates-but-hawkish-dissent-strengthens-the-case-for-september-hike-200684828",
+        "canonical_url": "https://investing.com/analysis/fed-holds-rates-but-hawkish-dissent-strengthens-the-case-for-september-hike-200684828",
+        "domain": "investing.com",
+        "title": "Fed Holds Rates but Hawkish Dissent Strengthens the Case for September Hike",
+        "excerpt": "FOMC Statement FOMC Press Statement: The Federal Open Market Committee approved the following statement for release by a 9 – 3 vote: The Committee decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent, in support of the Federal Reserve’s dual mandate. The Committee is continuing its policy of maintaining ample reserves in the banking system. Economic activity is expanding at a solid pace despite elevated uncertainty that owes, in part, to the conflict in the Middle East. Productivity growth and capital investment are strong. Job gains have kept pace with the workforce, and the unemployment rate has changed little. Inflation remains elevated relative to the Committee’s 2 percent goal, in part reflecting supply shocks that have driven price increases in certain sectors, including energy. The Committee will deliver price stability. Voting against the monetary policy action were Beth M. Hammack, Neel Kashkari, and Lorie K. Logan, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting.  Unless we see some very good inflation data in the next 48 days the Fed is going to hike rates. There is no August…",
+        "excerpts": [
+          "FOMC Statement FOMC Press Statement: The Federal Open Market Committee approved the following statement for release by a 9 – 3 vote: The Committee decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent, in support of the Federal Reserve’s dual mandate. The Committee is continuing its policy of maintaining ample reserves in the banking system. Economic activity is expanding at a solid pace despite elevated uncertainty that owes, in part, to the conflict in the Middle East. Productivity growth and capital investment are strong. Job gains have kept pace with the workforce, and the unemployment rate has changed little. Inflation remains elevated relative to the Committee’s 2 percent goal, in part reflecting supply shocks that have driven price increases in certain sectors, including energy. The Committee will deliver price stability. Voting against the monetary policy action were Beth M. Hammack, Neel Kashkari, and Lorie K. Logan, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting.  Unless we see some very good inflation data in the next 48 days the Fed is going to hike rates. There is no August…"
+        ],
+        "published": "2026-07-29T19:25:04Z",
+        "date_evidence": "published_before",
+        "best_rank": 3,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 3
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.25
+      },
+      {
+        "result_id": "r_d14254269d50dd7316f506676b9d120e",
+        "source_id": "s_95a9f6292836eb4a5420fdf51c6c75ab",
+        "url": "https://investing.com/analysis/fomc-recap-fed-holds-but-not-quite-the-hawkish-hold-traders-expected-200684842",
+        "canonical_url": "https://investing.com/analysis/fomc-recap-fed-holds-but-not-quite-the-hawkish-hold-traders-expected-200684842",
+        "domain": "investing.com",
+        "title": "FOMC Recap: Fed Holds, but Not Quite the ’Hawkish Hold’ Traders Expected",
+        "excerpt": "Federal Reserve, FOMC Key Points The Federal Reserve’s FOMC held interest rates in the 3.50-3.75% range, as expected, in a 9-3 vote.\n\nFOMC Interest Rate Decision The Federal Reserve’s FOMC kept unchanged in the 3.50-3.75% range, as expected. The vote was 9-3, with Beth Hammack, Neel Kashkari, and Lorie Logan dissenting. There were no other changes to monetary policy at today’s meeting.",
+        "excerpts": [
+          "Federal Reserve, FOMC Key Points The Federal Reserve’s FOMC held interest rates in the 3.50-3.75% range, as expected, in a 9-3 vote.\n\nFOMC Interest Rate Decision The Federal Reserve’s FOMC kept unchanged in the 3.50-3.75% range, as expected. The vote was 9-3, with Beth Hammack, Neel Kashkari, and Lorie Logan dissenting. There were no other changes to monetary policy at today’s meeting."
+        ],
+        "published": "2026-07-30T06:35:30Z",
+        "date_evidence": "published_before",
+        "best_rank": 4,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 4
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.2
+      },
+      {
+        "result_id": "r_8a23f2cede7298f76ddc94c3279a4c25",
+        "source_id": "s_cf0375928ffdb43804e7190dc3efac9f",
+        "url": "https://livemint.com/market/stock-market-news/us-federal-reserve-holds-rates-steady-for-fifth-consecutive-meeting-11785346712831.html",
+        "canonical_url": "https://livemint.com/market/stock-market-news/us-federal-reserve-holds-rates-steady-for-fifth-consecutive-meeting-11785346712831.html",
+        "domain": "livemint.com",
+        "title": "US Federal Reserve holds rates steady for fifth consecutive meeting: 5 key takeaways",
+        "excerpt": "As widely expected, the U.S. Federal Reserve, led by Chair Kevin Warsh, left interest rates unchanged on Thursday. It was the fifth straight policy meeting at which policymakers opted to keep rates steady while awaiting greater clarity on the inflation outlook and the broader economic trajectory before making any changes to monetary policy. The decision was announced following the conclusion of the Federal Reserve’s two-day Federal Open Market Committee (FOMC) meeting. The central bank of the world’s largest economy kept the benchmark interest rate unchanged at 3.50%-3.75%, while its outlook for inflation, unemployment, and economic activity remained largely unchanged from the June meeting. While traders on Wall Street saw a 33% chance the Fed would hike rates Wednesday to tamp down inflation, most expected policymakers to hold off, reluctant to risk disrupting financial markets. But 76% foresee a rate hike in September. A month ago, only 59% of traders expected a September rate increase, AP reported, citing data from CME. Three Fed officials dissent on rate decision Three of the 12 policymakers dissented from the majority decision, calling for a 25-basis-point rate hike. Voting a…",
+        "excerpts": [
+          "As widely expected, the U.S. Federal Reserve, led by Chair Kevin Warsh, left interest rates unchanged on Thursday. It was the fifth straight policy meeting at which policymakers opted to keep rates steady while awaiting greater clarity on the inflation outlook and the broader economic trajectory before making any changes to monetary policy. The decision was announced following the conclusion of the Federal Reserve’s two-day Federal Open Market Committee (FOMC) meeting. The central bank of the world’s largest economy kept the benchmark interest rate unchanged at 3.50%-3.75%, while its outlook for inflation, unemployment, and economic activity remained largely unchanged from the June meeting. While traders on Wall Street saw a 33% chance the Fed would hike rates Wednesday to tamp down inflation, most expected policymakers to hold off, reluctant to risk disrupting financial markets. But 76% foresee a rate hike in September. A month ago, only 59% of traders expected a September rate increase, AP reported, citing data from CME. Three Fed officials dissent on rate decision Three of the 12 policymakers dissented from the majority decision, calling for a 25-basis-point rate hike. Voting a…"
+        ],
+        "published": "2026-07-29T18:04:31Z",
+        "date_evidence": "published_before",
+        "best_rank": 5,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 5
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.166666666666666
+      }
+    ],
+    "indexes": {
+      "selected": 1,
+      "ok": 1,
+      "pending": 0,
+      "by_provider": [
+        {
+          "provider": "keenable",
+          "status": "ok",
+          "results": 5,
+          "latency_ms": 1157
+        }
+      ]
+    },
+    "coverage": {
+      "pages": 5,
+      "exclusive": 5,
+      "corroborated": 0,
+      "by_group": {
+        "keenable": 5
+      },
+      "exclusive_by_group": {
+        "keenable": 5
+      },
+      "groups": 1
+    },
+    "merged_limit": 12,
+    "merged_total": 5,
+    "filters_applied": {
+      "as_of": {
+        "cutoff": "2026-09-01T00:00:00Z",
+        "dropped": 0,
+        "published_before": 5,
+        "same_day": 0,
+        "undated": 0,
+        "saved_after": 0,
+        "source": "key"
+      }
+    },
+    "as_of": "2026-09-01T00:00:00Z",
+    "use": "training"
+  },
+  "use": "training"
+}

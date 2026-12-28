@@ -1,0 +1,13 @@
+{
+  "probability": 0.25,
+  "reasoning": "Arsenal reached the 2026 UEFA Champions League final against the titleholder Paris Saint-Germain, marking only their second final appearance and first since 2006. PSG are the defending champions and have a strong squad, making them favorites. Given Arsenal's historical lack of Champions League titles and PSG's recent dominance, Arsenal's chances of winning are relatively low but not negligible.",
+  "citations": [
+    "https://foxsports.com/articles/soccer/what-to-know-about-the-2026-champions-league-final",
+    "https://the42.ie/psg-champions-league-luis-enrique-arsenal-7032731-May2026"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 2.15,
+  "provider": "keenable"
+}

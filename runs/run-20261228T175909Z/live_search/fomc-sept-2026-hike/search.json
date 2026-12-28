@@ -1,0 +1,443 @@
+{
+  "request_id": "01a2bdd1-0da6-77b2-a94c-74d102025b34",
+  "as_of": null,
+  "candidates": [
+    {
+      "provider": "keenable",
+      "kind": "retrieval",
+      "status": "ok",
+      "citations": [
+        {
+          "url": "https://federalreserve.gov/monetarypolicy/files/monetary20260916a1.pdf",
+          "title": "Federal Reserve issues FOMC statement",
+          "snippet": "The Federal Open Market Committee approved the following statement for release by a\n12 – 0 vote:\nThe Committee decided to raise the target range for the federal funds rate by\n1/4 percentage point to 3-3/4 to 4 percent, in support of the Federal Reserve’s dual mandate. The\nCommittee is continuing its policy of maintaining ample reserves in the banking system.\n\n• The Board of Governors of the Federal Reserve System voted unanimously to raise the\ninterest rate paid on reserve balances to 3.90 percent, effective September 17, 2026.",
+          "published": "2026-09-16T16:28:34+00:00",
+          "date_evidence": null,
+          "saved_at": null
+        },
+        {
+          "url": "https://federalreserve.gov/monetarypolicy/fomcminutes20260916.htm",
+          "title": "The Fed - Monetary Policy:",
+          "snippet": "In support of the Committee's dual-mandate goals, all members agreed to raise the target range for the federal funds rate 1/4 percentage point to 3-3/4 to 4 percent and reaffirmed the FOMC's policy of maintaining ample reserves in the banking system. Members noted that the unemployment rate was largely unchanged and that solid growth in economic activity had continued amid resilient domestic spending, while inflation remained elevated relative to the Committee's 2 percent goal. The Committee underlined its continuing resolve to achieve its\n\nConsistent with the Committee's decision to raise the target range for the federal funds rate to 3-3/4 to 4 percent, the Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 3.90 percent, effective September 17, 2026. The Board of Governors of the Federal Reserve System voted unanimously to approve a 1/4 percentage point increase in the primary credit rate to 4.0 percent, effective September 17, 2026.2\nIt was agreed that the next meeting of the Committee would be held on Tuesday–Wednesday, October 27–28, 2026. The meeting adjourned at 10:15 a.m. on September 16, 2026.",
+          "published": null,
+          "date_evidence": null,
+          "saved_at": null
+        },
+        {
+          "url": "https://cnbc.com/2026/09/16/fed-rate-decision-september-2026.html",
+          "title": "Fed rate decision September 2026: Rates rise to 3.75%-4%",
+          "snippet": "# Fed approves interest rate hike, signals one more to come this year\nKey Points\n- The Federal Reserve raised its benchmark interest rate by 25 basis points to a target range of 3.75%-4%, its first increase since 2023.\n- The FOMC approved the move unanimously after three members favored a hike at the July meeting.\n- Updated projections point to the possibility of another rate increase this year.\nThe [Federal Reserve](https://www.cnbc.com/federal-reserve/) on Wednesday approved its first interest rate hike in more than three years and indicated another is to come, as part of an effort aimed at combating inflation brought on by spiraling oil prices and other factors.\nIn a move that [markets widely anticipated](https://www.cnbc.com/2026/09/14/counting-the-votes-warsh-faces-tough-battle-as-fed-girds-for-expected-rate-hike.html), the central bank's Federal Open Market Committee voted 12-0 to increase its key interest rate by a quarter percentage point, or 25 basis points. The move brought the overnight funds rate to a target range of 3.75%-4%.\n\ndissent on the policy view, with three FOMC members voting against the decision to hold, preferring instead a quarter-point hike.",
+          "published": "2026-09-16T18:00:14+00:00",
+          "date_evidence": null,
+          "saved_at": null
+        },
+        {
+          "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/portfolio-insights/fixed-income/fixed-income-perspectives/fomc-statement-september-2026",
+          "title": "FOMC Statement: September 2026",
+          "snippet": "The Federal Open Market Committee (FOMC) **unanimously voted to increase the federal funds rate target range by 25 basis points (bps) to 3.75%–4.00%.**\n\n- **The Fed hiked the policy rate in line with market expectations.** Following Chair Warsh’s Jackson Hole speech, markets have interpreted the Fed as having less tolerance for upside inflation surprises while downside risks to growth and the labor market remain limited. The SEP largely reinforced that view, with upward revisions to inflation and growth forecasts and downward revisions to the unemployment rate outlook. The projections also point to a growing consensus around one additional rate hike in 2026. However, views remain more divided beyond that horizon, with eight participants expecting further hikes in 2027, six expecting rates to remain unchanged, and four anticipating cuts. Complicating the outlook, the Fed’s preferred inflation gauge, core PCE, continues to run meaningfully hotter than Consumer Price Index (CPI) and other trimmed-mean inflation measures.",
+          "published": "2026-09-17T08:52:00+00:00",
+          "date_evidence": null,
+          "saved_at": null
+        },
+        {
+          "url": "https://finance.yahoo.com/economy/policy/article/the-fed-was-unanimous-about-raising-rates-in-september-economic-signals-have-since-changed-184839972.html",
+          "title": "The Fed was unanimous about raising rates in September. Economic signals have since changed.",
+          "snippet": "# The Fed was unanimous about raising rates in September. Economic signals have since changed.\nMinutes from the Federal Reserve's September policy meeting reflect unanimous agreement among officials that interest rates needed to be higher to combat persistent inflation.\n\"Participants generally emphasized that inflation remained elevated while the labor market appeared to be near full employment, with some signs of strengthening, and that economic activity was expanding at a solid pace. Furthermore, almost all participants assessed that, while inflation risks were tilted to the upside, risks to the labor market had diminished and were now broadly balanced,\" minutes from the Sept. 16 meeting released Wednesday stated.\n\"Based on the outlook and the changing balance of risks, all participants viewed a higher target range for the federal funds rate as appropriate.\"\nThe Fed voted unanimously on Sept. 16 to raise rates, the [first hike in three years](https://finance.yahoo.com/economy/policy/article/fed-raises-interest-rates-by-a-quarter-point-in-unanimous-decision-marking-first-hike-in-3-years-171212149.html). And at the time, most Federal Open Market Committee members saw a need for",
+          "published": "2026-10-07T18:48:39+00:00",
+          "date_evidence": null,
+          "saved_at": null
+        }
+      ],
+      "answer": null
+    }
+  ],
+  "merged": [
+    {
+      "url": "https://federalreserve.gov/monetarypolicy/files/monetary20260916a1.pdf",
+      "title": "Federal Reserve issues FOMC statement",
+      "snippet": "The Federal Open Market Committee approved the following statement for release by a\n12 – 0 vote:\nThe Committee decided to raise the target range for the federal funds rate by\n1/4 percentage point to 3-3/4 to 4 percent, in support of the Federal Reserve’s dual mandate. The\nCommittee is continuing its policy of maintaining ample reserves in the banking system.\n\n• The Board of Governors of the Federal Reserve System voted unanimously to raise the\ninterest rate paid on reserve balances to 3.90 percent, effective September 17, 2026.",
+      "published": "2026-09-16T16:28:34+00:00",
+      "date_evidence": null,
+      "canonical_url": "https://federalreserve.gov/monetarypolicy/files/monetary20260916a1.pdf",
+      "source_id": "s_8b18938796379a7b3846de3f079da466",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 1,
+          "form": null
+        }
+      ]
+    },
+    {
+      "url": "https://federalreserve.gov/monetarypolicy/fomcminutes20260916.htm",
+      "title": "The Fed - Monetary Policy:",
+      "snippet": "In support of the Committee's dual-mandate goals, all members agreed to raise the target range for the federal funds rate 1/4 percentage point to 3-3/4 to 4 percent and reaffirmed the FOMC's policy of maintaining ample reserves in the banking system. Members noted that the unemployment rate was largely unchanged and that solid growth in economic activity had continued amid resilient domestic spending, while inflation remained elevated relative to the Committee's 2 percent goal. The Committee underlined its continuing resolve to achieve its\n\nConsistent with the Committee's decision to raise the target range for the federal funds rate to 3-3/4 to 4 percent, the Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 3.90 percent, effective September 17, 2026. The Board of Governors of the Federal Reserve System voted unanimously to approve a 1/4 percentage point increase in the primary credit rate to 4.0 percent, effective September 17, 2026.2\nIt was agreed that the next meeting of the Committee would be held on Tuesday–Wednesday, October 27–28, 2026. The meeting adjourned at 10:15 a.m. on September 16, 2026.",
+      "published": null,
+      "date_evidence": null,
+      "canonical_url": "https://federalreserve.gov/monetarypolicy/fomcminutes20260916.htm",
+      "source_id": "s_9902f603e8c11f38cf67f37dadb95c31",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 2,
+          "form": null
+        }
+      ]
+    },
+    {
+      "url": "https://cnbc.com/2026/09/16/fed-rate-decision-september-2026.html",
+      "title": "Fed rate decision September 2026: Rates rise to 3.75%-4%",
+      "snippet": "# Fed approves interest rate hike, signals one more to come this year\nKey Points\n- The Federal Reserve raised its benchmark interest rate by 25 basis points to a target range of 3.75%-4%, its first increase since 2023.\n- The FOMC approved the move unanimously after three members favored a hike at the July meeting.\n- Updated projections point to the possibility of another rate increase this year.\nThe [Federal Reserve](https://www.cnbc.com/federal-reserve/) on Wednesday approved its first interest rate hike in more than three years and indicated another is to come, as part of an effort aimed at combating inflation brought on by spiraling oil prices and other factors.\nIn a move that [markets widely anticipated](https://www.cnbc.com/2026/09/14/counting-the-votes-warsh-faces-tough-battle-as-fed-girds-for-expected-rate-hike.html), the central bank's Federal Open Market Committee voted 12-0 to increase its key interest rate by a quarter percentage point, or 25 basis points. The move brought the overnight funds rate to a target range of 3.75%-4%.\n\ndissent on the policy view, with three FOMC members voting against the decision to hold, preferring instead a quarter-point hike.",
+      "published": "2026-09-16T18:00:14+00:00",
+      "date_evidence": null,
+      "canonical_url": "https://cnbc.com/2026/09/16/fed-rate-decision-september-2026.html",
+      "source_id": "s_3132f44910a25fb35c03287b4326b3dd",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 3,
+          "form": null
+        }
+      ]
+    },
+    {
+      "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/portfolio-insights/fixed-income/fixed-income-perspectives/fomc-statement-september-2026",
+      "title": "FOMC Statement: September 2026",
+      "snippet": "The Federal Open Market Committee (FOMC) **unanimously voted to increase the federal funds rate target range by 25 basis points (bps) to 3.75%–4.00%.**\n\n- **The Fed hiked the policy rate in line with market expectations.** Following Chair Warsh’s Jackson Hole speech, markets have interpreted the Fed as having less tolerance for upside inflation surprises while downside risks to growth and the labor market remain limited. The SEP largely reinforced that view, with upward revisions to inflation and growth forecasts and downward revisions to the unemployment rate outlook. The projections also point to a growing consensus around one additional rate hike in 2026. However, views remain more divided beyond that horizon, with eight participants expecting further hikes in 2027, six expecting rates to remain unchanged, and four anticipating cuts. Complicating the outlook, the Fed’s preferred inflation gauge, core PCE, continues to run meaningfully hotter than Consumer Price Index (CPI) and other trimmed-mean inflation measures.",
+      "published": "2026-09-17T08:52:00+00:00",
+      "date_evidence": null,
+      "canonical_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/portfolio-insights/fixed-income/fixed-income-perspectives/fomc-statement-september-2026",
+      "source_id": "s_b4d75139dc0134c150637df4a5334be8",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 4,
+          "form": null
+        }
+      ]
+    },
+    {
+      "url": "https://finance.yahoo.com/economy/policy/article/the-fed-was-unanimous-about-raising-rates-in-september-economic-signals-have-since-changed-184839972.html",
+      "title": "The Fed was unanimous about raising rates in September. Economic signals have since changed.",
+      "snippet": "# The Fed was unanimous about raising rates in September. Economic signals have since changed.\nMinutes from the Federal Reserve's September policy meeting reflect unanimous agreement among officials that interest rates needed to be higher to combat persistent inflation.\n\"Participants generally emphasized that inflation remained elevated while the labor market appeared to be near full employment, with some signs of strengthening, and that economic activity was expanding at a solid pace. Furthermore, almost all participants assessed that, while inflation risks were tilted to the upside, risks to the labor market had diminished and were now broadly balanced,\" minutes from the Sept. 16 meeting released Wednesday stated.\n\"Based on the outlook and the changing balance of risks, all participants viewed a higher target range for the federal funds rate as appropriate.\"\nThe Fed voted unanimously on Sept. 16 to raise rates, the [first hike in three years](https://finance.yahoo.com/economy/policy/article/fed-raises-interest-rates-by-a-quarter-point-in-unanimous-decision-marking-first-hike-in-3-years-171212149.html). And at the time, most Federal Open Market Committee members saw a need for",
+      "published": "2026-10-07T18:48:39+00:00",
+      "date_evidence": null,
+      "canonical_url": "https://finance.yahoo.com/economy/policy/article/the-fed-was-unanimous-about-raising-rates-in-september-economic-signals-have-since-changed-184839972.html",
+      "source_id": "s_c2483dab787533aede66b06c887628fe",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 5,
+          "form": null
+        }
+      ]
+    }
+  ],
+  "filters_applied": null,
+  "usage": {
+    "cost_micros": 4000,
+    "cache_hit": false,
+    "latency_ms": 425
+  },
+  "raw": {
+    "request_id": "01a2bdd1-0da6-77b2-a94c-74d102025b34",
+    "query": "Federal Reserve FOMC September 2026 interest rate decision hike hold",
+    "chosen": 0,
+    "candidates": [
+      {
+        "provider": "keenable",
+        "model": "pro",
+        "kind": "retrieval",
+        "tier": "extended",
+        "route": "keenable",
+        "citations": [
+          {
+            "url": "https://federalreserve.gov/monetarypolicy/files/monetary20260916a1.pdf",
+            "domain": "federalreserve.gov",
+            "title": "Federal Reserve issues FOMC statement",
+            "snippet": "The Federal Open Market Committee approved the following statement for release by a\n12 – 0 vote:\nThe Committee decided to raise the target range for the federal funds rate by\n1/4 percentage point to 3-3/4 to 4 percent, in support of the Federal Reserve’s dual mandate. The\nCommittee is continuing its policy of maintaining ample reserves in the banking system.\n\n• The Board of Governors of the Federal Reserve System voted unanimously to raise the\ninterest rate paid on reserve balances to 3.90 percent, effective September 17, 2026.",
+            "rank": 1,
+            "published": "2026-09-16T16:28:34Z"
+          },
+          {
+            "url": "https://federalreserve.gov/monetarypolicy/fomcminutes20260916.htm",
+            "domain": "federalreserve.gov",
+            "title": "The Fed - Monetary Policy:",
+            "snippet": "In support of the Committee's dual-mandate goals, all members agreed to raise the target range for the federal funds rate 1/4 percentage point to 3-3/4 to 4 percent and reaffirmed the FOMC's policy of maintaining ample reserves in the banking system. Members noted that the unemployment rate was largely unchanged and that solid growth in economic activity had continued amid resilient domestic spending, while inflation remained elevated relative to the Committee's 2 percent goal. The Committee underlined its continuing resolve to achieve its\n\nConsistent with the Committee's decision to raise the target range for the federal funds rate to 3-3/4 to 4 percent, the Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 3.90 percent, effective September 17, 2026. The Board of Governors of the Federal Reserve System voted unanimously to approve a 1/4 percentage point increase in the primary credit rate to 4.0 percent, effective September 17, 2026.2\nIt was agreed that the next meeting of the Committee would be held on Tuesday–Wednesday, October 27–28, 2026. The meeting adjourned at 10:15 a.m. on September 16, 2026.",
+            "rank": 2
+          },
+          {
+            "url": "https://cnbc.com/2026/09/16/fed-rate-decision-september-2026.html",
+            "domain": "cnbc.com",
+            "title": "Fed rate decision September 2026: Rates rise to 3.75%-4%",
+            "snippet": "# Fed approves interest rate hike, signals one more to come this year\nKey Points\n- The Federal Reserve raised its benchmark interest rate by 25 basis points to a target range of 3.75%-4%, its first increase since 2023.\n- The FOMC approved the move unanimously after three members favored a hike at the July meeting.\n- Updated projections point to the possibility of another rate increase this year.\nThe [Federal Reserve](https://www.cnbc.com/federal-reserve/) on Wednesday approved its first interest rate hike in more than three years and indicated another is to come, as part of an effort aimed at combating inflation brought on by spiraling oil prices and other factors.\nIn a move that [markets widely anticipated](https://www.cnbc.com/2026/09/14/counting-the-votes-warsh-faces-tough-battle-as-fed-girds-for-expected-rate-hike.html), the central bank's Federal Open Market Committee voted 12-0 to increase its key interest rate by a quarter percentage point, or 25 basis points. The move brought the overnight funds rate to a target range of 3.75%-4%.\n\ndissent on the policy view, with three FOMC members voting against the decision to hold, preferring instead a quarter-point hike.",
+            "rank": 3,
+            "published": "2026-09-16T18:00:14Z"
+          },
+          {
+            "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/portfolio-insights/fixed-income/fixed-income-perspectives/fomc-statement-september-2026",
+            "domain": "jpmorgan.com",
+            "title": "FOMC Statement: September 2026",
+            "snippet": "The Federal Open Market Committee (FOMC) **unanimously voted to increase the federal funds rate target range by 25 basis points (bps) to 3.75%–4.00%.**\n\n- **The Fed hiked the policy rate in line with market expectations.** Following Chair Warsh’s Jackson Hole speech, markets have interpreted the Fed as having less tolerance for upside inflation surprises while downside risks to growth and the labor market remain limited. The SEP largely reinforced that view, with upward revisions to inflation and growth forecasts and downward revisions to the unemployment rate outlook. The projections also point to a growing consensus around one additional rate hike in 2026. However, views remain more divided beyond that horizon, with eight participants expecting further hikes in 2027, six expecting rates to remain unchanged, and four anticipating cuts. Complicating the outlook, the Fed’s preferred inflation gauge, core PCE, continues to run meaningfully hotter than Consumer Price Index (CPI) and other trimmed-mean inflation measures.",
+            "rank": 4,
+            "published": "2026-09-17T08:52:00Z"
+          },
+          {
+            "url": "https://finance.yahoo.com/economy/policy/article/the-fed-was-unanimous-about-raising-rates-in-september-economic-signals-have-since-changed-184839972.html",
+            "domain": "yahoo.com",
+            "title": "The Fed was unanimous about raising rates in September. Economic signals have since changed.",
+            "snippet": "# The Fed was unanimous about raising rates in September. Economic signals have since changed.\nMinutes from the Federal Reserve's September policy meeting reflect unanimous agreement among officials that interest rates needed to be higher to combat persistent inflation.\n\"Participants generally emphasized that inflation remained elevated while the labor market appeared to be near full employment, with some signs of strengthening, and that economic activity was expanding at a solid pace. Furthermore, almost all participants assessed that, while inflation risks were tilted to the upside, risks to the labor market had diminished and were now broadly balanced,\" minutes from the Sept. 16 meeting released Wednesday stated.\n\"Based on the outlook and the changing balance of risks, all participants viewed a higher target range for the federal funds rate as appropriate.\"\nThe Fed voted unanimously on Sept. 16 to raise rates, the [first hike in three years](https://finance.yahoo.com/economy/policy/article/fed-raises-interest-rates-by-a-quarter-point-in-unanimous-decision-marking-first-hike-in-3-years-171212149.html). And at the time, most Federal Open Market Committee members saw a need for",
+            "rank": 5,
+            "published": "2026-10-07T18:48:39Z"
+          }
+        ],
+        "usage": {
+          "search_calls": 1
+        },
+        "cost_micros": 4000,
+        "cost_source": "modeled",
+        "latency": {
+          "ttfb_ms": 418,
+          "total_ms": 422
+        },
+        "status": "ok"
+      }
+    ],
+    "signals": {
+      "referee": [
+        {
+          "provider": "keenable",
+          "status": "ok",
+          "has_answer": false,
+          "is_refusal": false,
+          "answer_words": 0,
+          "citation_count": 5,
+          "distinct_domains": 4,
+          "citation_density": 0,
+          "dead_citations": 0,
+          "unknown_citations": 5,
+          "recency_ok": true,
+          "dated_citations": 4,
+          "latency_ms": 422,
+          "cost_micros": 4000,
+          "score": 0.8333333333333334
+        }
+      ],
+      "consensus": {
+        "per_candidate": [
+          {
+            "provider": "keenable",
+            "overlap": 0,
+            "coverage": 1,
+            "corroborated_citations": 0,
+            "orphan_citations": 5,
+            "outlier": false
+          }
+        ],
+        "union_domains": 4,
+        "shared_domains": 0,
+        "agreement_ratio": 0,
+        "contested": false
+      },
+      "ranking": [
+        {
+          "index": 0,
+          "provider": "keenable",
+          "score": 2.444444444444444,
+          "base_score": 2.444444444444444
+        }
+      ]
+    },
+    "decision": {
+      "mode": "rank",
+      "tier": "balanced",
+      "provider_set": "keenable",
+      "providers": [
+        "keenable"
+      ],
+      "propensity": 1,
+      "router_version": "none",
+      "ranker_version": "fallback-heuristic-v1",
+      "requested": true,
+      "build": {
+        "version": "28897de",
+        "config_hash": "d90ae7bb2dff"
+      },
+      "rank": {
+        "mode": "auto",
+        "status": "off",
+        "latency_ms": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_micros": 0,
+        "used_objective": false,
+        "pages_ranked": 0,
+        "seed": 0,
+        "pool_pages": 5,
+        "protected_pages": 0,
+        "ids_dropped": 0,
+        "exclusive_pages": 5,
+        "top3_shared": {
+          "keenable": 0
+        }
+      }
+    },
+    "usage": {
+      "cost_micros": 4000,
+      "latency_ms": 425,
+      "cache_hit": false,
+      "deadline_hit": false,
+      "byok": false,
+      "rank_cost_micros": 0
+    },
+    "merged": [
+      {
+        "result_id": "r_4111948644f770a219a2bde25c087e32",
+        "source_id": "s_8b18938796379a7b3846de3f079da466",
+        "url": "https://federalreserve.gov/monetarypolicy/files/monetary20260916a1.pdf",
+        "canonical_url": "https://federalreserve.gov/monetarypolicy/files/monetary20260916a1.pdf",
+        "domain": "federalreserve.gov",
+        "title": "Federal Reserve issues FOMC statement",
+        "excerpt": "The Federal Open Market Committee approved the following statement for release by a\n12 – 0 vote:\nThe Committee decided to raise the target range for the federal funds rate by\n1/4 percentage point to 3-3/4 to 4 percent, in support of the Federal Reserve’s dual mandate. The\nCommittee is continuing its policy of maintaining ample reserves in the banking system.\n\n• The Board of Governors of the Federal Reserve System voted unanimously to raise the\ninterest rate paid on reserve balances to 3.90 percent, effective September 17, 2026.",
+        "excerpts": [
+          "The Federal Open Market Committee approved the following statement for release by a\n12 – 0 vote:\nThe Committee decided to raise the target range for the federal funds rate by\n1/4 percentage point to 3-3/4 to 4 percent, in support of the Federal Reserve’s dual mandate. The\nCommittee is continuing its policy of maintaining ample reserves in the banking system.\n\n• The Board of Governors of the Federal Reserve System voted unanimously to raise the\ninterest rate paid on reserve balances to 3.90 percent, effective September 17, 2026."
+        ],
+        "published": "2026-09-16T16:28:34Z",
+        "best_rank": 1,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 1
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.5
+      },
+      {
+        "result_id": "r_b0efeab8c9f2a283b29f8517c33e8939",
+        "source_id": "s_9902f603e8c11f38cf67f37dadb95c31",
+        "url": "https://federalreserve.gov/monetarypolicy/fomcminutes20260916.htm",
+        "canonical_url": "https://federalreserve.gov/monetarypolicy/fomcminutes20260916.htm",
+        "domain": "federalreserve.gov",
+        "title": "The Fed - Monetary Policy:",
+        "excerpt": "In support of the Committee's dual-mandate goals, all members agreed to raise the target range for the federal funds rate 1/4 percentage point to 3-3/4 to 4 percent and reaffirmed the FOMC's policy of maintaining ample reserves in the banking system. Members noted that the unemployment rate was largely unchanged and that solid growth in economic activity had continued amid resilient domestic spending, while inflation remained elevated relative to the Committee's 2 percent goal. The Committee underlined its continuing resolve to achieve its\n\nConsistent with the Committee's decision to raise the target range for the federal funds rate to 3-3/4 to 4 percent, the Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 3.90 percent, effective September 17, 2026. The Board of Governors of the Federal Reserve System voted unanimously to approve a 1/4 percentage point increase in the primary credit rate to 4.0 percent, effective September 17, 2026.2\nIt was agreed that the next meeting of the Committee would be held on Tuesday–Wednesday, October 27–28, 2026. The meeting adjourned at 10:15 a.m. on September 16, 2026.",
+        "excerpts": [
+          "In support of the Committee's dual-mandate goals, all members agreed to raise the target range for the federal funds rate 1/4 percentage point to 3-3/4 to 4 percent and reaffirmed the FOMC's policy of maintaining ample reserves in the banking system. Members noted that the unemployment rate was largely unchanged and that solid growth in economic activity had continued amid resilient domestic spending, while inflation remained elevated relative to the Committee's 2 percent goal. The Committee underlined its continuing resolve to achieve its\n\nConsistent with the Committee's decision to raise the target range for the federal funds rate to 3-3/4 to 4 percent, the Board of Governors of the Federal Reserve System voted unanimously to raise the interest rate paid on reserve balances to 3.90 percent, effective September 17, 2026. The Board of Governors of the Federal Reserve System voted unanimously to approve a 1/4 percentage point increase in the primary credit rate to 4.0 percent, effective September 17, 2026.2\nIt was agreed that the next meeting of the Committee would be held on Tuesday–Wednesday, October 27–28, 2026. The meeting adjourned at 10:15 a.m. on September 16, 2026."
+        ],
+        "best_rank": 2,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 2
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.333333333333334
+      },
+      {
+        "result_id": "r_a149552a47249077b0380bd2270eb4da",
+        "source_id": "s_3132f44910a25fb35c03287b4326b3dd",
+        "url": "https://cnbc.com/2026/09/16/fed-rate-decision-september-2026.html",
+        "canonical_url": "https://cnbc.com/2026/09/16/fed-rate-decision-september-2026.html",
+        "domain": "cnbc.com",
+        "title": "Fed rate decision September 2026: Rates rise to 3.75%-4%",
+        "excerpt": "# Fed approves interest rate hike, signals one more to come this year\nKey Points\n- The Federal Reserve raised its benchmark interest rate by 25 basis points to a target range of 3.75%-4%, its first increase since 2023.\n- The FOMC approved the move unanimously after three members favored a hike at the July meeting.\n- Updated projections point to the possibility of another rate increase this year.\nThe [Federal Reserve](https://www.cnbc.com/federal-reserve/) on Wednesday approved its first interest rate hike in more than three years and indicated another is to come, as part of an effort aimed at combating inflation brought on by spiraling oil prices and other factors.\nIn a move that [markets widely anticipated](https://www.cnbc.com/2026/09/14/counting-the-votes-warsh-faces-tough-battle-as-fed-girds-for-expected-rate-hike.html), the central bank's Federal Open Market Committee voted 12-0 to increase its key interest rate by a quarter percentage point, or 25 basis points. The move brought the overnight funds rate to a target range of 3.75%-4%.\n\ndissent on the policy view, with three FOMC members voting against the decision to hold, preferring instead a quarter-point hike.",
+        "excerpts": [
+          "# Fed approves interest rate hike, signals one more to come this year\nKey Points\n- The Federal Reserve raised its benchmark interest rate by 25 basis points to a target range of 3.75%-4%, its first increase since 2023.\n- The FOMC approved the move unanimously after three members favored a hike at the July meeting.\n- Updated projections point to the possibility of another rate increase this year.\nThe [Federal Reserve](https://www.cnbc.com/federal-reserve/) on Wednesday approved its first interest rate hike in more than three years and indicated another is to come, as part of an effort aimed at combating inflation brought on by spiraling oil prices and other factors.\nIn a move that [markets widely anticipated](https://www.cnbc.com/2026/09/14/counting-the-votes-warsh-faces-tough-battle-as-fed-girds-for-expected-rate-hike.html), the central bank's Federal Open Market Committee voted 12-0 to increase its key interest rate by a quarter percentage point, or 25 basis points. The move brought the overnight funds rate to a target range of 3.75%-4%.\n\ndissent on the policy view, with three FOMC members voting against the decision to hold, preferring instead a quarter-point hike."
+        ],
+        "published": "2026-09-16T18:00:14Z",
+        "best_rank": 3,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 3
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.25
+      },
+      {
+        "result_id": "r_4f603df0987e37d2f345e8b926272e79",
+        "source_id": "s_b4d75139dc0134c150637df4a5334be8",
+        "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/portfolio-insights/fixed-income/fixed-income-perspectives/fomc-statement-september-2026",
+        "canonical_url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/portfolio-insights/fixed-income/fixed-income-perspectives/fomc-statement-september-2026",
+        "domain": "jpmorgan.com",
+        "title": "FOMC Statement: September 2026",
+        "excerpt": "The Federal Open Market Committee (FOMC) **unanimously voted to increase the federal funds rate target range by 25 basis points (bps) to 3.75%–4.00%.**\n\n- **The Fed hiked the policy rate in line with market expectations.** Following Chair Warsh’s Jackson Hole speech, markets have interpreted the Fed as having less tolerance for upside inflation surprises while downside risks to growth and the labor market remain limited. The SEP largely reinforced that view, with upward revisions to inflation and growth forecasts and downward revisions to the unemployment rate outlook. The projections also point to a growing consensus around one additional rate hike in 2026. However, views remain more divided beyond that horizon, with eight participants expecting further hikes in 2027, six expecting rates to remain unchanged, and four anticipating cuts. Complicating the outlook, the Fed’s preferred inflation gauge, core PCE, continues to run meaningfully hotter than Consumer Price Index (CPI) and other trimmed-mean inflation measures.",
+        "excerpts": [
+          "The Federal Open Market Committee (FOMC) **unanimously voted to increase the federal funds rate target range by 25 basis points (bps) to 3.75%–4.00%.**\n\n- **The Fed hiked the policy rate in line with market expectations.** Following Chair Warsh’s Jackson Hole speech, markets have interpreted the Fed as having less tolerance for upside inflation surprises while downside risks to growth and the labor market remain limited. The SEP largely reinforced that view, with upward revisions to inflation and growth forecasts and downward revisions to the unemployment rate outlook. The projections also point to a growing consensus around one additional rate hike in 2026. However, views remain more divided beyond that horizon, with eight participants expecting further hikes in 2027, six expecting rates to remain unchanged, and four anticipating cuts. Complicating the outlook, the Fed’s preferred inflation gauge, core PCE, continues to run meaningfully hotter than Consumer Price Index (CPI) and other trimmed-mean inflation measures."
+        ],
+        "published": "2026-09-17T08:52:00Z",
+        "best_rank": 4,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 4
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.2
+      },
+      {
+        "result_id": "r_76576289716a1708bccf9e0d64008c17",
+        "source_id": "s_c2483dab787533aede66b06c887628fe",
+        "url": "https://finance.yahoo.com/economy/policy/article/the-fed-was-unanimous-about-raising-rates-in-september-economic-signals-have-since-changed-184839972.html",
+        "canonical_url": "https://finance.yahoo.com/economy/policy/article/the-fed-was-unanimous-about-raising-rates-in-september-economic-signals-have-since-changed-184839972.html",
+        "domain": "yahoo.com",
+        "title": "The Fed was unanimous about raising rates in September. Economic signals have since changed.",
+        "excerpt": "# The Fed was unanimous about raising rates in September. Economic signals have since changed.\nMinutes from the Federal Reserve's September policy meeting reflect unanimous agreement among officials that interest rates needed to be higher to combat persistent inflation.\n\"Participants generally emphasized that inflation remained elevated while the labor market appeared to be near full employment, with some signs of strengthening, and that economic activity was expanding at a solid pace. Furthermore, almost all participants assessed that, while inflation risks were tilted to the upside, risks to the labor market had diminished and were now broadly balanced,\" minutes from the Sept. 16 meeting released Wednesday stated.\n\"Based on the outlook and the changing balance of risks, all participants viewed a higher target range for the federal funds rate as appropriate.\"\nThe Fed voted unanimously on Sept. 16 to raise rates, the [first hike in three years](https://finance.yahoo.com/economy/policy/article/fed-raises-interest-rates-by-a-quarter-point-in-unanimous-decision-marking-first-hike-in-3-years-171212149.html). And at the time, most Federal Open Market Committee members saw a need for",
+        "excerpts": [
+          "# The Fed was unanimous about raising rates in September. Economic signals have since changed.\nMinutes from the Federal Reserve's September policy meeting reflect unanimous agreement among officials that interest rates needed to be higher to combat persistent inflation.\n\"Participants generally emphasized that inflation remained elevated while the labor market appeared to be near full employment, with some signs of strengthening, and that economic activity was expanding at a solid pace. Furthermore, almost all participants assessed that, while inflation risks were tilted to the upside, risks to the labor market had diminished and were now broadly balanced,\" minutes from the Sept. 16 meeting released Wednesday stated.\n\"Based on the outlook and the changing balance of risks, all participants viewed a higher target range for the federal funds rate as appropriate.\"\nThe Fed voted unanimously on Sept. 16 to raise rates, the [first hike in three years](https://finance.yahoo.com/economy/policy/article/fed-raises-interest-rates-by-a-quarter-point-in-unanimous-decision-marking-first-hike-in-3-years-171212149.html). And at the time, most Federal Open Market Committee members saw a need for"
+        ],
+        "published": "2026-10-07T18:48:39Z",
+        "best_rank": 5,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 5
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.166666666666666
+      }
+    ],
+    "indexes": {
+      "selected": 1,
+      "ok": 1,
+      "pending": 0,
+      "by_provider": [
+        {
+          "provider": "keenable",
+          "status": "ok",
+          "results": 5,
+          "latency_ms": 422
+        }
+      ]
+    },
+    "coverage": {
+      "pages": 5,
+      "exclusive": 5,
+      "corroborated": 0,
+      "by_group": {
+        "keenable": 5
+      },
+      "exclusive_by_group": {
+        "keenable": 5
+      },
+      "groups": 1
+    },
+    "merged_limit": 12,
+    "merged_total": 5
+  },
+  "use": null
+}

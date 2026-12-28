@@ -1,0 +1,439 @@
+{
+  "request_id": "01a2bdd0-5bfb-705a-803a-abcb3ded2302",
+  "as_of": null,
+  "candidates": [
+    {
+      "provider": "keenable",
+      "kind": "retrieval",
+      "status": "ok",
+      "citations": [
+        {
+          "url": "https://github.com/nodejs/Release?tab=readme-ov-file",
+          "title": "GitHub - nodejs/Release: Node.js Release Working Group",
+          "snippet": "| [26.x](https://nodejs.org/download/release/latest-v26.x/) | **Active LTS** | [Lithium](https://nodejs.org/download/release/latest-lithium/) | 2026-05-05 | 2026-10-28 | 2027-10-20 | 2029-04-30 |\n\nRelease lines up to and including Node.js 26 follow the previous schedule: they do not go through the 'Alpha' phase, and odd-numbered release lines were not promoted to LTS - they did not go through the 'Active LTS' or 'Maintenance' phases.\n\nStarting with Node.js 27, a new release line is branched from `main` once a year, in October, and receives Alpha releases for six months. The first Alpha release of a new release line happens around the same time the previous release line transitions to Long Term Support. Each April, the release line in Alpha gets its first *semver-major* release (for example, `27.0.0`) and enters the 'Current' phase.\n\nRelease lines up to and including Node.js 26 follow the previous schedule: new *semver-major* releases were branched from `main` every six months, with even-numbered versions released in April and odd-numbered versions in October. In coordination with a new *odd-numbered* major release, the previous *even-numbered* major version transitioned to Long",
+          "published": null,
+          "date_evidence": null,
+          "saved_at": null
+        },
+        {
+          "url": "https://github.com/nodejs/nodejs.org/blob/main/apps/site/pages/en/blog/release/v26.13.0.md",
+          "title": "nodejs.org/apps/site/pages/en/blog/release/v26.13.0.md at main · nodejs/nodejs.org",
+          "snippet": "## 2026-10-28, Version 26.13.0 'Lithium' (LTS), @richardlau\n### Notable Changes\nThis release marks the transition of Node.js 26.x into Long Term Support (LTS) with the codename 'Lithium'. It will continue to receive updates through to the end of April 2029.\nOther than updating metadata, such as the `process.release` object, to reflect that the release is LTS, no further changes from Node.js 26.12.1 are included.",
+          "published": null,
+          "date_evidence": null,
+          "saved_at": null
+        },
+        {
+          "url": "https://nodejs.org/en/blog/announcements/evolving-the-nodejs-release-schedule",
+          "title": "Node.js — Evolving the Node.js Release Schedule",
+          "snippet": "As of October 2026:\n- **One major release per year** (April), with LTS promotion in October.\n- **Every release becomes LTS**. No more odd/even distinction - Node.js 27 will become LTS.\n\n| Phase | Duration | Description |\n|---|---|---|\n| Alpha | 6 months | Oct to Mar. Early testing, semver-major allowed |\n| Current | 6 months | Apr to Oct. Stabilization |\n| LTS | 30 months | Long-term support with security fixes |\n| EOL | Infinity | The project no longer provides any support |\n\n### Node.js 26 Schedule (existing model)\n| Milestone | Date |\n|---|---|\n| 26.0.0 | April 2026 |\n| Enters LTS | October 2026 |\n| Maintenance | October 2027 |\n| End of Life | April 2029 |\nNode.js 26 follows the existing schedule. This is the last release line under the current model.",
+          "published": null,
+          "date_evidence": null,
+          "saved_at": null
+        },
+        {
+          "url": "https://devopen.io/nodejs-26-lts",
+          "title": "Node.js 26 LTS: What's New and Should You Upgrade - DevOpen",
+          "snippet": "**Node.js 26 LTS** arrived on October 28, 2026: release 26.13.0 moved the 26.x line into Active Long Term Support under the codename “Lithium”, and the official schedule plans support until April 30, 2029. Node.js 26 first shipped as a Current release on May 5, 2026, with V8 14.6 and the Temporal API enabled by default. It is also the last release line on the old twice-a-year model: from Node.js 27 onward there is one major release per year, and every one of them becomes LTS.\n\n- **Dates:** Current from May 5, 2026; Active LTS from October 28, 2026; Maintenance planned from October 20, 2027; end-of-life planned for April 30, 2029.\n\n|\n| 24 (Krypton) | 2025-05-06 | 2025-10-28 | 2026-10-20 | 2028-04-30 (planned) |\n| 26 (Lithium) | 2026-05-05 | 2026-10-28 | 2027-10-20 (planned) | 2029-04-30 (planned) |\n| 27 (no\n\nThe release team explained the change in “Evolving the Node.js Release Schedule”: odd-numbered releases saw little adoption, the odd/even split confused newcomers, and security releases across four or five active lines were hard for volunteers to sustain. The post states that “Node.js 26 follows the existing schedule. This is the last release line under the current model.”",
+          "published": "2026-11-10T07:00:00+00:00",
+          "date_evidence": null,
+          "saved_at": null
+        },
+        {
+          "url": "https://osseva.io/blog/nodejs-lts-schedule",
+          "title": "Node.js Release Schedule Explained: Current, Active LTS, Maintenance and the Change in Node.js 27",
+          "snippet": "As of 21 December 2026, the newest LTS release is Node.js 26.15.1, published on 17 December 2026. Node.js 26 became LTS on 28 October 2026 and gets fixes until 30 April 2029. Node.js 24 (24.24.0) and 22 (22.24.0) still get security fixes, until 30 April 2028 and 30 April 2027. Node.js 20 ended on 30 April 2026.\n\n| Line | Latest release | Released | End of support |\n|---|---|---|---|\n| Node.js 26 (Lithium) | 26.15.1 | 17 December 2026 | 30 April 2029 |\n| Node.js 24 (Krypton) | 24.24.0 | 7 December 2026 | 30 April 2028 |\n| Node.js 22 (Jod) | 22.24.0 | 7 December 2026 | 30 April 2027 |\n| Node.js 20 (Iron) | 20.20.2 | 24 March 2026 | Ended 30 April 2026 |\n\n| 28 Oct 2025 | 20 Oct 2026 | 30 Apr 2028 |\n| Node.js 26 | Lithium | 5 May 2026 | 28 Oct 2026 | 20 Oct 2027 | 30 Apr 2029 |\n\nNode.js 26, codenamed Lithium, is the latest LTS line. It was first released on 5 May 2026, entered LTS on 28 October 2026 and is supported until 30 April 2029. Node.js 24 is the previous LTS line and Node.js 22 is in Maintenance until 30 April 2027. Until Node.js 26, a new major shipped every six months and only the even-numbered April release became LTS (nodejs.org release schedule, checked 4 December 2026).",
+          "published": "2026-10-07T00:00:00+00:00",
+          "date_evidence": null,
+          "saved_at": null
+        }
+      ],
+      "answer": null
+    }
+  ],
+  "merged": [
+    {
+      "url": "https://github.com/nodejs/Release?tab=readme-ov-file",
+      "title": "GitHub - nodejs/Release: Node.js Release Working Group",
+      "snippet": "| [26.x](https://nodejs.org/download/release/latest-v26.x/) | **Active LTS** | [Lithium](https://nodejs.org/download/release/latest-lithium/) | 2026-05-05 | 2026-10-28 | 2027-10-20 | 2029-04-30 |\n\nRelease lines up to and including Node.js 26 follow the previous schedule: they do not go through the 'Alpha' phase, and odd-numbered release lines were not promoted to LTS - they did not go through the 'Active LTS' or 'Maintenance' phases.\n\nStarting with Node.js 27, a new release line is branched from `main` once a year, in October, and receives Alpha releases for six months. The first Alpha release of a new release line happens around the same time the previous release line transitions to Long Term Support. Each April, the release line in Alpha gets its first *semver-major* release (for example, `27.0.0`) and enters the 'Current' phase.\n\nRelease lines up to and including Node.js 26 follow the previous schedule: new *semver-major* releases were branched from `main` every six months, with even-numbered versions released in April and odd-numbered versions in October. In coordination with a new *odd-numbered* major release, the previous *even-numbered* major version transitioned to Long",
+      "published": null,
+      "date_evidence": null,
+      "canonical_url": "https://github.com/nodejs/Release?tab=readme-ov-file",
+      "source_id": "s_50cb6a29b304d24c89782d8a04f5bc55",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 1,
+          "form": null
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/nodejs/nodejs.org/blob/main/apps/site/pages/en/blog/release/v26.13.0.md",
+      "title": "nodejs.org/apps/site/pages/en/blog/release/v26.13.0.md at main · nodejs/nodejs.org",
+      "snippet": "## 2026-10-28, Version 26.13.0 'Lithium' (LTS), @richardlau\n### Notable Changes\nThis release marks the transition of Node.js 26.x into Long Term Support (LTS) with the codename 'Lithium'. It will continue to receive updates through to the end of April 2029.\nOther than updating metadata, such as the `process.release` object, to reflect that the release is LTS, no further changes from Node.js 26.12.1 are included.",
+      "published": null,
+      "date_evidence": null,
+      "canonical_url": "https://github.com/nodejs/nodejs.org/blob/main/apps/site/pages/en/blog/release/v26.13.0.md",
+      "source_id": "s_7f8c7801af1724e4dff4c5e09b98e7e5",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 2,
+          "form": null
+        }
+      ]
+    },
+    {
+      "url": "https://nodejs.org/en/blog/announcements/evolving-the-nodejs-release-schedule",
+      "title": "Node.js — Evolving the Node.js Release Schedule",
+      "snippet": "As of October 2026:\n- **One major release per year** (April), with LTS promotion in October.\n- **Every release becomes LTS**. No more odd/even distinction - Node.js 27 will become LTS.\n\n| Phase | Duration | Description |\n|---|---|---|\n| Alpha | 6 months | Oct to Mar. Early testing, semver-major allowed |\n| Current | 6 months | Apr to Oct. Stabilization |\n| LTS | 30 months | Long-term support with security fixes |\n| EOL | Infinity | The project no longer provides any support |\n\n### Node.js 26 Schedule (existing model)\n| Milestone | Date |\n|---|---|\n| 26.0.0 | April 2026 |\n| Enters LTS | October 2026 |\n| Maintenance | October 2027 |\n| End of Life | April 2029 |\nNode.js 26 follows the existing schedule. This is the last release line under the current model.",
+      "published": null,
+      "date_evidence": null,
+      "canonical_url": "https://nodejs.org/en/blog/announcements/evolving-the-nodejs-release-schedule",
+      "source_id": "s_951de23e1a9df2bdbc8f42bdffad318d",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 3,
+          "form": null
+        }
+      ]
+    },
+    {
+      "url": "https://devopen.io/nodejs-26-lts",
+      "title": "Node.js 26 LTS: What's New and Should You Upgrade - DevOpen",
+      "snippet": "**Node.js 26 LTS** arrived on October 28, 2026: release 26.13.0 moved the 26.x line into Active Long Term Support under the codename “Lithium”, and the official schedule plans support until April 30, 2029. Node.js 26 first shipped as a Current release on May 5, 2026, with V8 14.6 and the Temporal API enabled by default. It is also the last release line on the old twice-a-year model: from Node.js 27 onward there is one major release per year, and every one of them becomes LTS.\n\n- **Dates:** Current from May 5, 2026; Active LTS from October 28, 2026; Maintenance planned from October 20, 2027; end-of-life planned for April 30, 2029.\n\n|\n| 24 (Krypton) | 2025-05-06 | 2025-10-28 | 2026-10-20 | 2028-04-30 (planned) |\n| 26 (Lithium) | 2026-05-05 | 2026-10-28 | 2027-10-20 (planned) | 2029-04-30 (planned) |\n| 27 (no\n\nThe release team explained the change in “Evolving the Node.js Release Schedule”: odd-numbered releases saw little adoption, the odd/even split confused newcomers, and security releases across four or five active lines were hard for volunteers to sustain. The post states that “Node.js 26 follows the existing schedule. This is the last release line under the current model.”",
+      "published": "2026-11-10T07:00:00+00:00",
+      "date_evidence": null,
+      "canonical_url": "https://devopen.io/nodejs-26-lts",
+      "source_id": "s_bb7d2e571e52c5dd8e5be7cb1cc4d748",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 4,
+          "form": null
+        }
+      ]
+    },
+    {
+      "url": "https://osseva.io/blog/nodejs-lts-schedule",
+      "title": "Node.js Release Schedule Explained: Current, Active LTS, Maintenance and the Change in Node.js 27",
+      "snippet": "As of 21 December 2026, the newest LTS release is Node.js 26.15.1, published on 17 December 2026. Node.js 26 became LTS on 28 October 2026 and gets fixes until 30 April 2029. Node.js 24 (24.24.0) and 22 (22.24.0) still get security fixes, until 30 April 2028 and 30 April 2027. Node.js 20 ended on 30 April 2026.\n\n| Line | Latest release | Released | End of support |\n|---|---|---|---|\n| Node.js 26 (Lithium) | 26.15.1 | 17 December 2026 | 30 April 2029 |\n| Node.js 24 (Krypton) | 24.24.0 | 7 December 2026 | 30 April 2028 |\n| Node.js 22 (Jod) | 22.24.0 | 7 December 2026 | 30 April 2027 |\n| Node.js 20 (Iron) | 20.20.2 | 24 March 2026 | Ended 30 April 2026 |\n\n| 28 Oct 2025 | 20 Oct 2026 | 30 Apr 2028 |\n| Node.js 26 | Lithium | 5 May 2026 | 28 Oct 2026 | 20 Oct 2027 | 30 Apr 2029 |\n\nNode.js 26, codenamed Lithium, is the latest LTS line. It was first released on 5 May 2026, entered LTS on 28 October 2026 and is supported until 30 April 2029. Node.js 24 is the previous LTS line and Node.js 22 is in Maintenance until 30 April 2027. Until Node.js 26, a new major shipped every six months and only the even-numbered April release became LTS (nodejs.org release schedule, checked 4 December 2026).",
+      "published": "2026-10-07T00:00:00+00:00",
+      "date_evidence": null,
+      "canonical_url": "https://osseva.io/blog/nodejs-lts-schedule",
+      "source_id": "s_cc788688b4f89c4c827d762f9f6ce2fb",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 5,
+          "form": null
+        }
+      ]
+    }
+  ],
+  "filters_applied": null,
+  "usage": {
+    "cost_micros": 4000,
+    "cache_hit": false,
+    "latency_ms": 3381
+  },
+  "raw": {
+    "request_id": "01a2bdd0-5bfb-705a-803a-abcb3ded2302",
+    "query": "Node.js 26 release schedule LTS date 2026",
+    "chosen": 0,
+    "candidates": [
+      {
+        "provider": "keenable",
+        "model": "pro",
+        "kind": "retrieval",
+        "tier": "extended",
+        "route": "keenable",
+        "citations": [
+          {
+            "url": "https://github.com/nodejs/Release?tab=readme-ov-file",
+            "domain": "github.com",
+            "title": "GitHub - nodejs/Release: Node.js Release Working Group",
+            "snippet": "| [26.x](https://nodejs.org/download/release/latest-v26.x/) | **Active LTS** | [Lithium](https://nodejs.org/download/release/latest-lithium/) | 2026-05-05 | 2026-10-28 | 2027-10-20 | 2029-04-30 |\n\nRelease lines up to and including Node.js 26 follow the previous schedule: they do not go through the 'Alpha' phase, and odd-numbered release lines were not promoted to LTS - they did not go through the 'Active LTS' or 'Maintenance' phases.\n\nStarting with Node.js 27, a new release line is branched from `main` once a year, in October, and receives Alpha releases for six months. The first Alpha release of a new release line happens around the same time the previous release line transitions to Long Term Support. Each April, the release line in Alpha gets its first *semver-major* release (for example, `27.0.0`) and enters the 'Current' phase.\n\nRelease lines up to and including Node.js 26 follow the previous schedule: new *semver-major* releases were branched from `main` every six months, with even-numbered versions released in April and odd-numbered versions in October. In coordination with a new *odd-numbered* major release, the previous *even-numbered* major version transitioned to Long",
+            "rank": 1
+          },
+          {
+            "url": "https://github.com/nodejs/nodejs.org/blob/main/apps/site/pages/en/blog/release/v26.13.0.md",
+            "domain": "github.com",
+            "title": "nodejs.org/apps/site/pages/en/blog/release/v26.13.0.md at main · nodejs/nodejs.org",
+            "snippet": "## 2026-10-28, Version 26.13.0 'Lithium' (LTS), @richardlau\n### Notable Changes\nThis release marks the transition of Node.js 26.x into Long Term Support (LTS) with the codename 'Lithium'. It will continue to receive updates through to the end of April 2029.\nOther than updating metadata, such as the `process.release` object, to reflect that the release is LTS, no further changes from Node.js 26.12.1 are included.",
+            "rank": 2
+          },
+          {
+            "url": "https://nodejs.org/en/blog/announcements/evolving-the-nodejs-release-schedule",
+            "domain": "nodejs.org",
+            "title": "Node.js — Evolving the Node.js Release Schedule",
+            "snippet": "As of October 2026:\n- **One major release per year** (April), with LTS promotion in October.\n- **Every release becomes LTS**. No more odd/even distinction - Node.js 27 will become LTS.\n\n| Phase | Duration | Description |\n|---|---|---|\n| Alpha | 6 months | Oct to Mar. Early testing, semver-major allowed |\n| Current | 6 months | Apr to Oct. Stabilization |\n| LTS | 30 months | Long-term support with security fixes |\n| EOL | Infinity | The project no longer provides any support |\n\n### Node.js 26 Schedule (existing model)\n| Milestone | Date |\n|---|---|\n| 26.0.0 | April 2026 |\n| Enters LTS | October 2026 |\n| Maintenance | October 2027 |\n| End of Life | April 2029 |\nNode.js 26 follows the existing schedule. This is the last release line under the current model.",
+            "rank": 3
+          },
+          {
+            "url": "https://devopen.io/nodejs-26-lts",
+            "domain": "devopen.io",
+            "title": "Node.js 26 LTS: What's New and Should You Upgrade - DevOpen",
+            "snippet": "**Node.js 26 LTS** arrived on October 28, 2026: release 26.13.0 moved the 26.x line into Active Long Term Support under the codename “Lithium”, and the official schedule plans support until April 30, 2029. Node.js 26 first shipped as a Current release on May 5, 2026, with V8 14.6 and the Temporal API enabled by default. It is also the last release line on the old twice-a-year model: from Node.js 27 onward there is one major release per year, and every one of them becomes LTS.\n\n- **Dates:** Current from May 5, 2026; Active LTS from October 28, 2026; Maintenance planned from October 20, 2027; end-of-life planned for April 30, 2029.\n\n|\n| 24 (Krypton) | 2025-05-06 | 2025-10-28 | 2026-10-20 | 2028-04-30 (planned) |\n| 26 (Lithium) | 2026-05-05 | 2026-10-28 | 2027-10-20 (planned) | 2029-04-30 (planned) |\n| 27 (no\n\nThe release team explained the change in “Evolving the Node.js Release Schedule”: odd-numbered releases saw little adoption, the odd/even split confused newcomers, and security releases across four or five active lines were hard for volunteers to sustain. The post states that “Node.js 26 follows the existing schedule. This is the last release line under the current model.”",
+            "rank": 4,
+            "published": "2026-11-10T07:00:00Z"
+          },
+          {
+            "url": "https://osseva.io/blog/nodejs-lts-schedule",
+            "domain": "osseva.io",
+            "title": "Node.js Release Schedule Explained: Current, Active LTS, Maintenance and the Change in Node.js 27",
+            "snippet": "As of 21 December 2026, the newest LTS release is Node.js 26.15.1, published on 17 December 2026. Node.js 26 became LTS on 28 October 2026 and gets fixes until 30 April 2029. Node.js 24 (24.24.0) and 22 (22.24.0) still get security fixes, until 30 April 2028 and 30 April 2027. Node.js 20 ended on 30 April 2026.\n\n| Line | Latest release | Released | End of support |\n|---|---|---|---|\n| Node.js 26 (Lithium) | 26.15.1 | 17 December 2026 | 30 April 2029 |\n| Node.js 24 (Krypton) | 24.24.0 | 7 December 2026 | 30 April 2028 |\n| Node.js 22 (Jod) | 22.24.0 | 7 December 2026 | 30 April 2027 |\n| Node.js 20 (Iron) | 20.20.2 | 24 March 2026 | Ended 30 April 2026 |\n\n| 28 Oct 2025 | 20 Oct 2026 | 30 Apr 2028 |\n| Node.js 26 | Lithium | 5 May 2026 | 28 Oct 2026 | 20 Oct 2027 | 30 Apr 2029 |\n\nNode.js 26, codenamed Lithium, is the latest LTS line. It was first released on 5 May 2026, entered LTS on 28 October 2026 and is supported until 30 April 2029. Node.js 24 is the previous LTS line and Node.js 22 is in Maintenance until 30 April 2027. Until Node.js 26, a new major shipped every six months and only the even-numbered April release became LTS (nodejs.org release schedule, checked 4 December 2026).",
+            "rank": 5,
+            "published": "2026-10-07T00:00:00Z"
+          }
+        ],
+        "usage": {
+          "search_calls": 1
+        },
+        "cost_micros": 4000,
+        "cost_source": "modeled",
+        "latency": {
+          "ttfb_ms": 3378,
+          "total_ms": 3378
+        },
+        "status": "ok"
+      }
+    ],
+    "signals": {
+      "referee": [
+        {
+          "provider": "keenable",
+          "status": "ok",
+          "has_answer": false,
+          "is_refusal": false,
+          "answer_words": 0,
+          "citation_count": 5,
+          "distinct_domains": 4,
+          "citation_density": 0,
+          "dead_citations": 0,
+          "unknown_citations": 5,
+          "recency_ok": true,
+          "dated_citations": 2,
+          "latency_ms": 3378,
+          "cost_micros": 4000,
+          "score": 0.8333333333333334
+        }
+      ],
+      "consensus": {
+        "per_candidate": [
+          {
+            "provider": "keenable",
+            "overlap": 0,
+            "coverage": 1,
+            "corroborated_citations": 0,
+            "orphan_citations": 5,
+            "outlier": false
+          }
+        ],
+        "union_domains": 4,
+        "shared_domains": 0,
+        "agreement_ratio": 0,
+        "contested": false
+      },
+      "ranking": [
+        {
+          "index": 0,
+          "provider": "keenable",
+          "score": 2.444444444444444,
+          "base_score": 2.444444444444444
+        }
+      ]
+    },
+    "decision": {
+      "mode": "rank",
+      "tier": "balanced",
+      "provider_set": "keenable",
+      "providers": [
+        "keenable"
+      ],
+      "propensity": 1,
+      "router_version": "none",
+      "ranker_version": "fallback-heuristic-v1",
+      "requested": true,
+      "build": {
+        "version": "28897de",
+        "config_hash": "d90ae7bb2dff"
+      },
+      "rank": {
+        "mode": "auto",
+        "status": "off",
+        "latency_ms": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_micros": 0,
+        "used_objective": false,
+        "pages_ranked": 0,
+        "seed": 0,
+        "pool_pages": 5,
+        "protected_pages": 0,
+        "ids_dropped": 0,
+        "exclusive_pages": 5,
+        "top3_shared": {
+          "keenable": 0
+        }
+      }
+    },
+    "usage": {
+      "cost_micros": 4000,
+      "latency_ms": 3381,
+      "cache_hit": false,
+      "deadline_hit": false,
+      "byok": false,
+      "rank_cost_micros": 0
+    },
+    "merged": [
+      {
+        "result_id": "r_79a777845e1efde967b3ace58d630e51",
+        "source_id": "s_50cb6a29b304d24c89782d8a04f5bc55",
+        "url": "https://github.com/nodejs/Release?tab=readme-ov-file",
+        "canonical_url": "https://github.com/nodejs/Release?tab=readme-ov-file",
+        "domain": "github.com",
+        "title": "GitHub - nodejs/Release: Node.js Release Working Group",
+        "excerpt": "| [26.x](https://nodejs.org/download/release/latest-v26.x/) | **Active LTS** | [Lithium](https://nodejs.org/download/release/latest-lithium/) | 2026-05-05 | 2026-10-28 | 2027-10-20 | 2029-04-30 |\n\nRelease lines up to and including Node.js 26 follow the previous schedule: they do not go through the 'Alpha' phase, and odd-numbered release lines were not promoted to LTS - they did not go through the 'Active LTS' or 'Maintenance' phases.\n\nStarting with Node.js 27, a new release line is branched from `main` once a year, in October, and receives Alpha releases for six months. The first Alpha release of a new release line happens around the same time the previous release line transitions to Long Term Support. Each April, the release line in Alpha gets its first *semver-major* release (for example, `27.0.0`) and enters the 'Current' phase.\n\nRelease lines up to and including Node.js 26 follow the previous schedule: new *semver-major* releases were branched from `main` every six months, with even-numbered versions released in April and odd-numbered versions in October. In coordination with a new *odd-numbered* major release, the previous *even-numbered* major version transitioned to Long",
+        "excerpts": [
+          "| [26.x](https://nodejs.org/download/release/latest-v26.x/) | **Active LTS** | [Lithium](https://nodejs.org/download/release/latest-lithium/) | 2026-05-05 | 2026-10-28 | 2027-10-20 | 2029-04-30 |\n\nRelease lines up to and including Node.js 26 follow the previous schedule: they do not go through the 'Alpha' phase, and odd-numbered release lines were not promoted to LTS - they did not go through the 'Active LTS' or 'Maintenance' phases.\n\nStarting with Node.js 27, a new release line is branched from `main` once a year, in October, and receives Alpha releases for six months. The first Alpha release of a new release line happens around the same time the previous release line transitions to Long Term Support. Each April, the release line in Alpha gets its first *semver-major* release (for example, `27.0.0`) and enters the 'Current' phase.\n\nRelease lines up to and including Node.js 26 follow the previous schedule: new *semver-major* releases were branched from `main` every six months, with even-numbered versions released in April and odd-numbered versions in October. In coordination with a new *odd-numbered* major release, the previous *even-numbered* major version transitioned to Long"
+        ],
+        "best_rank": 1,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 1
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.5
+      },
+      {
+        "result_id": "r_ce581a23e4918a1014d69d7fd5d668e0",
+        "source_id": "s_7f8c7801af1724e4dff4c5e09b98e7e5",
+        "url": "https://github.com/nodejs/nodejs.org/blob/main/apps/site/pages/en/blog/release/v26.13.0.md",
+        "canonical_url": "https://github.com/nodejs/nodejs.org/blob/main/apps/site/pages/en/blog/release/v26.13.0.md",
+        "domain": "github.com",
+        "title": "nodejs.org/apps/site/pages/en/blog/release/v26.13.0.md at main · nodejs/nodejs.org",
+        "excerpt": "## 2026-10-28, Version 26.13.0 'Lithium' (LTS), @richardlau\n### Notable Changes\nThis release marks the transition of Node.js 26.x into Long Term Support (LTS) with the codename 'Lithium'. It will continue to receive updates through to the end of April 2029.\nOther than updating metadata, such as the `process.release` object, to reflect that the release is LTS, no further changes from Node.js 26.12.1 are included.",
+        "excerpts": [
+          "## 2026-10-28, Version 26.13.0 'Lithium' (LTS), @richardlau\n### Notable Changes\nThis release marks the transition of Node.js 26.x into Long Term Support (LTS) with the codename 'Lithium'. It will continue to receive updates through to the end of April 2029.\nOther than updating metadata, such as the `process.release` object, to reflect that the release is LTS, no further changes from Node.js 26.12.1 are included."
+        ],
+        "best_rank": 2,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 2
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.333333333333334
+      },
+      {
+        "result_id": "r_b82c9d8f942952cfb186277552e68e7d",
+        "source_id": "s_951de23e1a9df2bdbc8f42bdffad318d",
+        "url": "https://nodejs.org/en/blog/announcements/evolving-the-nodejs-release-schedule",
+        "canonical_url": "https://nodejs.org/en/blog/announcements/evolving-the-nodejs-release-schedule",
+        "domain": "nodejs.org",
+        "title": "Node.js — Evolving the Node.js Release Schedule",
+        "excerpt": "As of October 2026:\n- **One major release per year** (April), with LTS promotion in October.\n- **Every release becomes LTS**. No more odd/even distinction - Node.js 27 will become LTS.\n\n| Phase | Duration | Description |\n|---|---|---|\n| Alpha | 6 months | Oct to Mar. Early testing, semver-major allowed |\n| Current | 6 months | Apr to Oct. Stabilization |\n| LTS | 30 months | Long-term support with security fixes |\n| EOL | Infinity | The project no longer provides any support |\n\n### Node.js 26 Schedule (existing model)\n| Milestone | Date |\n|---|---|\n| 26.0.0 | April 2026 |\n| Enters LTS | October 2026 |\n| Maintenance | October 2027 |\n| End of Life | April 2029 |\nNode.js 26 follows the existing schedule. This is the last release line under the current model.",
+        "excerpts": [
+          "As of October 2026:\n- **One major release per year** (April), with LTS promotion in October.\n- **Every release becomes LTS**. No more odd/even distinction - Node.js 27 will become LTS.\n\n| Phase | Duration | Description |\n|---|---|---|\n| Alpha | 6 months | Oct to Mar. Early testing, semver-major allowed |\n| Current | 6 months | Apr to Oct. Stabilization |\n| LTS | 30 months | Long-term support with security fixes |\n| EOL | Infinity | The project no longer provides any support |\n\n### Node.js 26 Schedule (existing model)\n| Milestone | Date |\n|---|---|\n| 26.0.0 | April 2026 |\n| Enters LTS | October 2026 |\n| Maintenance | October 2027 |\n| End of Life | April 2029 |\nNode.js 26 follows the existing schedule. This is the last release line under the current model."
+        ],
+        "best_rank": 3,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 3
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.25
+      },
+      {
+        "result_id": "r_c567e09ed1e7f2db30512ee76cecad9f",
+        "source_id": "s_bb7d2e571e52c5dd8e5be7cb1cc4d748",
+        "url": "https://devopen.io/nodejs-26-lts",
+        "canonical_url": "https://devopen.io/nodejs-26-lts",
+        "domain": "devopen.io",
+        "title": "Node.js 26 LTS: What's New and Should You Upgrade - DevOpen",
+        "excerpt": "**Node.js 26 LTS** arrived on October 28, 2026: release 26.13.0 moved the 26.x line into Active Long Term Support under the codename “Lithium”, and the official schedule plans support until April 30, 2029. Node.js 26 first shipped as a Current release on May 5, 2026, with V8 14.6 and the Temporal API enabled by default. It is also the last release line on the old twice-a-year model: from Node.js 27 onward there is one major release per year, and every one of them becomes LTS.\n\n- **Dates:** Current from May 5, 2026; Active LTS from October 28, 2026; Maintenance planned from October 20, 2027; end-of-life planned for April 30, 2029.\n\n|\n| 24 (Krypton) | 2025-05-06 | 2025-10-28 | 2026-10-20 | 2028-04-30 (planned) |\n| 26 (Lithium) | 2026-05-05 | 2026-10-28 | 2027-10-20 (planned) | 2029-04-30 (planned) |\n| 27 (no\n\nThe release team explained the change in “Evolving the Node.js Release Schedule”: odd-numbered releases saw little adoption, the odd/even split confused newcomers, and security releases across four or five active lines were hard for volunteers to sustain. The post states that “Node.js 26 follows the existing schedule. This is the last release line under the current model.”",
+        "excerpts": [
+          "**Node.js 26 LTS** arrived on October 28, 2026: release 26.13.0 moved the 26.x line into Active Long Term Support under the codename “Lithium”, and the official schedule plans support until April 30, 2029. Node.js 26 first shipped as a Current release on May 5, 2026, with V8 14.6 and the Temporal API enabled by default. It is also the last release line on the old twice-a-year model: from Node.js 27 onward there is one major release per year, and every one of them becomes LTS.\n\n- **Dates:** Current from May 5, 2026; Active LTS from October 28, 2026; Maintenance planned from October 20, 2027; end-of-life planned for April 30, 2029.\n\n|\n| 24 (Krypton) | 2025-05-06 | 2025-10-28 | 2026-10-20 | 2028-04-30 (planned) |\n| 26 (Lithium) | 2026-05-05 | 2026-10-28 | 2027-10-20 (planned) | 2029-04-30 (planned) |\n| 27 (no\n\nThe release team explained the change in “Evolving the Node.js Release Schedule”: odd-numbered releases saw little adoption, the odd/even split confused newcomers, and security releases across four or five active lines were hard for volunteers to sustain. The post states that “Node.js 26 follows the existing schedule. This is the last release line under the current model.”"
+        ],
+        "published": "2026-11-10T07:00:00Z",
+        "best_rank": 4,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 4
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.2
+      },
+      {
+        "result_id": "r_3e324cb4d855f8111298676ab3a3bb72",
+        "source_id": "s_cc788688b4f89c4c827d762f9f6ce2fb",
+        "url": "https://osseva.io/blog/nodejs-lts-schedule",
+        "canonical_url": "https://osseva.io/blog/nodejs-lts-schedule",
+        "domain": "osseva.io",
+        "title": "Node.js Release Schedule Explained: Current, Active LTS, Maintenance and the Change in Node.js 27",
+        "excerpt": "As of 21 December 2026, the newest LTS release is Node.js 26.15.1, published on 17 December 2026. Node.js 26 became LTS on 28 October 2026 and gets fixes until 30 April 2029. Node.js 24 (24.24.0) and 22 (22.24.0) still get security fixes, until 30 April 2028 and 30 April 2027. Node.js 20 ended on 30 April 2026.\n\n| Line | Latest release | Released | End of support |\n|---|---|---|---|\n| Node.js 26 (Lithium) | 26.15.1 | 17 December 2026 | 30 April 2029 |\n| Node.js 24 (Krypton) | 24.24.0 | 7 December 2026 | 30 April 2028 |\n| Node.js 22 (Jod) | 22.24.0 | 7 December 2026 | 30 April 2027 |\n| Node.js 20 (Iron) | 20.20.2 | 24 March 2026 | Ended 30 April 2026 |\n\n| 28 Oct 2025 | 20 Oct 2026 | 30 Apr 2028 |\n| Node.js 26 | Lithium | 5 May 2026 | 28 Oct 2026 | 20 Oct 2027 | 30 Apr 2029 |\n\nNode.js 26, codenamed Lithium, is the latest LTS line. It was first released on 5 May 2026, entered LTS on 28 October 2026 and is supported until 30 April 2029. Node.js 24 is the previous LTS line and Node.js 22 is in Maintenance until 30 April 2027. Until Node.js 26, a new major shipped every six months and only the even-numbered April release became LTS (nodejs.org release schedule, checked 4 December 2026).",
+        "excerpts": [
+          "As of 21 December 2026, the newest LTS release is Node.js 26.15.1, published on 17 December 2026. Node.js 26 became LTS on 28 October 2026 and gets fixes until 30 April 2029. Node.js 24 (24.24.0) and 22 (22.24.0) still get security fixes, until 30 April 2028 and 30 April 2027. Node.js 20 ended on 30 April 2026.\n\n| Line | Latest release | Released | End of support |\n|---|---|---|---|\n| Node.js 26 (Lithium) | 26.15.1 | 17 December 2026 | 30 April 2029 |\n| Node.js 24 (Krypton) | 24.24.0 | 7 December 2026 | 30 April 2028 |\n| Node.js 22 (Jod) | 22.24.0 | 7 December 2026 | 30 April 2027 |\n| Node.js 20 (Iron) | 20.20.2 | 24 March 2026 | Ended 30 April 2026 |\n\n| 28 Oct 2025 | 20 Oct 2026 | 30 Apr 2028 |\n| Node.js 26 | Lithium | 5 May 2026 | 28 Oct 2026 | 20 Oct 2027 | 30 Apr 2029 |\n\nNode.js 26, codenamed Lithium, is the latest LTS line. It was first released on 5 May 2026, entered LTS on 28 October 2026 and is supported until 30 April 2029. Node.js 24 is the previous LTS line and Node.js 22 is in Maintenance until 30 April 2027. Until Node.js 26, a new major shipped every six months and only the even-numbered April release became LTS (nodejs.org release schedule, checked 4 December 2026)."
+        ],
+        "published": "2026-10-07T00:00:00Z",
+        "best_rank": 5,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 5
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.166666666666666
+      }
+    ],
+    "indexes": {
+      "selected": 1,
+      "ok": 1,
+      "pending": 0,
+      "by_provider": [
+        {
+          "provider": "keenable",
+          "status": "ok",
+          "results": 5,
+          "latency_ms": 3378
+        }
+      ]
+    },
+    "coverage": {
+      "pages": 5,
+      "exclusive": 5,
+      "corroborated": 0,
+      "by_group": {
+        "keenable": 5
+      },
+      "exclusive_by_group": {
+        "keenable": 5
+      },
+      "groups": 1
+    },
+    "merged_limit": 12,
+    "merged_total": 5
+  },
+  "use": null
+}

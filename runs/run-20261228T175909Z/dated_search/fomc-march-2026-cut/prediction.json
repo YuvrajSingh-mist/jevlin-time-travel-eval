@@ -1,0 +1,13 @@
+{
+  "probability": 0.05,
+  "reasoning": "The Federal Reserve has consistently held interest rates steady in early 2026, with projections and statements indicating that rate cuts are expected to begin later in the year, around June. The Fed's cautious stance and emphasis on strong labor markets and inflation still above target suggest they are unlikely to cut rates at the March 17–18, 2026 meeting. Market analysts and Fed officials have projected multiple rate cuts for 2026 but starting mid-year, not in March.",
+  "citations": [
+    "https://am.jpmorgan.com/us/en/asset-management/institutional/insights/market-insights/market-updates/on-the-minds-of-investors/when-will-the-federal-reserve-start-cutting-interest-rates",
+    "https://livemint.com/global/the-fed-pencils-in-2-rate-cuts-anything-could-happen/amp-11742439538453.html"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 1.92,
+  "provider": "keenable"
+}

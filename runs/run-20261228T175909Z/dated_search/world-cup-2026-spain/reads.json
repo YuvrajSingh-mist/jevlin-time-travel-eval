@@ -1,0 +1,99 @@
+{
+  "request_id": "01a2bdcf-92ee-7208-9a61-c6c55ca24b5d",
+  "as_of": "2026-07-01T00:00:00+00:00",
+  "pages": [
+    {
+      "url": "https://news.yahoo.com/2026-world-cup-betting-odds-for-every-knockout-stage-team-to-win-it-all-141109939.html",
+      "source_id": "s_5a4c9c2677b08ebd7a68314b5397dea9",
+      "status": "ok",
+      "provider": "keenable",
+      "title": "2026 World Cup betting: Odds for every knockout stage team to win it all",
+      "text": "Story by 2026 World Cup betting: Odds for every knockout stage team to win it all United States has 25-1 odds to win the country’s first-ever title The 2026 World Cup has been fantastic so far, and the first-ever World Cup with 48 teams has now moved into the knockout round. The odds are available for all remaining 32 teams to win the world’s biggest sporting event. The United States won Group D with six points, thanks to two wins over Australia and Paraguay and a 3-2 loss in the final group stage game against Turkiye. The U.S. has 25-1 odds to win it all, with its first knockout stage match coming on July 1 against Bosnia & Herzegovina. At BetMGM, France is the favorite to win the World Cup entering the knockout round at +300, followed by Lionel Messi’s Argentina (+400). Spain and England (+700) are the only other teams with single-digit odds. Play 2026 Soccer Pick ’Em with FOX One and make your picks for the world’s biggest soccer tournament Portugal (11-1), Brazil (12-1), Netherlands (16-1) and Germany (20-1) have the next-best odds. One notable bet made before the December 2025 World Cup Draw was a $5,000 wager on the United States to win it all at 75-1 odds at Hard Rock Bet. The wager would pay $375,000 if the U.S. can win its first World Cup ever. Here are the odds for all 32 teams to win the World Cup: More 2026 World Cup Odds for every team to win the 2026 World Cup France: +300 Argentina: +400 Spain, England: +700 Portugal: 11-1 Brazil: 12-1 Netherlands: 16-1 Germany: 20-1 USA: 25-1 Belgium: 40-1 Switzerland: 66-1 Ecuador: 125-1 Ivory Coast: 150-1 Australia: 200-1 Algeria: 300-1 Ghana: 350-1 Bosnia & Herzegovina, Cape Verde, DR Congo, Paraguay: 500-1",
+      "offset": 0,
+      "next_offset": null,
+      "content_length": 1687,
+      "reason": null,
+      "saved_at": "2026-06-30T13:02:56+00:00",
+      "saved_basis": "capture",
+      "saved_precision": "second",
+      "copy_ref": null,
+      "published": "2026-06-29T13:07:22+00:00",
+      "date_evidence": "published_before",
+      "attribution": null,
+      "tried": null
+    },
+    {
+      "url": "https://espn.com/espn/betting/story/_/id/48386952/espn-soccer-futbol-world-cup-betting-odds-championship-groups",
+      "source_id": "s_70880504bcc725594bee388a8470bf05",
+      "status": "ok",
+      "provider": "keenable",
+      "title": "Every team's championship odds for the 2026 World Cup - ESPN",
+      "text": "The World Cup’s new round of 32 has already claimed two would-be contenders within its first two days, with Germany and the Netherlands falling in penalties to Paraguay and Morocco, respectively. The Dutch (15-1) and Germans (18-1) had both been top-eight teams on the odds board before their eliminations, with the former attracting solid public betting attention at American sportsbooks. Most immediately, 2022 semifinalists Morocco rocketed up to the seventh spot on the board, moving from 45-1 to 18-1 to win the World Cup following the victory; Paraguay remains a long shot at 120-1, though that’s a marked improvement from the 450-1 it showed Monday. Brazil also improved from 12-1 to +900 after eliminating Japan in a thriller. France remains the favorite to win the World Cup, shortening from +350 to +250 following Monday’s slate. Argentina held pat at +400 and Spain improved from +700 to +650, with Portugal (12-1) and the United States (30-1) rounding out the new top eight of the World Cup winner odds board. The favored French will be in action Tuesday, coming into a clash with Sweden as a big -800 favorite to advance. Norway will be a tighter -185 over Ivory Coast at +145, with Mexico (-170) an even closer favorite in the nightcap against Ecuador (+140). Odds subject to change. See DK Sports for more.",
+      "offset": 0,
+      "next_offset": null,
+      "content_length": 1321,
+      "reason": null,
+      "saved_at": "2026-06-30T18:41:21+00:00",
+      "saved_basis": "capture",
+      "saved_precision": "second",
+      "copy_ref": null,
+      "published": "2026-06-30T15:23:00+00:00",
+      "date_evidence": "published_before",
+      "attribution": null,
+      "tried": null
+    }
+  ],
+  "usage": {
+    "cost_micros": 4000,
+    "cache_hit": null,
+    "latency_ms": 503
+  },
+  "raw": {
+    "request_id": "01a2bdcf-92ee-7208-9a61-c6c55ca24b5d",
+    "pages": [
+      {
+        "source_id": "s_5a4c9c2677b08ebd7a68314b5397dea9",
+        "url": "https://news.yahoo.com/2026-world-cup-betting-odds-for-every-knockout-stage-team-to-win-it-all-141109939.html",
+        "title": "2026 World Cup betting: Odds for every knockout stage team to win it all",
+        "status": "ok",
+        "content": "Story by 2026 World Cup betting: Odds for every knockout stage team to win it all United States has 25-1 odds to win the country’s first-ever title The 2026 World Cup has been fantastic so far, and the first-ever World Cup with 48 teams has now moved into the knockout round. The odds are available for all remaining 32 teams to win the world’s biggest sporting event. The United States won Group D with six points, thanks to two wins over Australia and Paraguay and a 3-2 loss in the final group stage game against Turkiye. The U.S. has 25-1 odds to win it all, with its first knockout stage match coming on July 1 against Bosnia & Herzegovina. At BetMGM, France is the favorite to win the World Cup entering the knockout round at +300, followed by Lionel Messi’s Argentina (+400). Spain and England (+700) are the only other teams with single-digit odds. Play 2026 Soccer Pick ’Em with FOX One and make your picks for the world’s biggest soccer tournament Portugal (11-1), Brazil (12-1), Netherlands (16-1) and Germany (20-1) have the next-best odds. One notable bet made before the December 2025 World Cup Draw was a $5,000 wager on the United States to win it all at 75-1 odds at Hard Rock Bet. The wager would pay $375,000 if the U.S. can win its first World Cup ever. Here are the odds for all 32 teams to win the World Cup: More 2026 World Cup Odds for every team to win the 2026 World Cup France: +300 Argentina: +400 Spain, England: +700 Portugal: 11-1 Brazil: 12-1 Netherlands: 16-1 Germany: 20-1 USA: 25-1 Belgium: 40-1 Switzerland: 66-1 Ecuador: 125-1 Ivory Coast: 150-1 Australia: 200-1 Algeria: 300-1 Ghana: 350-1 Bosnia & Herzegovina, Cape Verde, DR Congo, Paraguay: 500-1",
+        "offset": 0,
+        "next_offset": null,
+        "content_length": 1687,
+        "provider": "keenable",
+        "saved_at": "2026-06-30T13:02:56Z",
+        "saved_basis": "capture",
+        "saved_precision": "second",
+        "published": "2026-06-29T13:07:22Z",
+        "date_evidence": "published_before",
+        "cached": false,
+        "cost_micros": 2000
+      },
+      {
+        "source_id": "s_70880504bcc725594bee388a8470bf05",
+        "url": "https://espn.com/espn/betting/story/_/id/48386952/espn-soccer-futbol-world-cup-betting-odds-championship-groups",
+        "title": "Every team's championship odds for the 2026 World Cup - ESPN",
+        "status": "ok",
+        "content": "The World Cup’s new round of 32 has already claimed two would-be contenders within its first two days, with Germany and the Netherlands falling in penalties to Paraguay and Morocco, respectively. The Dutch (15-1) and Germans (18-1) had both been top-eight teams on the odds board before their eliminations, with the former attracting solid public betting attention at American sportsbooks. Most immediately, 2022 semifinalists Morocco rocketed up to the seventh spot on the board, moving from 45-1 to 18-1 to win the World Cup following the victory; Paraguay remains a long shot at 120-1, though that’s a marked improvement from the 450-1 it showed Monday. Brazil also improved from 12-1 to +900 after eliminating Japan in a thriller. France remains the favorite to win the World Cup, shortening from +350 to +250 following Monday’s slate. Argentina held pat at +400 and Spain improved from +700 to +650, with Portugal (12-1) and the United States (30-1) rounding out the new top eight of the World Cup winner odds board. The favored French will be in action Tuesday, coming into a clash with Sweden as a big -800 favorite to advance. Norway will be a tighter -185 over Ivory Coast at +145, with Mexico (-170) an even closer favorite in the nightcap against Ecuador (+140). Odds subject to change. See DK Sports for more.",
+        "offset": 0,
+        "next_offset": null,
+        "content_length": 1321,
+        "provider": "keenable",
+        "saved_at": "2026-06-30T18:41:21Z",
+        "saved_basis": "capture",
+        "saved_precision": "second",
+        "published": "2026-06-30T15:23:00Z",
+        "date_evidence": "published_before",
+        "cached": false,
+        "cost_micros": 2000
+      }
+    ],
+    "usage": {
+      "cost_micros": 4000,
+      "latency_ms": 503
+    },
+    "as_of": "2026-07-01T00:00:00Z",
+    "use": "training"
+  },
+  "use": "training"
+}

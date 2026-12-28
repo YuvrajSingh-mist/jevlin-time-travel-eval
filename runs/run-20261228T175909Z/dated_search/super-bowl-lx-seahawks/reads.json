@@ -1,0 +1,99 @@
+{
+  "request_id": "01a2bdce-d09f-7016-8666-6d60864e1afa",
+  "as_of": "2026-01-28T00:00:00+00:00",
+  "pages": [
+    {
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-favored-by-4-5-over-patriots-in-super-bowl-lx",
+      "source_id": "s_616aee012d7c538e115167b4211e2269",
+      "status": "ok",
+      "provider": "keenable",
+      "title": "Seahawks favored by 4.5 over Patriots in Super Bowl LX",
+      "text": "Seahawks favored by 4.5 over Patriots in Super Bowl LX The Seahawks are the favorites in Super Bowl LX. Seattle opened as a 3.5-point favorite over New England, and the line quickly moved to 4.5 points as bets came in on the Seahawks. The Seahawks moneyline is -230, meaning a $230 bet on the Seahawks to win the game would earn $100 if the Seahawks win, while the Patriots are at +190, meaning a $100 bet on the Patriots to win the game would return $190 if New England wins. The total is set at over/under 46.5 points. Seahawks quarterback Sam Darnold is the betting favorite to win Super Bowl MVP at +130. He’s followed by Patriots quarterback Drake Maye at +235, Seahawks wide receiver Jaxon Smith-Njigba at +550, Seahawks running back Kenneth Walker at +600 and Patriots running back Rhamondre Stevenson at +2500. Both Super Bowl teams were preseason long shots. Entering the season, the Seahawks’ odds to win the Super Bowl were 60-1 and the Patriots’ odds were 80-1.",
+      "offset": 0,
+      "next_offset": null,
+      "content_length": 973,
+      "reason": null,
+      "saved_at": "2026-01-26T09:39:11+00:00",
+      "saved_basis": "capture",
+      "saved_precision": "second",
+      "copy_ref": null,
+      "published": "2026-01-26T08:40:01+00:00",
+      "date_evidence": "published_before",
+      "attribution": null,
+      "tried": null
+    },
+    {
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-are-the-favorites-to-win-the-super-bowl-after-earning-no-1-seed-in-nfc",
+      "source_id": "s_064421e62bd57a4eb449547aa068a447",
+      "status": "ok",
+      "provider": "keenable",
+      "title": "Seahawks are the favorites to win the Super Bowl after earning No. 1 seed in NFC",
+      "text": "Seahawks are the favorites to win the Super Bowl after earning No. 1 seed in NFC The Seattle Seahawks are the No. 1 seed in the NFC playoffs, and they’re also the betting favorites to win Super Bowl LX. After the Seahawks beat the 49ers on Saturday night, they’ve become the favorites to win it all. Their current odds are +370. The Rams have the next-best odds, at +450. The Rams have been the favorites for much of this season, but the difference between the Rams and Seahawks is that the Seahawks only need to win two home games to get to the Super Bowl, while the Rams will need to win three games, likely all on the road. The team with the best odds in the AFC is the Broncos at +750. If the Broncos win today they earn the No. 1 seed in the AFC, and their chances of winning the Super Bowl will get even better. The odds for the other teams still in contention are the Eagles at +950, Patriots at +950, Bills at +1100, Jaguars at +1300, Texans at +1400, Ravens at +2000, 49ers at +2200, Packers at +2200, Bears at +2200, Chargers at +2800, Steelers at +10,000, Buccaneers at +15,000 and Panthers at +20,000.",
+      "offset": 0,
+      "next_offset": null,
+      "content_length": 1113,
+      "reason": null,
+      "saved_at": "2026-01-04T10:46:35+00:00",
+      "saved_basis": "capture",
+      "saved_precision": "second",
+      "copy_ref": null,
+      "published": "2026-01-04T10:40:33+00:00",
+      "date_evidence": "published_before",
+      "attribution": null,
+      "tried": null
+    }
+  ],
+  "usage": {
+    "cost_micros": 4000,
+    "cache_hit": null,
+    "latency_ms": 746
+  },
+  "raw": {
+    "request_id": "01a2bdce-d09f-7016-8666-6d60864e1afa",
+    "pages": [
+      {
+        "source_id": "s_616aee012d7c538e115167b4211e2269",
+        "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-favored-by-4-5-over-patriots-in-super-bowl-lx",
+        "title": "Seahawks favored by 4.5 over Patriots in Super Bowl LX",
+        "status": "ok",
+        "content": "Seahawks favored by 4.5 over Patriots in Super Bowl LX The Seahawks are the favorites in Super Bowl LX. Seattle opened as a 3.5-point favorite over New England, and the line quickly moved to 4.5 points as bets came in on the Seahawks. The Seahawks moneyline is -230, meaning a $230 bet on the Seahawks to win the game would earn $100 if the Seahawks win, while the Patriots are at +190, meaning a $100 bet on the Patriots to win the game would return $190 if New England wins. The total is set at over/under 46.5 points. Seahawks quarterback Sam Darnold is the betting favorite to win Super Bowl MVP at +130. He’s followed by Patriots quarterback Drake Maye at +235, Seahawks wide receiver Jaxon Smith-Njigba at +550, Seahawks running back Kenneth Walker at +600 and Patriots running back Rhamondre Stevenson at +2500. Both Super Bowl teams were preseason long shots. Entering the season, the Seahawks’ odds to win the Super Bowl were 60-1 and the Patriots’ odds were 80-1.",
+        "offset": 0,
+        "next_offset": null,
+        "content_length": 973,
+        "provider": "keenable",
+        "saved_at": "2026-01-26T09:39:11Z",
+        "saved_basis": "capture",
+        "saved_precision": "second",
+        "published": "2026-01-26T08:40:01Z",
+        "date_evidence": "published_before",
+        "cached": false,
+        "cost_micros": 2000
+      },
+      {
+        "source_id": "s_064421e62bd57a4eb449547aa068a447",
+        "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-are-the-favorites-to-win-the-super-bowl-after-earning-no-1-seed-in-nfc",
+        "title": "Seahawks are the favorites to win the Super Bowl after earning No. 1 seed in NFC",
+        "status": "ok",
+        "content": "Seahawks are the favorites to win the Super Bowl after earning No. 1 seed in NFC The Seattle Seahawks are the No. 1 seed in the NFC playoffs, and they’re also the betting favorites to win Super Bowl LX. After the Seahawks beat the 49ers on Saturday night, they’ve become the favorites to win it all. Their current odds are +370. The Rams have the next-best odds, at +450. The Rams have been the favorites for much of this season, but the difference between the Rams and Seahawks is that the Seahawks only need to win two home games to get to the Super Bowl, while the Rams will need to win three games, likely all on the road. The team with the best odds in the AFC is the Broncos at +750. If the Broncos win today they earn the No. 1 seed in the AFC, and their chances of winning the Super Bowl will get even better. The odds for the other teams still in contention are the Eagles at +950, Patriots at +950, Bills at +1100, Jaguars at +1300, Texans at +1400, Ravens at +2000, 49ers at +2200, Packers at +2200, Bears at +2200, Chargers at +2800, Steelers at +10,000, Buccaneers at +15,000 and Panthers at +20,000.",
+        "offset": 0,
+        "next_offset": null,
+        "content_length": 1113,
+        "provider": "keenable",
+        "saved_at": "2026-01-04T10:46:35Z",
+        "saved_basis": "capture",
+        "saved_precision": "second",
+        "published": "2026-01-04T10:40:33Z",
+        "date_evidence": "published_before",
+        "cached": false,
+        "cost_micros": 2000
+      }
+    ],
+    "usage": {
+      "cost_micros": 4000,
+      "latency_ms": 746
+    },
+    "as_of": "2026-01-28T00:00:00Z",
+    "use": "training"
+  },
+  "use": "training"
+}

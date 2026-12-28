@@ -1,0 +1,87 @@
+{
+  "request_id": "01a2bdcf-ff2c-7133-9633-725c81c91c8e",
+  "as_of": null,
+  "pages": [
+    {
+      "url": "https://hollywoodreporter.com/lists/2026-oscar-winner-predictions-feinberg-forecast-awards-show/best-picture-151",
+      "source_id": "s_1fea17bd58b784f550df19463301a57a",
+      "status": "ok",
+      "provider": "tavily",
+      "title": "Feinberg Forecast: Oscar Projections Before Awards Show",
+      "text": "\n### The Definitive Voice of Entertainment News\n\nSubscribe for full access to The Hollywood Reporter\n\n## site categories\n\n### AMC Theatres Touts Record-Breaking Xmas Box Office Frame\n\n### The Definitive Voice of Entertainment News\n\nSubscribe for full access to The Hollywood Reporter\n\n# Oscars Predictions via Feinberg Forecast: Scott’s Final Picks\n\nThe Hollywood Reporter's executive editor of awards coverage projects that 'One Battle After Another' will lead the field with six wins, followed by four for 'Sinners,' three for 'Frankenstein' and two for 'KPop Demon Hunters.'\n\nBy\nScott Feinberg\n\n### Scott Feinberg\n\nExecutive Editor (Awards)\n\n### More Stories by Scott\n\n**A NOTE FROM SCOTT** It’s time for one last check-in ahead of the 98th Academy Awards!\n\nAs my fellow pundits and I agreed this week when *Gold Derby* convened us for a preview of Sunday’s ceremony, all but one of the “big six” categories remain too close to call with any great degree of confidence. *Hamnet*’s Jessie Buckley is universally expected to win best actress, but best picture, director, actor, supporting actor and supporting actress are genuine nailbiters, and predicting them only got harder following the recent controversy at the BAFTA Awards and surprises at the Actor Awards.\n\nIt certainly feels like *Sinners* has late-breaking momentum, but I believe that it is my job to make picks based on facts, not feelings, and statistics continue to point toward *One Battle After Another* in the best picture race and Paul Thomas Anderson in the best director race. If *Sinners* and/or Ryan Coogler end up prevailing instead, I will be just as happy — just the like distributor of both films, Warner Bros., the co-chiefs of which I profiled in our Oscars Issue — but it will mean that the precursor awards no longer have any bearing on the Oscars itself. Indeed, no film has *ever* lost with the extensive portfolio of precursors that *One Battle* has collected.\n\nIn our annual “Who Will Win vs. Who Should Win” feature, *THR*’s chief film critic David Rooney makes the case for what/who he feels *should* win in the major categories, and I provide the rationale for what/who I predict *will* win. I encourage you to check out that — and the other content that I produced for our Oscars Issue, including my oral history of the crazy COVID Oscars that took place five years ago (in which Chadwick Boseman’s widow shares the speech that she intended to give before he was upset by Anthony Hopkins); the conclusions of my “investigation” into which of his two Oscars Sean Penn gave away to Ukrainian president Volodymyr Zelenskyy; and this year’s Brutally Honest Oscars Ballot featuring the candid voting rationale of a member of the Academy’s documentary branch.\n\nIn recent days, I’ve also gotten some inside information about the plans for Sunday’s ceremony from the Academy’s president and CEO and the telecast’s producers, which I encourage you to check out. And I hope you will also make time to watch *Hollywood & The Oscars: Still Golden?*, a documentary about the Oscars for which I was interviewed, and which I have already watched and found quite well done, when it airs on CNN tonight at 7 p.m. PT.\n\nWhatever happens on Sunday, I thank you for following along this season, hope you’ll check out all of *THR*’s coverage on the big night and look forward to sharing with you my first Emmys forecast soon!\n\n**PLEASE REMEMBER:** Scott’s forecasts do not necessarily reflect his personal preferences. His aim is not to advocate for what he thinks the members of the Academy of Motion Picture Arts and Sciences *should* do, but rather to project what they *will* do. He arrives at his projections by screening the films that are in contention, analyzing their campaigns, constantly checking-in with voters and studying relevant history and stats.\n\n## Best Picture\n\n",
+      "offset": 0,
+      "next_offset": 3851,
+      "content_length": 16952,
+      "reason": null,
+      "saved_at": null,
+      "saved_basis": null,
+      "saved_precision": null,
+      "copy_ref": null,
+      "published": null,
+      "date_evidence": null,
+      "attribution": null,
+      "tried": null
+    },
+    {
+      "url": "https://variety.com/lists/2026-oscars-best-picture-predictions",
+      "source_id": "s_bb0817597704245252a14816b7287c16",
+      "status": "ok",
+      "provider": "tavily",
+      "title": "2026 Oscars Best Picture Predictions",
+      "text": "# Final Oscar Predictions: Best Picture — It’s a Two-Film Showdown Between ‘Sinners’ vs. ‘One Battle After Another,’ And History on the Line\n\n*Variety* Awards Circuit section is the home for all awards news and related content throughout the year, featuring the following: the official predictions for the upcoming Oscars, Emmys, Grammys and Tony Awards ceremonies, curated by *Variety* chief awards editor Clayton Davis. The prediction pages reflect the current standings in the race and do not reflect personal preferences for any individual contender. As other formal (and informal) polls suggest, competitions are fluid and subject to change based on buzz and events. Predictions are updated every Thursday.\n\n**Oscars Best Picture Commentary (Updated March 12, 2026):** It was a year defined by blockbusters and indies, sins and grief, and the universal language of cinema. In only a few days, we will witness the ultimate showdown in one of the most competitive Oscar landscapes in recent memory: Paul Thomas Anderson’s political action epic “One Battle After Another” versus Ryan Coogler’s record-setting vampire drama “Sinners.”\n\n“One Battle After Another” has won just about everything required to be declared an undisputed frontrunner. No film in history that wins at the Critics Choice, Golden Globes, BAFTA, ACE Eddies, DGA, PGA and WGA — along with at least one SAG prize — has ever lost best picture. However, “Sinners” holds the ACE, SAG ensemble and WGA, and no film has ever lost with that powerful combination. One way or another, records will fall on Oscar night. A victory for “Sinners” would bring the first Black woman a best picture win and, potentially, a directing prize for Coogler himself.\n\nFinal predictions are below. Each category will be updated throughout the week leading up to the 98th Oscars, set for Sunday, March 15, and hosted by Conan O’Brien.\n\n**Will Win**: “Sinners”**Could Win**: “One Battle After Another”**Should Win**: “The Secret Agent”**Should Have Been Nominated**: “The Voice of Hind Rajab”",
+      "offset": 0,
+      "next_offset": null,
+      "content_length": 2038,
+      "reason": null,
+      "saved_at": null,
+      "saved_basis": null,
+      "saved_precision": null,
+      "copy_ref": null,
+      "published": null,
+      "date_evidence": null,
+      "attribution": null,
+      "tried": null
+    }
+  ],
+  "usage": {
+    "cost_micros": 4000,
+    "cache_hit": null,
+    "latency_ms": 3929
+  },
+  "raw": {
+    "request_id": "01a2bdcf-ff2c-7133-9633-725c81c91c8e",
+    "pages": [
+      {
+        "source_id": "s_1fea17bd58b784f550df19463301a57a",
+        "url": "https://hollywoodreporter.com/lists/2026-oscar-winner-predictions-feinberg-forecast-awards-show/best-picture-151",
+        "title": "Feinberg Forecast: Oscar Projections Before Awards Show",
+        "status": "ok",
+        "content": "\n### The Definitive Voice of Entertainment News\n\nSubscribe for full access to The Hollywood Reporter\n\n## site categories\n\n### AMC Theatres Touts Record-Breaking Xmas Box Office Frame\n\n### The Definitive Voice of Entertainment News\n\nSubscribe for full access to The Hollywood Reporter\n\n# Oscars Predictions via Feinberg Forecast: Scott’s Final Picks\n\nThe Hollywood Reporter's executive editor of awards coverage projects that 'One Battle After Another' will lead the field with six wins, followed by four for 'Sinners,' three for 'Frankenstein' and two for 'KPop Demon Hunters.'\n\nBy\nScott Feinberg\n\n### Scott Feinberg\n\nExecutive Editor (Awards)\n\n### More Stories by Scott\n\n**A NOTE FROM SCOTT** It’s time for one last check-in ahead of the 98th Academy Awards!\n\nAs my fellow pundits and I agreed this week when *Gold Derby* convened us for a preview of Sunday’s ceremony, all but one of the “big six” categories remain too close to call with any great degree of confidence. *Hamnet*’s Jessie Buckley is universally expected to win best actress, but best picture, director, actor, supporting actor and supporting actress are genuine nailbiters, and predicting them only got harder following the recent controversy at the BAFTA Awards and surprises at the Actor Awards.\n\nIt certainly feels like *Sinners* has late-breaking momentum, but I believe that it is my job to make picks based on facts, not feelings, and statistics continue to point toward *One Battle After Another* in the best picture race and Paul Thomas Anderson in the best director race. If *Sinners* and/or Ryan Coogler end up prevailing instead, I will be just as happy — just the like distributor of both films, Warner Bros., the co-chiefs of which I profiled in our Oscars Issue — but it will mean that the precursor awards no longer have any bearing on the Oscars itself. Indeed, no film has *ever* lost with the extensive portfolio of precursors that *One Battle* has collected.\n\nIn our annual “Who Will Win vs. Who Should Win” feature, *THR*’s chief film critic David Rooney makes the case for what/who he feels *should* win in the major categories, and I provide the rationale for what/who I predict *will* win. I encourage you to check out that — and the other content that I produced for our Oscars Issue, including my oral history of the crazy COVID Oscars that took place five years ago (in which Chadwick Boseman’s widow shares the speech that she intended to give before he was upset by Anthony Hopkins); the conclusions of my “investigation” into which of his two Oscars Sean Penn gave away to Ukrainian president Volodymyr Zelenskyy; and this year’s Brutally Honest Oscars Ballot featuring the candid voting rationale of a member of the Academy’s documentary branch.\n\nIn recent days, I’ve also gotten some inside information about the plans for Sunday’s ceremony from the Academy’s president and CEO and the telecast’s producers, which I encourage you to check out. And I hope you will also make time to watch *Hollywood & The Oscars: Still Golden?*, a documentary about the Oscars for which I was interviewed, and which I have already watched and found quite well done, when it airs on CNN tonight at 7 p.m. PT.\n\nWhatever happens on Sunday, I thank you for following along this season, hope you’ll check out all of *THR*’s coverage on the big night and look forward to sharing with you my first Emmys forecast soon!\n\n**PLEASE REMEMBER:** Scott’s forecasts do not necessarily reflect his personal preferences. His aim is not to advocate for what he thinks the members of the Academy of Motion Picture Arts and Sciences *should* do, but rather to project what they *will* do. He arrives at his projections by screening the films that are in contention, analyzing their campaigns, constantly checking-in with voters and studying relevant history and stats.\n\n## Best Picture\n\n",
+        "offset": 0,
+        "next_offset": 3851,
+        "content_length": 16952,
+        "provider": "tavily",
+        "cached": false,
+        "cost_micros": 2000
+      },
+      {
+        "source_id": "s_bb0817597704245252a14816b7287c16",
+        "url": "https://variety.com/lists/2026-oscars-best-picture-predictions",
+        "title": "2026 Oscars Best Picture Predictions",
+        "status": "ok",
+        "content": "# Final Oscar Predictions: Best Picture — It’s a Two-Film Showdown Between ‘Sinners’ vs. ‘One Battle After Another,’ And History on the Line\n\n*Variety* Awards Circuit section is the home for all awards news and related content throughout the year, featuring the following: the official predictions for the upcoming Oscars, Emmys, Grammys and Tony Awards ceremonies, curated by *Variety* chief awards editor Clayton Davis. The prediction pages reflect the current standings in the race and do not reflect personal preferences for any individual contender. As other formal (and informal) polls suggest, competitions are fluid and subject to change based on buzz and events. Predictions are updated every Thursday.\n\n**Oscars Best Picture Commentary (Updated March 12, 2026):** It was a year defined by blockbusters and indies, sins and grief, and the universal language of cinema. In only a few days, we will witness the ultimate showdown in one of the most competitive Oscar landscapes in recent memory: Paul Thomas Anderson’s political action epic “One Battle After Another” versus Ryan Coogler’s record-setting vampire drama “Sinners.”\n\n“One Battle After Another” has won just about everything required to be declared an undisputed frontrunner. No film in history that wins at the Critics Choice, Golden Globes, BAFTA, ACE Eddies, DGA, PGA and WGA — along with at least one SAG prize — has ever lost best picture. However, “Sinners” holds the ACE, SAG ensemble and WGA, and no film has ever lost with that powerful combination. One way or another, records will fall on Oscar night. A victory for “Sinners” would bring the first Black woman a best picture win and, potentially, a directing prize for Coogler himself.\n\nFinal predictions are below. Each category will be updated throughout the week leading up to the 98th Oscars, set for Sunday, March 15, and hosted by Conan O’Brien.\n\n**Will Win**: “Sinners”**Could Win**: “One Battle After Another”**Should Win**: “The Secret Agent”**Should Have Been Nominated**: “The Voice of Hind Rajab”",
+        "offset": 0,
+        "next_offset": null,
+        "content_length": 2038,
+        "provider": "tavily",
+        "cached": false,
+        "cost_micros": 2000
+      }
+    ],
+    "usage": {
+      "cost_micros": 4000,
+      "latency_ms": 3929
+    }
+  },
+  "use": null
+}

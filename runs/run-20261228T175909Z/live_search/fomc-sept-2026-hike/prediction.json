@@ -1,0 +1,15 @@
+{
+  "probability": 1.0,
+  "reasoning": "The Federal Reserve unanimously raised the target range for the federal funds rate by 0.25 percentage points to 3.75%-4.00% at the September 15–16, 2026 FOMC meeting, as confirmed by the official FOMC statement and multiple news sources. This action was taken to address elevated inflation and support the Fed's dual mandate.",
+  "citations": [
+    "https://federalreserve.gov/monetarypolicy/files/monetary20260916a1.pdf",
+    "https://federalreserve.gov/monetarypolicy/fomcminutes20260916.htm",
+    "https://cnbc.com/2026/09/16/fed-rate-decision-september-2026.html",
+    "https://am.jpmorgan.com/us/en/asset-management/liq/insights/portfolio-insights/fixed-income/fixed-income-perspectives/fomc-statement-september-2026"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 1.85,
+  "provider": "keenable"
+}

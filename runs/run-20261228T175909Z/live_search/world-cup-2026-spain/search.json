@@ -1,0 +1,435 @@
+{
+  "request_id": "01a2bdd0-c726-7624-a96a-d56c9a773c63",
+  "as_of": null,
+  "candidates": [
+    {
+      "provider": "keenable",
+      "kind": "retrieval",
+      "status": "ok",
+      "citations": [
+        {
+          "url": "https://espn.com/espn/print?id=48386952",
+          "title": "Odds to win the 2026 World Cup: Spain the favorite over Argentina in Final",
+          "snippet": "[Spain](http://espn.com/soccer/team?id=164) heads to the World Cup final in the same position they were when the tournament kicked off -- the favorites to lift the trophy.\nSpain opened as -164 favorites to beat [Argentina](http://espn.com/soccer/team?id=202) and lift the Cup in Sunday's final, according DK Sports. [Lionel Messi](http://espn.com/soccer/player/_/id/45843/lionel-messi) and defending-champion Argentina were installed +134 underdogs, shortly after coming from behind to eliminate [England](http://espn.com/soccer/team?id=448) in Wednesday's semifinal.\nThe three-way 90-minute odds opened at DK Sports were Spain +125, Draw +200 and Argentina +260 on Wednesday.\nSpain began the tournament as the favorite with +450 odds, slightly in front of [France](http://espn.com/soccer/team?id=478). France entered the knockout stage as favorite, but *La Roja* knocked off *Les Bleus* 2-0 in Tuesday's semifinal for their 37th straight win, tying [Italy](http://espn.com/soccer/team?id=162) for the longest winning streak for a national team ever, according to ESPN Research.",
+          "published": null,
+          "date_evidence": null,
+          "saved_at": null
+        },
+        {
+          "url": "https://worldcup2026odds.com/teams/spain-odds",
+          "title": "Spain World Cup Odds: Price History & Movement",
+          "snippet": "The knockout stage repriced everything. Spain beat Austria 3-0 in the round of 32, their first World Cup knockout win since the 2010 final. The price recovered. Then came Portugal in the round of 16: a 90th-minute Mikel Merino winner, still zero goals conceded. The price moved again. Belgium in the quarter-final: 2-1, Merino with another winning goal as a substitute, the first player in World Cup history to score winning knockout goals in two different matches from the bench. Each result compressed the odds further.\nThe semifinal was the decisive repricer. France 0-2 in Dallas, Mbappe held to nothing, a sixth clean sheet in seven games. Spain crossed from contender to favourite. Opta, Kalshi and Polymarket all landed between 56% and 59% within 24 hours of the final whistle. From 12% at the start of the knockouts to 56-58% ahead of the\n\nOpta had Spain at 16.1% before the tournament started, making them pre-tournament favourites. The group stage drew doubt. The knockout stage erased it. Seven games, six clean sheets, one goal conceded, no extra time, and a three-source consensus of 56-58% going into the final against Argentina. The model's pick has been vindicated at every gate.",
+          "published": null,
+          "date_evidence": null,
+          "saved_at": null
+        },
+        {
+          "url": "https://2026worldcupodds.com/knockout-odds",
+          "title": "World Cup Knockout Odds 2026: QF, SF & Final",
+          "snippet": "| ![France](https://2026worldcupodds.com/images/flag_france.svg) France | 73.90% | 44.30% | 27.30% | Bet |\n| ![Spain](https://2026worldcupodds.com/images/flag_spain.svg) Spain | 69.70% | 36.40% | 21.30% | Bet |\n|\n\nSpain's case is the clearest in this tournament. Their pre-tournament win probability was 16.1% (Opta, 1 June). Their current win probability is 56.3% to 58.2% across sources. The reach-final probability was 100% once they beat France in the semi-final. A bettor who identified Spain's defensive structure as systematically underpriced at the group stage and backed them to reach the final rather than to win it outright would have found a more accessible price with near-equivalent upside.\n\nThree independent sources show rare consensus entering the final. Spain are 56.3% (Opta, 15 July), 58.2% (Kalshi, 16 July), and 58% (Polymarket, 15 July) to win the tournament. When a supercomputer model and two prediction markets converge within two percentage points, the signal is unusually clean. Argentina's 41.9% to 43.7% range reflects genuine upset probability, not noise, given their three comeback wins and Messi's direct involvement in the semi-final's decisive moments.",
+          "published": null,
+          "date_evidence": null,
+          "saved_at": null
+        },
+        {
+          "url": "https://worldcup2026odds.com/knockout-odds",
+          "title": "World Cup Knockout Odds: Round-by-Round Swings",
+          "snippet": "Spain | 18.70% | ~flat | Bet |\n\nThe 2026 knockout bracket has been a volatility engine. Spain entered the round-of-32 at 12.6% on Kalshi (4 July) and now sit at 58.2% with one game left. Argentina opened the knockouts at 17.6% on the same exchange and stand at 41.9%. France peaked at approximately 39.8% on Kalshi during the knockout phase — the tournament's single highest peak for any team — and are now title-odds void after a 0-2 semifinal exit.\n\n| Spain vs France (SF) | 2-0 | Spain advancing | Surged to 56-58% across all three sources | France: title odds void |\n\n### The Final: Spain vs Argentina (19 July, MetLife Stadium)\nThis is the only match that moves the title board. Current consensus: Spain 56-58%, Argentina 42-44%.\nSpecific source readings: Opta LIVE (15 July 21:07 UTC) 56.3% Spain / 43.7% Argentina; Kalshi (16 July) 58.2% / 41.9%; Polymarket aggregated (15 July 11:28pm) 58% / 42%.\nA Spain win closes at a pre-tournament anchor of 16.1% (Opta, 1 June) to champion. A win for Argentina closes at 10.4% to champion. The swing magnitude here is the tournament's largest single remaining gate. Argentina enter as final underdogs for the first time since 2014.",
+          "published": null,
+          "date_evidence": null,
+          "saved_at": null
+        },
+        {
+          "url": "https://footballfantasypro.com/en/teams/spain-odds",
+          "title": "Spain World Cup 2026 Odds: Model & Market View",
+          "snippet": "| Bet |\n| Reach Quarter-Final | 1.70 | Bet |\n| Pass Group Stage | 1.25 | Bet |\n# Spain 2026 World Cup Odds: What the Model Says\nSpain are in the 2026 World Cup final. One win separates La Roja from a second world title, 16 years after Johannesburg. The Opta\n\nAt the start of the knockout rounds, prediction markets had Spain at **12.6%** on Kalshi (4 July) and **12%** on Polymarket (5 July). Those figures reflected a team that had impressed defensively but had not yet been tested in a genuine knockout context. The round of 32 provided the first test: a 3-0 win over Austria, Spain's first World Cup knockout win since the 2010 final itself.\n\n| Stage | Probability (Opta, 15 Jul) | Status |\n|---|---|---|\n| Reach the Final | Achieved | Confirmed |\n| Win the Final / Tournament | 56.3% | Live |\n\nThe model gives Spain a 56.3% chance of winning the final. Implied probability at 56.3% means the fair-value line on a Spain win is roughly 1.78 in decimal terms. If the platform you use is offering Spain at a price that implies a lower probability than 56%, the model says there is value on Spain. If the price implies a higher probability, the market is ahead of the model and the edge is thinner.",
+          "published": null,
+          "date_evidence": null,
+          "saved_at": null
+        }
+      ],
+      "answer": null
+    }
+  ],
+  "merged": [
+    {
+      "url": "https://espn.com/espn/print?id=48386952",
+      "title": "Odds to win the 2026 World Cup: Spain the favorite over Argentina in Final",
+      "snippet": "[Spain](http://espn.com/soccer/team?id=164) heads to the World Cup final in the same position they were when the tournament kicked off -- the favorites to lift the trophy.\nSpain opened as -164 favorites to beat [Argentina](http://espn.com/soccer/team?id=202) and lift the Cup in Sunday's final, according DK Sports. [Lionel Messi](http://espn.com/soccer/player/_/id/45843/lionel-messi) and defending-champion Argentina were installed +134 underdogs, shortly after coming from behind to eliminate [England](http://espn.com/soccer/team?id=448) in Wednesday's semifinal.\nThe three-way 90-minute odds opened at DK Sports were Spain +125, Draw +200 and Argentina +260 on Wednesday.\nSpain began the tournament as the favorite with +450 odds, slightly in front of [France](http://espn.com/soccer/team?id=478). France entered the knockout stage as favorite, but *La Roja* knocked off *Les Bleus* 2-0 in Tuesday's semifinal for their 37th straight win, tying [Italy](http://espn.com/soccer/team?id=162) for the longest winning streak for a national team ever, according to ESPN Research.",
+      "published": null,
+      "date_evidence": null,
+      "canonical_url": "https://espn.com/espn/print?id=48386952",
+      "source_id": "s_553fc4882aecf30f2d06090182062078",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 1,
+          "form": null
+        }
+      ]
+    },
+    {
+      "url": "https://worldcup2026odds.com/teams/spain-odds",
+      "title": "Spain World Cup Odds: Price History & Movement",
+      "snippet": "The knockout stage repriced everything. Spain beat Austria 3-0 in the round of 32, their first World Cup knockout win since the 2010 final. The price recovered. Then came Portugal in the round of 16: a 90th-minute Mikel Merino winner, still zero goals conceded. The price moved again. Belgium in the quarter-final: 2-1, Merino with another winning goal as a substitute, the first player in World Cup history to score winning knockout goals in two different matches from the bench. Each result compressed the odds further.\nThe semifinal was the decisive repricer. France 0-2 in Dallas, Mbappe held to nothing, a sixth clean sheet in seven games. Spain crossed from contender to favourite. Opta, Kalshi and Polymarket all landed between 56% and 59% within 24 hours of the final whistle. From 12% at the start of the knockouts to 56-58% ahead of the\n\nOpta had Spain at 16.1% before the tournament started, making them pre-tournament favourites. The group stage drew doubt. The knockout stage erased it. Seven games, six clean sheets, one goal conceded, no extra time, and a three-source consensus of 56-58% going into the final against Argentina. The model's pick has been vindicated at every gate.",
+      "published": null,
+      "date_evidence": null,
+      "canonical_url": "https://worldcup2026odds.com/teams/spain-odds",
+      "source_id": "s_98cb1b298639284f9a4fc07e90185657",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 2,
+          "form": null
+        }
+      ]
+    },
+    {
+      "url": "https://2026worldcupodds.com/knockout-odds",
+      "title": "World Cup Knockout Odds 2026: QF, SF & Final",
+      "snippet": "| ![France](https://2026worldcupodds.com/images/flag_france.svg) France | 73.90% | 44.30% | 27.30% | Bet |\n| ![Spain](https://2026worldcupodds.com/images/flag_spain.svg) Spain | 69.70% | 36.40% | 21.30% | Bet |\n|\n\nSpain's case is the clearest in this tournament. Their pre-tournament win probability was 16.1% (Opta, 1 June). Their current win probability is 56.3% to 58.2% across sources. The reach-final probability was 100% once they beat France in the semi-final. A bettor who identified Spain's defensive structure as systematically underpriced at the group stage and backed them to reach the final rather than to win it outright would have found a more accessible price with near-equivalent upside.\n\nThree independent sources show rare consensus entering the final. Spain are 56.3% (Opta, 15 July), 58.2% (Kalshi, 16 July), and 58% (Polymarket, 15 July) to win the tournament. When a supercomputer model and two prediction markets converge within two percentage points, the signal is unusually clean. Argentina's 41.9% to 43.7% range reflects genuine upset probability, not noise, given their three comeback wins and Messi's direct involvement in the semi-final's decisive moments.",
+      "published": null,
+      "date_evidence": null,
+      "canonical_url": "https://2026worldcupodds.com/knockout-odds",
+      "source_id": "s_af655c124344f492e5fc066ab28e18cc",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 3,
+          "form": null
+        }
+      ]
+    },
+    {
+      "url": "https://worldcup2026odds.com/knockout-odds",
+      "title": "World Cup Knockout Odds: Round-by-Round Swings",
+      "snippet": "Spain | 18.70% | ~flat | Bet |\n\nThe 2026 knockout bracket has been a volatility engine. Spain entered the round-of-32 at 12.6% on Kalshi (4 July) and now sit at 58.2% with one game left. Argentina opened the knockouts at 17.6% on the same exchange and stand at 41.9%. France peaked at approximately 39.8% on Kalshi during the knockout phase — the tournament's single highest peak for any team — and are now title-odds void after a 0-2 semifinal exit.\n\n| Spain vs France (SF) | 2-0 | Spain advancing | Surged to 56-58% across all three sources | France: title odds void |\n\n### The Final: Spain vs Argentina (19 July, MetLife Stadium)\nThis is the only match that moves the title board. Current consensus: Spain 56-58%, Argentina 42-44%.\nSpecific source readings: Opta LIVE (15 July 21:07 UTC) 56.3% Spain / 43.7% Argentina; Kalshi (16 July) 58.2% / 41.9%; Polymarket aggregated (15 July 11:28pm) 58% / 42%.\nA Spain win closes at a pre-tournament anchor of 16.1% (Opta, 1 June) to champion. A win for Argentina closes at 10.4% to champion. The swing magnitude here is the tournament's largest single remaining gate. Argentina enter as final underdogs for the first time since 2014.",
+      "published": null,
+      "date_evidence": null,
+      "canonical_url": "https://worldcup2026odds.com/knockout-odds",
+      "source_id": "s_8e38cc005bdf5f3002ddf747f763eaad",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 4,
+          "form": null
+        }
+      ]
+    },
+    {
+      "url": "https://footballfantasypro.com/en/teams/spain-odds",
+      "title": "Spain World Cup 2026 Odds: Model & Market View",
+      "snippet": "| Bet |\n| Reach Quarter-Final | 1.70 | Bet |\n| Pass Group Stage | 1.25 | Bet |\n# Spain 2026 World Cup Odds: What the Model Says\nSpain are in the 2026 World Cup final. One win separates La Roja from a second world title, 16 years after Johannesburg. The Opta\n\nAt the start of the knockout rounds, prediction markets had Spain at **12.6%** on Kalshi (4 July) and **12%** on Polymarket (5 July). Those figures reflected a team that had impressed defensively but had not yet been tested in a genuine knockout context. The round of 32 provided the first test: a 3-0 win over Austria, Spain's first World Cup knockout win since the 2010 final itself.\n\n| Stage | Probability (Opta, 15 Jul) | Status |\n|---|---|---|\n| Reach the Final | Achieved | Confirmed |\n| Win the Final / Tournament | 56.3% | Live |\n\nThe model gives Spain a 56.3% chance of winning the final. Implied probability at 56.3% means the fair-value line on a Spain win is roughly 1.78 in decimal terms. If the platform you use is offering Spain at a price that implies a lower probability than 56%, the model says there is value on Spain. If the price implies a higher probability, the market is ahead of the model and the edge is thinner.",
+      "published": null,
+      "date_evidence": null,
+      "canonical_url": "https://footballfantasypro.com/en/teams/spain-odds",
+      "source_id": "s_6ddea02d869658d5de9390bd7b7d57a3",
+      "found_by": [
+        {
+          "provider": "keenable",
+          "rank": 5,
+          "form": null
+        }
+      ]
+    }
+  ],
+  "filters_applied": null,
+  "usage": {
+    "cost_micros": 4000,
+    "cache_hit": false,
+    "latency_ms": 3382
+  },
+  "raw": {
+    "request_id": "01a2bdd0-c726-7624-a96a-d56c9a773c63",
+    "query": "2026 FIFA World Cup winner Spain odds knockout",
+    "chosen": 0,
+    "candidates": [
+      {
+        "provider": "keenable",
+        "model": "pro",
+        "kind": "retrieval",
+        "tier": "extended",
+        "route": "keenable",
+        "citations": [
+          {
+            "url": "https://espn.com/espn/print?id=48386952",
+            "domain": "espn.com",
+            "title": "Odds to win the 2026 World Cup: Spain the favorite over Argentina in Final",
+            "snippet": "[Spain](http://espn.com/soccer/team?id=164) heads to the World Cup final in the same position they were when the tournament kicked off -- the favorites to lift the trophy.\nSpain opened as -164 favorites to beat [Argentina](http://espn.com/soccer/team?id=202) and lift the Cup in Sunday's final, according DK Sports. [Lionel Messi](http://espn.com/soccer/player/_/id/45843/lionel-messi) and defending-champion Argentina were installed +134 underdogs, shortly after coming from behind to eliminate [England](http://espn.com/soccer/team?id=448) in Wednesday's semifinal.\nThe three-way 90-minute odds opened at DK Sports were Spain +125, Draw +200 and Argentina +260 on Wednesday.\nSpain began the tournament as the favorite with +450 odds, slightly in front of [France](http://espn.com/soccer/team?id=478). France entered the knockout stage as favorite, but *La Roja* knocked off *Les Bleus* 2-0 in Tuesday's semifinal for their 37th straight win, tying [Italy](http://espn.com/soccer/team?id=162) for the longest winning streak for a national team ever, according to ESPN Research.",
+            "rank": 1
+          },
+          {
+            "url": "https://worldcup2026odds.com/teams/spain-odds",
+            "domain": "worldcup2026odds.com",
+            "title": "Spain World Cup Odds: Price History & Movement",
+            "snippet": "The knockout stage repriced everything. Spain beat Austria 3-0 in the round of 32, their first World Cup knockout win since the 2010 final. The price recovered. Then came Portugal in the round of 16: a 90th-minute Mikel Merino winner, still zero goals conceded. The price moved again. Belgium in the quarter-final: 2-1, Merino with another winning goal as a substitute, the first player in World Cup history to score winning knockout goals in two different matches from the bench. Each result compressed the odds further.\nThe semifinal was the decisive repricer. France 0-2 in Dallas, Mbappe held to nothing, a sixth clean sheet in seven games. Spain crossed from contender to favourite. Opta, Kalshi and Polymarket all landed between 56% and 59% within 24 hours of the final whistle. From 12% at the start of the knockouts to 56-58% ahead of the\n\nOpta had Spain at 16.1% before the tournament started, making them pre-tournament favourites. The group stage drew doubt. The knockout stage erased it. Seven games, six clean sheets, one goal conceded, no extra time, and a three-source consensus of 56-58% going into the final against Argentina. The model's pick has been vindicated at every gate.",
+            "rank": 2
+          },
+          {
+            "url": "https://2026worldcupodds.com/knockout-odds",
+            "domain": "2026worldcupodds.com",
+            "title": "World Cup Knockout Odds 2026: QF, SF & Final",
+            "snippet": "| ![France](https://2026worldcupodds.com/images/flag_france.svg) France | 73.90% | 44.30% | 27.30% | Bet |\n| ![Spain](https://2026worldcupodds.com/images/flag_spain.svg) Spain | 69.70% | 36.40% | 21.30% | Bet |\n|\n\nSpain's case is the clearest in this tournament. Their pre-tournament win probability was 16.1% (Opta, 1 June). Their current win probability is 56.3% to 58.2% across sources. The reach-final probability was 100% once they beat France in the semi-final. A bettor who identified Spain's defensive structure as systematically underpriced at the group stage and backed them to reach the final rather than to win it outright would have found a more accessible price with near-equivalent upside.\n\nThree independent sources show rare consensus entering the final. Spain are 56.3% (Opta, 15 July), 58.2% (Kalshi, 16 July), and 58% (Polymarket, 15 July) to win the tournament. When a supercomputer model and two prediction markets converge within two percentage points, the signal is unusually clean. Argentina's 41.9% to 43.7% range reflects genuine upset probability, not noise, given their three comeback wins and Messi's direct involvement in the semi-final's decisive moments.",
+            "rank": 3
+          },
+          {
+            "url": "https://worldcup2026odds.com/knockout-odds",
+            "domain": "worldcup2026odds.com",
+            "title": "World Cup Knockout Odds: Round-by-Round Swings",
+            "snippet": "Spain | 18.70% | ~flat | Bet |\n\nThe 2026 knockout bracket has been a volatility engine. Spain entered the round-of-32 at 12.6% on Kalshi (4 July) and now sit at 58.2% with one game left. Argentina opened the knockouts at 17.6% on the same exchange and stand at 41.9%. France peaked at approximately 39.8% on Kalshi during the knockout phase — the tournament's single highest peak for any team — and are now title-odds void after a 0-2 semifinal exit.\n\n| Spain vs France (SF) | 2-0 | Spain advancing | Surged to 56-58% across all three sources | France: title odds void |\n\n### The Final: Spain vs Argentina (19 July, MetLife Stadium)\nThis is the only match that moves the title board. Current consensus: Spain 56-58%, Argentina 42-44%.\nSpecific source readings: Opta LIVE (15 July 21:07 UTC) 56.3% Spain / 43.7% Argentina; Kalshi (16 July) 58.2% / 41.9%; Polymarket aggregated (15 July 11:28pm) 58% / 42%.\nA Spain win closes at a pre-tournament anchor of 16.1% (Opta, 1 June) to champion. A win for Argentina closes at 10.4% to champion. The swing magnitude here is the tournament's largest single remaining gate. Argentina enter as final underdogs for the first time since 2014.",
+            "rank": 4
+          },
+          {
+            "url": "https://footballfantasypro.com/en/teams/spain-odds",
+            "domain": "footballfantasypro.com",
+            "title": "Spain World Cup 2026 Odds: Model & Market View",
+            "snippet": "| Bet |\n| Reach Quarter-Final | 1.70 | Bet |\n| Pass Group Stage | 1.25 | Bet |\n# Spain 2026 World Cup Odds: What the Model Says\nSpain are in the 2026 World Cup final. One win separates La Roja from a second world title, 16 years after Johannesburg. The Opta\n\nAt the start of the knockout rounds, prediction markets had Spain at **12.6%** on Kalshi (4 July) and **12%** on Polymarket (5 July). Those figures reflected a team that had impressed defensively but had not yet been tested in a genuine knockout context. The round of 32 provided the first test: a 3-0 win over Austria, Spain's first World Cup knockout win since the 2010 final itself.\n\n| Stage | Probability (Opta, 15 Jul) | Status |\n|---|---|---|\n| Reach the Final | Achieved | Confirmed |\n| Win the Final / Tournament | 56.3% | Live |\n\nThe model gives Spain a 56.3% chance of winning the final. Implied probability at 56.3% means the fair-value line on a Spain win is roughly 1.78 in decimal terms. If the platform you use is offering Spain at a price that implies a lower probability than 56%, the model says there is value on Spain. If the price implies a higher probability, the market is ahead of the model and the edge is thinner.",
+            "rank": 5
+          }
+        ],
+        "usage": {
+          "search_calls": 1
+        },
+        "cost_micros": 4000,
+        "cost_source": "modeled",
+        "latency": {
+          "ttfb_ms": 3379,
+          "total_ms": 3379
+        },
+        "status": "ok"
+      }
+    ],
+    "signals": {
+      "referee": [
+        {
+          "provider": "keenable",
+          "status": "ok",
+          "has_answer": false,
+          "is_refusal": false,
+          "answer_words": 0,
+          "citation_count": 5,
+          "distinct_domains": 4,
+          "citation_density": 0,
+          "dead_citations": 0,
+          "unknown_citations": 5,
+          "recency_ok": true,
+          "dated_citations": 0,
+          "latency_ms": 3379,
+          "cost_micros": 4000,
+          "score": 0.8333333333333334
+        }
+      ],
+      "consensus": {
+        "per_candidate": [
+          {
+            "provider": "keenable",
+            "overlap": 0,
+            "coverage": 1,
+            "corroborated_citations": 0,
+            "orphan_citations": 5,
+            "outlier": false
+          }
+        ],
+        "union_domains": 4,
+        "shared_domains": 0,
+        "agreement_ratio": 0,
+        "contested": false
+      },
+      "ranking": [
+        {
+          "index": 0,
+          "provider": "keenable",
+          "score": 2.444444444444444,
+          "base_score": 2.444444444444444
+        }
+      ]
+    },
+    "decision": {
+      "mode": "rank",
+      "tier": "balanced",
+      "provider_set": "keenable",
+      "providers": [
+        "keenable"
+      ],
+      "propensity": 1,
+      "router_version": "none",
+      "ranker_version": "fallback-heuristic-v1",
+      "requested": true,
+      "build": {
+        "version": "28897de",
+        "config_hash": "d90ae7bb2dff"
+      },
+      "rank": {
+        "mode": "auto",
+        "status": "off",
+        "latency_ms": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_micros": 0,
+        "used_objective": false,
+        "pages_ranked": 0,
+        "seed": 0,
+        "pool_pages": 5,
+        "protected_pages": 0,
+        "ids_dropped": 0,
+        "exclusive_pages": 5,
+        "top3_shared": {
+          "keenable": 0
+        }
+      }
+    },
+    "usage": {
+      "cost_micros": 4000,
+      "latency_ms": 3382,
+      "cache_hit": false,
+      "deadline_hit": false,
+      "byok": false,
+      "rank_cost_micros": 0
+    },
+    "merged": [
+      {
+        "result_id": "r_933bc136ab785f4812861ea2951b92a4",
+        "source_id": "s_553fc4882aecf30f2d06090182062078",
+        "url": "https://espn.com/espn/print?id=48386952",
+        "canonical_url": "https://espn.com/espn/print?id=48386952",
+        "domain": "espn.com",
+        "title": "Odds to win the 2026 World Cup: Spain the favorite over Argentina in Final",
+        "excerpt": "[Spain](http://espn.com/soccer/team?id=164) heads to the World Cup final in the same position they were when the tournament kicked off -- the favorites to lift the trophy.\nSpain opened as -164 favorites to beat [Argentina](http://espn.com/soccer/team?id=202) and lift the Cup in Sunday's final, according DK Sports. [Lionel Messi](http://espn.com/soccer/player/_/id/45843/lionel-messi) and defending-champion Argentina were installed +134 underdogs, shortly after coming from behind to eliminate [England](http://espn.com/soccer/team?id=448) in Wednesday's semifinal.\nThe three-way 90-minute odds opened at DK Sports were Spain +125, Draw +200 and Argentina +260 on Wednesday.\nSpain began the tournament as the favorite with +450 odds, slightly in front of [France](http://espn.com/soccer/team?id=478). France entered the knockout stage as favorite, but *La Roja* knocked off *Les Bleus* 2-0 in Tuesday's semifinal for their 37th straight win, tying [Italy](http://espn.com/soccer/team?id=162) for the longest winning streak for a national team ever, according to ESPN Research.",
+        "excerpts": [
+          "[Spain](http://espn.com/soccer/team?id=164) heads to the World Cup final in the same position they were when the tournament kicked off -- the favorites to lift the trophy.\nSpain opened as -164 favorites to beat [Argentina](http://espn.com/soccer/team?id=202) and lift the Cup in Sunday's final, according DK Sports. [Lionel Messi](http://espn.com/soccer/player/_/id/45843/lionel-messi) and defending-champion Argentina were installed +134 underdogs, shortly after coming from behind to eliminate [England](http://espn.com/soccer/team?id=448) in Wednesday's semifinal.\nThe three-way 90-minute odds opened at DK Sports were Spain +125, Draw +200 and Argentina +260 on Wednesday.\nSpain began the tournament as the favorite with +450 odds, slightly in front of [France](http://espn.com/soccer/team?id=478). France entered the knockout stage as favorite, but *La Roja* knocked off *Les Bleus* 2-0 in Tuesday's semifinal for their 37th straight win, tying [Italy](http://espn.com/soccer/team?id=162) for the longest winning streak for a national team ever, according to ESPN Research."
+        ],
+        "best_rank": 1,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 1
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.5
+      },
+      {
+        "result_id": "r_8708dae4402f8c4ceb3c54842c0b738d",
+        "source_id": "s_98cb1b298639284f9a4fc07e90185657",
+        "url": "https://worldcup2026odds.com/teams/spain-odds",
+        "canonical_url": "https://worldcup2026odds.com/teams/spain-odds",
+        "domain": "worldcup2026odds.com",
+        "title": "Spain World Cup Odds: Price History & Movement",
+        "excerpt": "The knockout stage repriced everything. Spain beat Austria 3-0 in the round of 32, their first World Cup knockout win since the 2010 final. The price recovered. Then came Portugal in the round of 16: a 90th-minute Mikel Merino winner, still zero goals conceded. The price moved again. Belgium in the quarter-final: 2-1, Merino with another winning goal as a substitute, the first player in World Cup history to score winning knockout goals in two different matches from the bench. Each result compressed the odds further.\nThe semifinal was the decisive repricer. France 0-2 in Dallas, Mbappe held to nothing, a sixth clean sheet in seven games. Spain crossed from contender to favourite. Opta, Kalshi and Polymarket all landed between 56% and 59% within 24 hours of the final whistle. From 12% at the start of the knockouts to 56-58% ahead of the\n\nOpta had Spain at 16.1% before the tournament started, making them pre-tournament favourites. The group stage drew doubt. The knockout stage erased it. Seven games, six clean sheets, one goal conceded, no extra time, and a three-source consensus of 56-58% going into the final against Argentina. The model's pick has been vindicated at every gate.",
+        "excerpts": [
+          "The knockout stage repriced everything. Spain beat Austria 3-0 in the round of 32, their first World Cup knockout win since the 2010 final. The price recovered. Then came Portugal in the round of 16: a 90th-minute Mikel Merino winner, still zero goals conceded. The price moved again. Belgium in the quarter-final: 2-1, Merino with another winning goal as a substitute, the first player in World Cup history to score winning knockout goals in two different matches from the bench. Each result compressed the odds further.\nThe semifinal was the decisive repricer. France 0-2 in Dallas, Mbappe held to nothing, a sixth clean sheet in seven games. Spain crossed from contender to favourite. Opta, Kalshi and Polymarket all landed between 56% and 59% within 24 hours of the final whistle. From 12% at the start of the knockouts to 56-58% ahead of the\n\nOpta had Spain at 16.1% before the tournament started, making them pre-tournament favourites. The group stage drew doubt. The knockout stage erased it. Seven games, six clean sheets, one goal conceded, no extra time, and a three-source consensus of 56-58% going into the final against Argentina. The model's pick has been vindicated at every gate."
+        ],
+        "best_rank": 2,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 2
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.333333333333334
+      },
+      {
+        "result_id": "r_2e75d8d2a162b31673ac19a92c8282ab",
+        "source_id": "s_af655c124344f492e5fc066ab28e18cc",
+        "url": "https://2026worldcupodds.com/knockout-odds",
+        "canonical_url": "https://2026worldcupodds.com/knockout-odds",
+        "domain": "2026worldcupodds.com",
+        "title": "World Cup Knockout Odds 2026: QF, SF & Final",
+        "excerpt": "| ![France](https://2026worldcupodds.com/images/flag_france.svg) France | 73.90% | 44.30% | 27.30% | Bet |\n| ![Spain](https://2026worldcupodds.com/images/flag_spain.svg) Spain | 69.70% | 36.40% | 21.30% | Bet |\n|\n\nSpain's case is the clearest in this tournament. Their pre-tournament win probability was 16.1% (Opta, 1 June). Their current win probability is 56.3% to 58.2% across sources. The reach-final probability was 100% once they beat France in the semi-final. A bettor who identified Spain's defensive structure as systematically underpriced at the group stage and backed them to reach the final rather than to win it outright would have found a more accessible price with near-equivalent upside.\n\nThree independent sources show rare consensus entering the final. Spain are 56.3% (Opta, 15 July), 58.2% (Kalshi, 16 July), and 58% (Polymarket, 15 July) to win the tournament. When a supercomputer model and two prediction markets converge within two percentage points, the signal is unusually clean. Argentina's 41.9% to 43.7% range reflects genuine upset probability, not noise, given their three comeback wins and Messi's direct involvement in the semi-final's decisive moments.",
+        "excerpts": [
+          "| ![France](https://2026worldcupodds.com/images/flag_france.svg) France | 73.90% | 44.30% | 27.30% | Bet |\n| ![Spain](https://2026worldcupodds.com/images/flag_spain.svg) Spain | 69.70% | 36.40% | 21.30% | Bet |\n|\n\nSpain's case is the clearest in this tournament. Their pre-tournament win probability was 16.1% (Opta, 1 June). Their current win probability is 56.3% to 58.2% across sources. The reach-final probability was 100% once they beat France in the semi-final. A bettor who identified Spain's defensive structure as systematically underpriced at the group stage and backed them to reach the final rather than to win it outright would have found a more accessible price with near-equivalent upside.\n\nThree independent sources show rare consensus entering the final. Spain are 56.3% (Opta, 15 July), 58.2% (Kalshi, 16 July), and 58% (Polymarket, 15 July) to win the tournament. When a supercomputer model and two prediction markets converge within two percentage points, the signal is unusually clean. Argentina's 41.9% to 43.7% range reflects genuine upset probability, not noise, given their three comeback wins and Messi's direct involvement in the semi-final's decisive moments."
+        ],
+        "best_rank": 3,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 3
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.25
+      },
+      {
+        "result_id": "r_1f5921ab34b1b9ba5380520d85bd6ea6",
+        "source_id": "s_8e38cc005bdf5f3002ddf747f763eaad",
+        "url": "https://worldcup2026odds.com/knockout-odds",
+        "canonical_url": "https://worldcup2026odds.com/knockout-odds",
+        "domain": "worldcup2026odds.com",
+        "title": "World Cup Knockout Odds: Round-by-Round Swings",
+        "excerpt": "Spain | 18.70% | ~flat | Bet |\n\nThe 2026 knockout bracket has been a volatility engine. Spain entered the round-of-32 at 12.6% on Kalshi (4 July) and now sit at 58.2% with one game left. Argentina opened the knockouts at 17.6% on the same exchange and stand at 41.9%. France peaked at approximately 39.8% on Kalshi during the knockout phase — the tournament's single highest peak for any team — and are now title-odds void after a 0-2 semifinal exit.\n\n| Spain vs France (SF) | 2-0 | Spain advancing | Surged to 56-58% across all three sources | France: title odds void |\n\n### The Final: Spain vs Argentina (19 July, MetLife Stadium)\nThis is the only match that moves the title board. Current consensus: Spain 56-58%, Argentina 42-44%.\nSpecific source readings: Opta LIVE (15 July 21:07 UTC) 56.3% Spain / 43.7% Argentina; Kalshi (16 July) 58.2% / 41.9%; Polymarket aggregated (15 July 11:28pm) 58% / 42%.\nA Spain win closes at a pre-tournament anchor of 16.1% (Opta, 1 June) to champion. A win for Argentina closes at 10.4% to champion. The swing magnitude here is the tournament's largest single remaining gate. Argentina enter as final underdogs for the first time since 2014.",
+        "excerpts": [
+          "Spain | 18.70% | ~flat | Bet |\n\nThe 2026 knockout bracket has been a volatility engine. Spain entered the round-of-32 at 12.6% on Kalshi (4 July) and now sit at 58.2% with one game left. Argentina opened the knockouts at 17.6% on the same exchange and stand at 41.9%. France peaked at approximately 39.8% on Kalshi during the knockout phase — the tournament's single highest peak for any team — and are now title-odds void after a 0-2 semifinal exit.\n\n| Spain vs France (SF) | 2-0 | Spain advancing | Surged to 56-58% across all three sources | France: title odds void |\n\n### The Final: Spain vs Argentina (19 July, MetLife Stadium)\nThis is the only match that moves the title board. Current consensus: Spain 56-58%, Argentina 42-44%.\nSpecific source readings: Opta LIVE (15 July 21:07 UTC) 56.3% Spain / 43.7% Argentina; Kalshi (16 July) 58.2% / 41.9%; Polymarket aggregated (15 July 11:28pm) 58% / 42%.\nA Spain win closes at a pre-tournament anchor of 16.1% (Opta, 1 June) to champion. A win for Argentina closes at 10.4% to champion. The swing magnitude here is the tournament's largest single remaining gate. Argentina enter as final underdogs for the first time since 2014."
+        ],
+        "best_rank": 4,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 4
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.2
+      },
+      {
+        "result_id": "r_59c7bc425bc8ee56c0dcd1a1c5a30403",
+        "source_id": "s_6ddea02d869658d5de9390bd7b7d57a3",
+        "url": "https://footballfantasypro.com/en/teams/spain-odds",
+        "canonical_url": "https://footballfantasypro.com/en/teams/spain-odds",
+        "domain": "footballfantasypro.com",
+        "title": "Spain World Cup 2026 Odds: Model & Market View",
+        "excerpt": "| Bet |\n| Reach Quarter-Final | 1.70 | Bet |\n| Pass Group Stage | 1.25 | Bet |\n# Spain 2026 World Cup Odds: What the Model Says\nSpain are in the 2026 World Cup final. One win separates La Roja from a second world title, 16 years after Johannesburg. The Opta\n\nAt the start of the knockout rounds, prediction markets had Spain at **12.6%** on Kalshi (4 July) and **12%** on Polymarket (5 July). Those figures reflected a team that had impressed defensively but had not yet been tested in a genuine knockout context. The round of 32 provided the first test: a 3-0 win over Austria, Spain's first World Cup knockout win since the 2010 final itself.\n\n| Stage | Probability (Opta, 15 Jul) | Status |\n|---|---|---|\n| Reach the Final | Achieved | Confirmed |\n| Win the Final / Tournament | 56.3% | Live |\n\nThe model gives Spain a 56.3% chance of winning the final. Implied probability at 56.3% means the fair-value line on a Spain win is roughly 1.78 in decimal terms. If the platform you use is offering Spain at a price that implies a lower probability than 56%, the model says there is value on Spain. If the price implies a higher probability, the market is ahead of the model and the edge is thinner.",
+        "excerpts": [
+          "| Bet |\n| Reach Quarter-Final | 1.70 | Bet |\n| Pass Group Stage | 1.25 | Bet |\n# Spain 2026 World Cup Odds: What the Model Says\nSpain are in the 2026 World Cup final. One win separates La Roja from a second world title, 16 years after Johannesburg. The Opta\n\nAt the start of the knockout rounds, prediction markets had Spain at **12.6%** on Kalshi (4 July) and **12%** on Polymarket (5 July). Those figures reflected a team that had impressed defensively but had not yet been tested in a genuine knockout context. The round of 32 provided the first test: a 3-0 win over Austria, Spain's first World Cup knockout win since the 2010 final itself.\n\n| Stage | Probability (Opta, 15 Jul) | Status |\n|---|---|---|\n| Reach the Final | Achieved | Confirmed |\n| Win the Final / Tournament | 56.3% | Live |\n\nThe model gives Spain a 56.3% chance of winning the final. Implied probability at 56.3% means the fair-value line on a Spain win is roughly 1.78 in decimal terms. If the platform you use is offering Spain at a price that implies a lower probability than 56%, the model says there is value on Spain. If the price implies a higher probability, the market is ahead of the model and the edge is thinner."
+        ],
+        "best_rank": 5,
+        "found_by": [
+          {
+            "provider": "keenable",
+            "rank": 5
+          }
+        ],
+        "groups": 1,
+        "votes": 1,
+        "exclusive": true,
+        "score": 10.166666666666666
+      }
+    ],
+    "indexes": {
+      "selected": 1,
+      "ok": 1,
+      "pending": 0,
+      "by_provider": [
+        {
+          "provider": "keenable",
+          "status": "ok",
+          "results": 5,
+          "latency_ms": 3379
+        }
+      ]
+    },
+    "coverage": {
+      "pages": 5,
+      "exclusive": 5,
+      "corroborated": 0,
+      "by_group": {
+        "keenable": 5
+      },
+      "exclusive_by_group": {
+        "keenable": 5
+      },
+      "groups": 1
+    },
+    "merged_limit": 12,
+    "merged_total": 5
+  },
+  "use": null
+}

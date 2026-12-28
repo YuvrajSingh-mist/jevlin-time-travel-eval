@@ -1,0 +1,24 @@
+{
+  "id": "54254305-6810-4195-969b-dda16adf45ec",
+  "as_of": "2026-03-15T00:00:00+00:00",
+  "budget": {
+    "searches": 2,
+    "reads": 3,
+    "spend_micros": 100000
+  },
+  "used": {
+    "searches": 0,
+    "reads": 0,
+    "spend_micros": 0
+  },
+  "scopes": [
+    "search",
+    "read"
+  ],
+  "group_id": null,
+  "label": "tt-eval-artemis-ii-april-launch",
+  "parent_key_id": "a32ab3d8-282f-4130-919e-3b886c3baa7f",
+  "created_at": "2026-12-28T18:00:00.273132+00:00",
+  "expires_at": "2026-12-28T18:30:00+00:00",
+  "active": true
+}

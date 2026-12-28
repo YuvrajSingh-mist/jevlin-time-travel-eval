@@ -1,0 +1,99 @@
+{
+  "request_id": "01a2bdcf-2ffb-7352-9655-58b3ca6926e7",
+  "as_of": "2026-03-15T00:00:00+00:00",
+  "pages": [
+    {
+      "url": "https://theguardian.com/science/2026/mar/13/nasa-artemis-ii-moon-mission-launch-april",
+      "source_id": "s_c403b8b597ab57a9fdbb2724464ef62b",
+      "status": "ok",
+      "provider": "keenable",
+      "title": "Nasa ‘on track’ for Artemis II moon mission launch as soon as 1 April",
+      "text": " Nasa ‘on track’ for Artemis II moon mission launch as soon as 1 April US space agency says it is working towards new date after February launch delayed by technical difficulties Nasa has said the long-delayed launch of Artemis II, the first crewed flyby mission to the moon in more than 50 years, could happen as soon as 1 April. “We are on track for a launch as early as April 1, and we are working toward that date,” Lori Glaze, a senior Nasa official, told a press conference on Thursday. Technical difficulties delayed a launch originally expected in February. “It’s a test flight, and it is not without risk, but our team and our hardware are ready,” she said. “Just keep in mind we still have work [to do].” The US space agency announced in February a sudden revamp of the Artemis programme, including the addition of a test mission before an eventual lunar landing. The first launch window would be Wednesday 1 April at 6.24pm (22.24 GMT), with several others available in the following days. “We would anticipate on the order of about four opportunities within that six-day period,” Glaze said. The rocket will be crewed by three American astronauts – the mission commander, Reid Wiseman, Victor Glover and Christina Koch – and the Canadian astronaut Jeremy Hansen. Nasa diagrams indicate Artemis II will circumnavigate Earth before leaving orbit to travel to the moon, without landing, before returning to Earth and splashing down in the ocean. Nasa said the crew’s proximity to the moon would depend on when they launched because the moon would “be in a different spot for each of the possible launch dates”. The distance will range from 4,000-6,000 miles (6,450-9,65o km) above the lunar surface. The first Artemis flew much closer to the moon, 80 miles above the surface, but Nasa said Artemis II would still go “tens of thousands of miles closer than any human has been in more than 50 years”. “At this distance the moon will appear to the crew to be about the size of a basketball held at arm’s length.” The mission is to be followed by Artemis III, with the goal of “rendezvous in low-Earth orbit” of at least one lunar lander. The next phase, Artemis IIII, will aim for a lunar landing in early 2028, after the US president, Donald Trump, announced during his first term that he wanted Americans to set foot on the moon again. Most viewed Most viewed",
+      "offset": 0,
+      "next_offset": null,
+      "content_length": 2367,
+      "reason": null,
+      "saved_at": "2026-03-13T15:22:14+00:00",
+      "saved_basis": "capture",
+      "saved_precision": "second",
+      "copy_ref": null,
+      "published": "2026-03-13T08:03:27+00:00",
+      "date_evidence": "published_before",
+      "attribution": null,
+      "tried": null
+    },
+    {
+      "url": "https://bbc.com/news/articles/c4g8qp42rq6o",
+      "source_id": "s_26cd3fe67a783fcd91f995a8eb85158e",
+      "status": "ok",
+      "provider": "keenable",
+      "title": "Artemis II: Nasa targets early April for Moon mission",
+      "text": "Artemis II: Nasa targets early April for Moon mission Rebecca MorelleScience Editor NASA Nasa says it’s on track to launch its Artemis II mission in early April, which will see astronauts fly around the Moon for the first time in more than 50 years. The rocket had been set to blast off in March, but after a helium leak was discovered it was returned to the Vehicle Assembly Building in Cape Canaveral, Florida, for repairs. Nasa says it’s confident the problem is fixed, and is planning to roll the rocket back out to the launchpad on 19 March, with the earliest possible launch date of 1 April. Speaking at a press briefing, Nasa leaders also emphasised the risks involved with the mission. Three US astronauts, Reid Wiseman, Victor Glover and Christina Koch, and Canadian astronaut Jeremy Hansen, make up the Artemis II crew. They will be the first humans to fly on Nasa’s mega Moon rocket - the Space Launch System - and in the Orion spacecraft. Over the course of the 10-day mission, they are due to travel around the far side of the Moon - which is the side we never see from Earth - and back home again. “We want to be sure that we’re thinking about everything that can possibly go wrong, and have we assessed and adjudicated all the risks to put us in the best posture to be successful,” said John Honeycutt, chair of the Artemis II Mission Management Team. “If you look at the data over time, over the lifespan of building new rockets, the data would show you that one out of two is successful. You’re only successful 50% of the time. I think we’re in a much better position than that,” he said. “We do an outstanding job of understanding the risk, buying down the risk, mitigating the risk, and putting together controls to manage the risk.” NASA The Nasa team said they were not going to attempt another so-called “wet dress rehearsal” once the rocket had been rolled out to the launchpad. This is a pre-launch test where the rocket is filled with fuel and taken through the countdown sequence. “There’s not a lot more to be gained from that,” said Lori Glaze, acting associate administrator, Exploration Systems Development Mission Directorate. “The next time we tank the vehicle will be when we’re attempting to launch.” She added there was still work to do before Nasa confirmed a launch date. “I am comfortable and the agency is comfortable with targeting April 1 as our first opportunity, just keep in mind we still have work to go,” said Glaze. “There are still things that need to be done within the Vehicle Assembly Building and out at the pad, and as always, we’ll always be guided by what the hardware is telling us, and we will launch when we’re ready.” Nasa is under pressure to launch the Artemis II mission. It has already been delayed by two years after problems were found with the heat shield on the first Artemis mission, which saw the Space Launch System and Orion capsule fly to the Moon without any people onboard. In December 2024, the space agency set a deadline to launch Artemis II before the end of April 2026. “At this point, we’re very focused on April,” said Glaze.",
+      "offset": 0,
+      "next_offset": null,
+      "content_length": 3106,
+      "reason": null,
+      "saved_at": "2026-03-12T21:45:51+00:00",
+      "saved_basis": "capture",
+      "saved_precision": "second",
+      "copy_ref": null,
+      "published": "2026-03-12T21:21:11+00:00",
+      "date_evidence": "published_before",
+      "attribution": null,
+      "tried": null
+    }
+  ],
+  "usage": {
+    "cost_micros": 4000,
+    "cache_hit": null,
+    "latency_ms": 415
+  },
+  "raw": {
+    "request_id": "01a2bdcf-2ffb-7352-9655-58b3ca6926e7",
+    "pages": [
+      {
+        "source_id": "s_c403b8b597ab57a9fdbb2724464ef62b",
+        "url": "https://theguardian.com/science/2026/mar/13/nasa-artemis-ii-moon-mission-launch-april",
+        "title": "Nasa ‘on track’ for Artemis II moon mission launch as soon as 1 April",
+        "status": "ok",
+        "content": " Nasa ‘on track’ for Artemis II moon mission launch as soon as 1 April US space agency says it is working towards new date after February launch delayed by technical difficulties Nasa has said the long-delayed launch of Artemis II, the first crewed flyby mission to the moon in more than 50 years, could happen as soon as 1 April. “We are on track for a launch as early as April 1, and we are working toward that date,” Lori Glaze, a senior Nasa official, told a press conference on Thursday. Technical difficulties delayed a launch originally expected in February. “It’s a test flight, and it is not without risk, but our team and our hardware are ready,” she said. “Just keep in mind we still have work [to do].” The US space agency announced in February a sudden revamp of the Artemis programme, including the addition of a test mission before an eventual lunar landing. The first launch window would be Wednesday 1 April at 6.24pm (22.24 GMT), with several others available in the following days. “We would anticipate on the order of about four opportunities within that six-day period,” Glaze said. The rocket will be crewed by three American astronauts – the mission commander, Reid Wiseman, Victor Glover and Christina Koch – and the Canadian astronaut Jeremy Hansen. Nasa diagrams indicate Artemis II will circumnavigate Earth before leaving orbit to travel to the moon, without landing, before returning to Earth and splashing down in the ocean. Nasa said the crew’s proximity to the moon would depend on when they launched because the moon would “be in a different spot for each of the possible launch dates”. The distance will range from 4,000-6,000 miles (6,450-9,65o km) above the lunar surface. The first Artemis flew much closer to the moon, 80 miles above the surface, but Nasa said Artemis II would still go “tens of thousands of miles closer than any human has been in more than 50 years”. “At this distance the moon will appear to the crew to be about the size of a basketball held at arm’s length.” The mission is to be followed by Artemis III, with the goal of “rendezvous in low-Earth orbit” of at least one lunar lander. The next phase, Artemis IIII, will aim for a lunar landing in early 2028, after the US president, Donald Trump, announced during his first term that he wanted Americans to set foot on the moon again. Most viewed Most viewed",
+        "offset": 0,
+        "next_offset": null,
+        "content_length": 2367,
+        "provider": "keenable",
+        "saved_at": "2026-03-13T15:22:14Z",
+        "saved_basis": "capture",
+        "saved_precision": "second",
+        "published": "2026-03-13T08:03:27Z",
+        "date_evidence": "published_before",
+        "cached": false,
+        "cost_micros": 2000
+      },
+      {
+        "source_id": "s_26cd3fe67a783fcd91f995a8eb85158e",
+        "url": "https://bbc.com/news/articles/c4g8qp42rq6o",
+        "title": "Artemis II: Nasa targets early April for Moon mission",
+        "status": "ok",
+        "content": "Artemis II: Nasa targets early April for Moon mission Rebecca MorelleScience Editor NASA Nasa says it’s on track to launch its Artemis II mission in early April, which will see astronauts fly around the Moon for the first time in more than 50 years. The rocket had been set to blast off in March, but after a helium leak was discovered it was returned to the Vehicle Assembly Building in Cape Canaveral, Florida, for repairs. Nasa says it’s confident the problem is fixed, and is planning to roll the rocket back out to the launchpad on 19 March, with the earliest possible launch date of 1 April. Speaking at a press briefing, Nasa leaders also emphasised the risks involved with the mission. Three US astronauts, Reid Wiseman, Victor Glover and Christina Koch, and Canadian astronaut Jeremy Hansen, make up the Artemis II crew. They will be the first humans to fly on Nasa’s mega Moon rocket - the Space Launch System - and in the Orion spacecraft. Over the course of the 10-day mission, they are due to travel around the far side of the Moon - which is the side we never see from Earth - and back home again. “We want to be sure that we’re thinking about everything that can possibly go wrong, and have we assessed and adjudicated all the risks to put us in the best posture to be successful,” said John Honeycutt, chair of the Artemis II Mission Management Team. “If you look at the data over time, over the lifespan of building new rockets, the data would show you that one out of two is successful. You’re only successful 50% of the time. I think we’re in a much better position than that,” he said. “We do an outstanding job of understanding the risk, buying down the risk, mitigating the risk, and putting together controls to manage the risk.” NASA The Nasa team said they were not going to attempt another so-called “wet dress rehearsal” once the rocket had been rolled out to the launchpad. This is a pre-launch test where the rocket is filled with fuel and taken through the countdown sequence. “There’s not a lot more to be gained from that,” said Lori Glaze, acting associate administrator, Exploration Systems Development Mission Directorate. “The next time we tank the vehicle will be when we’re attempting to launch.” She added there was still work to do before Nasa confirmed a launch date. “I am comfortable and the agency is comfortable with targeting April 1 as our first opportunity, just keep in mind we still have work to go,” said Glaze. “There are still things that need to be done within the Vehicle Assembly Building and out at the pad, and as always, we’ll always be guided by what the hardware is telling us, and we will launch when we’re ready.” Nasa is under pressure to launch the Artemis II mission. It has already been delayed by two years after problems were found with the heat shield on the first Artemis mission, which saw the Space Launch System and Orion capsule fly to the Moon without any people onboard. In December 2024, the space agency set a deadline to launch Artemis II before the end of April 2026. “At this point, we’re very focused on April,” said Glaze.",
+        "offset": 0,
+        "next_offset": null,
+        "content_length": 3106,
+        "provider": "keenable",
+        "saved_at": "2026-03-12T21:45:51Z",
+        "saved_basis": "capture",
+        "saved_precision": "second",
+        "published": "2026-03-12T21:21:11Z",
+        "date_evidence": "published_before",
+        "cached": false,
+        "cost_micros": 2000
+      }
+    ],
+    "usage": {
+      "cost_micros": 4000,
+      "latency_ms": 415
+    },
+    "as_of": "2026-03-15T00:00:00Z",
+    "use": "training"
+  },
+  "use": "training"
+}
