@@ -1,18 +1,16 @@
 # jevlin-time-travel-eval
 
-**I gave an AI $1,000 to bet on the past—and measured when it cheated.**
+A small eval that gives an LLM $1,000 in virtual money to bet on 10 past events from 2026, using [Jevlin's Time Machine](https://jevlin.ai/rl/) (`as_of` dated search and server-enforced [Run Keys](https://docs.jevlin.ai/api/run-keys)).
 
-A small, reproducible **time-travel calibration & leakage eval** built on [Jevlin's Time Machine](https://jevlin.ai/rl/) (`as_of` dated search + server-enforced [Run Keys](https://docs.jevlin.ai/api/run-keys)).
-
-Instead of judging free-text answers with another LLM, every task is a resolved binary (YES/NO) question from 2026 scored with pure math: **Brier score**, **log loss**, **RL-ready reward (`1 - Brier`)**, and a **simulated $1,000 bankroll**.
+Every question has a verified YES/NO outcome from 2026. Instead of grading free-text answers with another model, the scorer computes Brier score, log loss, a shifted reward (`1 - Brier`), and simulated profit or loss on a $1,000 starting bankroll.
 
 ## Three Conditions
 
 | Condition | What the model sees | What it measures |
 | :--- | :--- | :--- |
-| `no_search` | No web evidence (model weights only) | Model-memory contamination signal vs. a 0.25 coin flip |
-| `dated_search` | Jevlin search pinned server-side to `as_of` via a Run Key | Fair historical forecasting with pre-event evidence |
-| `live_search` | Today's live web | Search leakage ("cheating" ceiling) |
+| `no_search` | Model weights only | Whether the model beats a 0.25 coin flip from memory alone |
+| `dated_search` | Jevlin search pinned server-side to `as_of` via a Run Key | Forecasting with pre-event web evidence |
+| `live_search` | Today's live web | How much future information leaks through normal search |
 
 ## Recorded Results (`gpt-4.1-mini`, 10 verified 2026 questions)
 
@@ -48,8 +46,10 @@ python eval.py --model gpt-4.1-mini
 
 ```bash
 python eval.py \
-  --model google/gemini-2.5-flash \
-  --base-url https://openrouter.ai/api/v1
+  --model google/gemma-4-31b-it:free \
+  --base-url https://openrouter.ai/api/v1 \
+  --reuse-evidence runs/run-20261228T175909Z \
+  --run-name gemma-4-31b-free
 ```
 
 ### Inspect Jevlin evidence without an LLM key
@@ -60,14 +60,14 @@ python eval.py --evidence-only --limit 3
 
 ## What It Produces
 
-Each run writes a self-contained folder under `runs/run-<timestamp>/`:
+Each run writes a folder under `runs/run-<timestamp>/`:
 
-- `manifest.json` — model, provider, timestamps, and server-side `as_of_pinned` probe result
-- `summary.json` — Brier score, log loss, RL reward, bankroll curves, and leakage deltas
-- `report.md` — leaderboard and per-question breakdown
-- `pnl_curve.svg` — simulated $1,000 bankroll curve across the 10 bets
-- `brier_bars.svg` — Brier score comparison against the `0.25` coin-flip baseline
-- `<condition>/<question_id>/` — raw `search.json`, `reads.json`, `prediction.json`, and `run-key-info.json` (never secrets)
+- `manifest.json`: model, provider, timestamps, and the server-side `as_of_pinned` probe result
+- `summary.json`: Brier score, log loss, RL reward, bankroll curves, and leakage deltas
+- `report.md`: summary table and per-question breakdown
+- `pnl_curve.svg`: simulated $1,000 bankroll curve across the 10 bets
+- `brier_bars.svg`: Brier score comparison against the `0.25` coin-flip baseline
+- `<condition>/<question_id>/`: raw `search.json`, `reads.json`, `prediction.json`, and `run-key-info.json` (secrets are never saved)
 
 ## Repo Layout
 
@@ -75,15 +75,16 @@ Each run writes a self-contained folder under `runs/run-<timestamp>/`:
 jevlin-time-travel-eval/
 ├── questions.json   # 10 verified binary 2026 events (5 YES / 5 NO)
 ├── eval.py          # Runner with Jevlin Run Keys + server-side cutoff probe
-├── score.py         # Pure-math Brier, log loss, RL reward, and $1,000 P&L scorer
+├── score.py         # Brier, log loss, RL reward, and $1,000 P&L scorer
 ├── plot.py          # Zero-dependency SVG chart generator
-├── blog.md          # End-to-end walkthrough (What / Why / How)
+├── compare.py       # Multi-model leaderboard and comparison chart
+├── blog.md          # End-to-end walkthrough (Why / What / How)
 └── runs/            # Saved run artifacts
 ```
 
-## Important Caveat
+## Limitations
 
-Historical search stops **search leakage** (retrieving pages written after the event). It does **not** erase **model-memory leakage** (outcomes already inside the LLM's training data). That is why `no_search` is included as a first-class baseline.
+Dated search prevents retrieving pages published after the event cutoff. It does not remove outcomes that a model already memorized during training, so keep `no_search` in every run as a baseline.
 
 ## License
 
