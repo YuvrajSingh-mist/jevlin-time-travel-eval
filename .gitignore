@@ -5,3 +5,4 @@ __pycache__/
 *.pyc
 .DS_Store
 hf_dataset/
+data/questions_20_full.json

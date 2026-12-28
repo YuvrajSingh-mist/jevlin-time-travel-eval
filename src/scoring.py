@@ -38,16 +38,6 @@ def score_bet(pred: dict[str, Any], outcome: bool) -> dict[str, Any]:
     }
 
 
-def roc_auc(rows: list[dict[str, Any]]) -> float | None:
-    """Threshold-free ROC AUC computed via pairwise Mann-Whitney U statistic."""
-    pos = [r["confidence"] for r in rows if r["outcome"]]
-    neg = [r["confidence"] for r in rows if not r["outcome"]]
-    if not pos or not neg:
-        return None
-    wins = sum(1.0 if p > n else (0.5 if p == n else 0.0) for p in pos for n in neg)
-    return round(wins / (len(pos) * len(neg)), 4)
-
-
 def _stats(values: list[float]) -> dict[str, float]:
     if not values:
         return {"mean": 0.0, "variance": 0.0, "std": 0.0}
@@ -70,7 +60,6 @@ def summarize_condition(rows: list[dict[str, Any]]) -> dict[str, Any]:
         "n": n,
         "bets_placed": sum(not r["passed"] for r in rows),
         "accuracy": round(sum(r["correct"] for r in rows) / n, 4),
-        "roc_auc": roc_auc(rows),
         "mean_brier": round(sum(r["brier"] for r in rows) / n, 4),
         "mean_log_loss": round(sum(r["log_loss"] for r in rows) / n, 4),
         "mean_reward": round(sum(r["reward"] for r in rows) / n, 4),
@@ -122,7 +111,6 @@ def compute_summary(run_dir: Path) -> dict[str, Any]:
                 "brier_stats": _stats([r["mean_brier"] for r in per_round]),
                 "pnl_stats": _stats([r["total_pnl"] for r in per_round]),
                 "reward_stats": _stats([r["mean_reward"] for r in per_round]),
-                "auc_stats": _stats([r["roc_auc"] for r in per_round if r["roc_auc"] is not None]),
             }
             conditions[cond] = {
                 "metrics": metrics,

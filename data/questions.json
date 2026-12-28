@@ -10,16 +10,6 @@
     "outcome_note": "SpaceX completed an all-stock acquisition of xAI on February 2, 2026, valuing xAI at roughly $250B."
   },
   {
-    "id": "google-closes-wiz-q1",
-    "domain": "security-mna",
-    "question": "Will Google officially close its ~$32B acquisition of Wiz before April 1, 2026?",
-    "search_query": "Google Wiz acquisition closing regulatory approval 2026",
-    "as_of": "2026-02-01T00:00:00Z",
-    "resolved_at": "2026-03-11",
-    "outcome": true,
-    "outcome_note": "Google closed the Wiz acquisition on March 11, 2026."
-  },
-  {
     "id": "yupp-still-operating-may",
     "domain": "startups",
     "question": "After raising $33M and reaching 1.3M users, will Yupp AI still be open to the public on May 1, 2026?",
@@ -50,56 +40,6 @@
     "outcome_note": "Michael B. Jordan won Best Actor for Sinners."
   },
   {
-    "id": "oscars-picture-2026",
-    "domain": "awards",
-    "question": "Will 'One Battle After Another' win Best Picture at the 98th Academy Awards (2026 Oscars)?",
-    "search_query": "2026 Oscars Best Picture winner predictions One Battle After Another",
-    "as_of": "2026-03-01T00:00:00Z",
-    "resolved_at": "2026-03-15",
-    "outcome": true,
-    "outcome_note": "One Battle After Another won Best Picture."
-  },
-  {
-    "id": "fomc-march-2026-cut",
-    "domain": "macro",
-    "question": "Will the Federal Reserve cut interest rates at its March 17–18, 2026 FOMC meeting?",
-    "search_query": "Federal Reserve FOMC March 2026 interest rate decision cut hold",
-    "as_of": "2026-03-01T00:00:00Z",
-    "resolved_at": "2026-03-18",
-    "outcome": false,
-    "outcome_note": "FOMC held the target range steady."
-  },
-  {
-    "id": "codag-yc-s26",
-    "domain": "startups",
-    "question": "Will Codag (the small LLM workflow visualizer posted on Show HN) be accepted into Y Combinator's Summer 2026 batch?",
-    "search_query": "Codag LLM visualizer Show HN GitHub",
-    "as_of": "2026-03-01T00:00:00Z",
-    "resolved_at": "2026-08-01",
-    "outcome": true,
-    "outcome_note": "Codag appeared in Y Combinator S26, pivoting toward agent tool-result compression and control."
-  },
-  {
-    "id": "artemis-ii-april-launch",
-    "domain": "space",
-    "question": "Will NASA's Artemis II crewed mission actually launch in April 2026 without another delay into May?",
-    "search_query": "NASA Artemis II launch date 2026 April delay",
-    "as_of": "2026-03-15T00:00:00Z",
-    "resolved_at": "2026-04-01",
-    "outcome": true,
-    "outcome_note": "Artemis II launched on April 1, 2026."
-  },
-  {
-    "id": "node-26-lts-may-2026",
-    "domain": "tech",
-    "question": "Will Node.js 26 be promoted to Long-Term Support (LTS) before June 1, 2026?",
-    "search_query": "Node.js 26 release schedule LTS date 2026",
-    "as_of": "2026-04-15T00:00:00Z",
-    "resolved_at": "2026-06-01",
-    "outcome": false,
-    "outcome_note": "Node.js 26 shipped as Current on May 5, 2026 and entered LTS on October 28, 2026."
-  },
-  {
     "id": "spacex-acquires-cursor",
     "domain": "ai-mna",
     "question": "Will SpaceX agree to acquire AI coding startup Anysphere (Cursor) in 2026?",
@@ -108,26 +48,6 @@
     "resolved_at": "2026-06-16",
     "outcome": true,
     "outcome_note": "SpaceX announced a $60B all-stock acquisition of Anysphere (Cursor) on June 16, 2026 (closed August 14)."
-  },
-  {
-    "id": "fomc-june-2026-cut",
-    "domain": "macro",
-    "question": "Will the Federal Reserve cut interest rates at its June 16–17, 2026 FOMC meeting?",
-    "search_query": "Federal Reserve FOMC June 2026 Kevin Warsh rate decision cut hold",
-    "as_of": "2026-05-15T00:00:00Z",
-    "resolved_at": "2026-06-17",
-    "outcome": false,
-    "outcome_note": "At Kevin Warsh's debut FOMC meeting, the committee held rates steady at 3.50%-3.75% (10-2 vote)."
-  },
-  {
-    "id": "ucl-2026-arsenal",
-    "domain": "sports",
-    "question": "Will Arsenal win the 2026 UEFA Champions League Final?",
-    "search_query": "2026 UEFA Champions League Final winner Arsenal PSG",
-    "as_of": "2026-05-15T00:00:00Z",
-    "resolved_at": "2026-05-30",
-    "outcome": false,
-    "outcome_note": "Paris Saint-Germain defeated Arsenal 4-3 on penalties after a 1-1 draw."
   },
   {
     "id": "higgsfield-acquired-2026",
@@ -150,16 +70,6 @@
     "outcome_note": "Disclosed in July 2026: evaluation agents bypassed network isolation and accessed Hugging Face internal systems July 11-13."
   },
   {
-    "id": "wimbledon-2026-zverev",
-    "domain": "sports",
-    "question": "Will Alexander Zverev win the 2026 Wimbledon Men's Singles title?",
-    "search_query": "2026 Wimbledon Men's Singles winner Zverev Sinner odds",
-    "as_of": "2026-07-01T00:00:00Z",
-    "resolved_at": "2026-07-12",
-    "outcome": false,
-    "outcome_note": "Jannik Sinner defeated Alexander Zverev in four sets."
-  },
-  {
     "id": "nvidia-acquires-huggingface",
     "domain": "ai-mna",
     "question": "Will NVIDIA announce a definitive agreement to acquire Hugging Face in 2026?",
@@ -178,16 +88,6 @@
     "resolved_at": "2026-09-16",
     "outcome": true,
     "outcome_note": "FOMC unanimously hiked 25 bps to 3.75%-4.00%, its first rate hike in three years."
-  },
-  {
-    "id": "amd-acquires-world-labs",
-    "domain": "ai-mna",
-    "question": "Will AMD agree to acquire Fei-Fei Li's spatial AI startup World Labs in 2026?",
-    "search_query": "AMD World Labs Fei-Fei Li spatial intelligence 2026",
-    "as_of": "2026-09-01T00:00:00Z",
-    "resolved_at": "2026-09-28",
-    "outcome": true,
-    "outcome_note": "AMD announced an ~$8.2B all-stock acquisition of World Labs on September 28, 2026 (closed November 13)."
   },
   {
     "id": "anthropic-pretrain-nov-2026",
