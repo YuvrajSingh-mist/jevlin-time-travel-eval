@@ -10,7 +10,7 @@ from typing import Any
 
 from openai import OpenAI
 
-from .config import MAX_BET_PER_QUESTION, MODEL_REGISTRY, ModelSpec
+from .config import DEFAULT_TEMPERATURE, DEFAULT_TOP_P, MAX_BET_PER_QUESTION, MODEL_REGISTRY, ModelSpec
 from .helpers import extract_gemini_usage, extract_openai_usage, parse_bet_json
 from .prompts import SYSTEM_PROMPT, build_user_prompt
 
@@ -33,10 +33,10 @@ def _call_openai_compat(
     kwargs: dict[str, Any] = {
         "model": spec.model_id,
         "messages": [{"role": "system", "content": SYSTEM_PROMPT}, {"role": "user", "content": prompt}],
+        "temperature": DEFAULT_TEMPERATURE,
+        "top_p": DEFAULT_TOP_P,
         "seed": seed,
     }
-    if not effort or effort in ("none", "minimal"):
-        kwargs["temperature"] = 0
     if effort:
         kwargs["reasoning_effort"] = effort
 
@@ -56,6 +56,9 @@ def _call_openai_compat(
             if "seed" in msg and "seed" in kwargs:
                 kwargs.pop("seed")
                 continue
+            if "top_p" in msg and "top_p" in kwargs:
+                kwargs.pop("top_p")
+                continue
             if "temperature" in msg and "temperature" in kwargs:
                 kwargs.pop("temperature")
                 continue
@@ -69,7 +72,7 @@ def _call_openai_compat(
 def _call_gemini(
     spec: ModelSpec, api_key: str, prompt: str, max_allowed: float, effort: str | None, seed: int
 ) -> tuple[dict[str, Any], str, dict[str, Any]]:
-    cfg: dict[str, Any] = {"seed": seed}
+    cfg: dict[str, Any] = {"seed": seed, "temperature": DEFAULT_TEMPERATURE, "topP": DEFAULT_TOP_P}
     if effort:
         cfg["thinkingConfig"] = {"thinkingLevel": effort.upper()}
     body = {

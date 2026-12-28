@@ -14,6 +14,9 @@ CONDITIONS = ("no_search", "dated_search")
 STARTING_BANKROLL = 1000.0
 MAX_BET_PER_QUESTION = 200.0
 DEFAULT_SEED = 42
+DEFAULT_ROUNDS = 3
+DEFAULT_TEMPERATURE = 0.7
+DEFAULT_TOP_P = 0.95
 HF_REPO_ID = "YuvrajSingh9886/jevlin-time-travel-eval"
 
 

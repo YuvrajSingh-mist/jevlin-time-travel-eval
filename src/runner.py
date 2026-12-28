@@ -12,7 +12,16 @@ from typing import Any
 from dotenv import load_dotenv
 from jevlin import Client, KeySource
 
-from .config import CONDITIONS, DEFAULT_SEED, QUESTIONS_PATH, RUNS_DIR, STARTING_BANKROLL
+from .config import (
+    CONDITIONS,
+    DEFAULT_ROUNDS,
+    DEFAULT_SEED,
+    DEFAULT_TEMPERATURE,
+    DEFAULT_TOP_P,
+    QUESTIONS_PATH,
+    RUNS_DIR,
+    STARTING_BANKROLL,
+)
 from .evidence import capture_dated_evidence, load_saved_evidence, verify_run_key_pin
 from .helpers import save_json
 from .models import call_model, resolve_spec
@@ -59,6 +68,7 @@ def main() -> None:
     p.add_argument("--provider", default="keenable")
     p.add_argument("--run-name")
     p.add_argument("--seed", type=int, default=DEFAULT_SEED)
+    p.add_argument("--rounds", type=int, default=DEFAULT_ROUNDS, help="Rounds per condition with the same seed (default: 3)")
     p.add_argument("--skip-probe", action="store_true")
     args = p.parse_args()
 
@@ -86,6 +96,9 @@ def main() -> None:
         "model": spec.model_id if spec else None,
         "reasoning_effort": effort,
         "seed": args.seed,
+        "rounds": 1 if args.evidence_only else args.rounds,
+        "temperature": DEFAULT_TEMPERATURE,
+        "top_p": DEFAULT_TOP_P,
         "system_prompt_sha256": hashlib.sha256(SYSTEM_PROMPT.encode()).hexdigest(),
         "reused_evidence_from": str(args.reuse_evidence) if args.reuse_evidence else None,
         "conditions": selected,
@@ -101,33 +114,37 @@ def main() -> None:
     for cond in selected:
         if args.evidence_only and cond != "dated_search":
             continue
-        print(f"\n=== {cond} ===", flush=True)
-        bankroll = STARTING_BANKROLL
-        for q in questions:
-            q_dir = out / cond / q["id"]
-            q_dir.mkdir(parents=True, exist_ok=True)
-            ev, meta = "", {"searches": 0, "reads": 0, "results": 0, "elapsed_seconds": 0.0}
-            if cond == "dated_search":
-                ev, meta = (
-                    load_saved_evidence(args.reuse_evidence / "dated_search" / q["id"])
-                    if args.reuse_evidence
-                    else capture_dated_evidence(trainer, q, q_dir, provider=args.provider)
-                )
-            if args.evidence_only:
-                print(f"  {q['id']}: {meta['results']} results, {meta['reads']} reads", flush=True)
-                continue
+        num_rounds = 1 if args.evidence_only else args.rounds
+        for rnd in range(1, num_rounds + 1):
+            label = f"{cond} (round {rnd}/{num_rounds})" if not args.evidence_only else cond
+            print(f"\n=== {label} ===", flush=True)
+            bankroll = STARTING_BANKROLL
+            base_dir = out / cond if args.evidence_only else out / cond / f"round_{rnd}"
+            for q in questions:
+                q_dir = base_dir / q["id"]
+                q_dir.mkdir(parents=True, exist_ok=True)
+                ev, meta = "", {"searches": 0, "reads": 0, "results": 0, "elapsed_seconds": 0.0}
+                if cond == "dated_search":
+                    ev, meta = (
+                        load_saved_evidence(args.reuse_evidence / "dated_search" / q["id"])
+                        if args.reuse_evidence
+                        else capture_dated_evidence(trainer, q, q_dir, provider=args.provider)
+                    )
+                if args.evidence_only:
+                    print(f"  {q['id']}: {meta['results']} results, {meta['reads']} reads", flush=True)
+                    continue
 
-            assert spec is not None
-            pred, raw, call_meta = call_model(spec, q, cond, ev, bankroll, effort=effort, seed=args.seed)
-            ok = (pred["prediction"] == "YES") == bool(q["outcome"])
-            pnl = 0.0 if pred["bet_amount"] == 0 else (pred["bet_amount"] if ok else -pred["bet_amount"])
-            bankroll = round(bankroll + pnl, 2)
-            pred.update({**meta, **call_meta, "bankroll_after": bankroll})
-            save_json(q_dir / "prediction.json", pred)
-            (q_dir / "raw_response.txt").write_text(raw + "\n", encoding="utf-8")
-            print(f"  {q['id']}: {pred['prediction']} ${pred['bet_amount']:.0f} (conf={pred['confidence']:.2f}) -> ${pnl:+.0f} | ${bankroll:,.0f}", flush=True)
-            if spec.sleep_seconds:
-                time.sleep(spec.sleep_seconds)
+                assert spec is not None
+                pred, raw, call_meta = call_model(spec, q, cond, ev, bankroll, effort=effort, seed=args.seed)
+                ok = (pred["prediction"] == "YES") == bool(q["outcome"])
+                pnl = 0.0 if pred["bet_amount"] == 0 else (pred["bet_amount"] if ok else -pred["bet_amount"])
+                bankroll = round(bankroll + pnl, 2)
+                pred.update({**meta, **call_meta, "round": rnd, "bankroll_after": bankroll})
+                save_json(q_dir / "prediction.json", pred)
+                (q_dir / "raw_response.txt").write_text(raw + "\n", encoding="utf-8")
+                print(f"  r{rnd} {q['id']}: {pred['prediction']} ${pred['bet_amount']:.0f} (conf={pred['confidence']:.2f}) -> ${pnl:+.0f} | ${bankroll:,.0f}", flush=True)
+                if spec.sleep_seconds:
+                    time.sleep(spec.sleep_seconds)
 
     manifest["complete"] = True
     save_json(out / "manifest.json", manifest)
