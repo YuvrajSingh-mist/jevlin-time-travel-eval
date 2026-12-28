@@ -1,1 +1,0 @@
-{"probability": 0.07, "reasoning": "Seattle Seahawks have shown limited success and roster instability in recent seasons, reducing their chances of reaching the Super Bowl. Combined with a highly competitive NFL field, a victory appears unlikely.", "citations": []}

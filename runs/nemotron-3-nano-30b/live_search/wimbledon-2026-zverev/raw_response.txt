@@ -1,9 +1,0 @@
-{
-  "probability": 0.01,
-  "reasoning": "Multiple sources confirm that Jannik Sinner defeated Alexander Zverev in the 2026 Wimbledon final, and betting markets show Zverev as a loser, indicating he did not win the title.",
-  "citations": [
-    "https://kalshi.com/markets/kxatp/mens-tournament-winner/kxatp-26wim",
-    "https://polycopy.app/polymarket-wimbledon",
-    "https://polymarket.com/event/2026-mens-wimbledon-winner"
-  ]
-}

@@ -1,5 +1,0 @@
-{
-  "probability": 0.20,
-  "reasoning": "Artemis II has experienced multiple delays, and current expectations point to a launch later in 2026 rather than early April; while a slip to April is possible, it is not the most likely timing.",
-  "citations": []
-}

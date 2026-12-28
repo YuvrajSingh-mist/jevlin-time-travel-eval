@@ -1,5 +1,0 @@
-{
-  "probability": 0.10,
-  "reasoning": "Zverev has a Grand Slam title but has struggled with injuries and inconsistent form in recent years, making a 2026 Wimbledon win unlikely.",
-  "citations": []
-}

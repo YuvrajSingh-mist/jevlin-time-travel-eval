@@ -1,9 +1,0 @@
-{
-  "probability": 0.99,
-  "reasoning": "Node.js 26 was promoted to LTS on October 28, 2026, which is after the June 1, 2026 cutoff, so it will not be LTS before that date.",
-  "citations": [
-    "https://github.com/nodejs/Release?tab=readme-ov-file",
-    "https://devopen.io/nodejs-26-lts",
-    "https://osseva.io/blog/nodejs-lts-schedule"
-  ]
-}

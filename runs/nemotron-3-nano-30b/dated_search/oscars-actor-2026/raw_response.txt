@@ -1,9 +1,0 @@
-{
-  "probability": 0.55,
-  "reasoning": "Prediction markets and several reputable sources label Chalamet the front‑runner and give him a roughly 50% chance, while his recent Critics Choice and Golden Globe wins bolster his odds, though historic bias against young male winners adds uncertainty.",
-  "citations": [
-    "https://nytimes.com/2026/01/28/movies/oscars-best-actor-timothee-chalamet-leonardo-dicaprio-michael-b-jordan.html",
-    "https://awardswatch.com/final-2026-oscar-predictions-best-actor",
-    "https://imdb.com/news/ni65612480"
-  ]
-}

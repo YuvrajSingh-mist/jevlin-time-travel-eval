@@ -1,9 +1,0 @@
-{
-  "probability": 0.95,
-  "reasoning": "Multiple authoritative sources consistently rate \"One Battle After Another\" as the overwhelming frontrunner with a 99% predicted win probability, and the consensus among critics and bettors is that it will take Best Picture.",
-  "citations": [
-    "https://thewrap.com/awards-tracker",
-    "https://latimes.com/entertainment-arts/awards/story/2025-09-24/2026-oscar-predictions-best-picture",
-    "https://indiewire.com/lists/2026-oscar-predictions-academy-awards"
-  ]
-}

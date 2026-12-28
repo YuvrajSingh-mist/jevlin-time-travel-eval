@@ -1,5 +1,0 @@
-{
-  "probability": 0.95,
-  "reasoning": "Node.js follows a regular six‑month release cycle and has historically launched LTS versions on schedule; Node.js 26 is planned for April 2026, which is before June 1, 2026.",
-  "citations": []
-}

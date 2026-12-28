@@ -1,8 +1,0 @@
-{
-  "probability": 0.65,
-  "reasoning": "Betting lines give the Seahawks a money‑line of -230 (≈69% win probability) and the ESPN FPI assigns a 60% chance they win outright, while expert predictions also favor Seattle.",
-  "citations": [
-    "http://espn.com/espn/betting/story/_/id/47692869/super-bowl-60-betting-odds-spreads-lines-totals-new-england-patriots-seattle-seahawks-preview-trends-champions-mvp",
-    "https://espn.com/nfl/story/_/id/47684830/seahawks-patriots-super-bowl-2026-lx-predictions-picks-odds-stats"
-  ]
-}

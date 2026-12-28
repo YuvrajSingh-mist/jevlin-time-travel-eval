@@ -1,5 +1,0 @@
-{
-  "probability": 0.07,
-  "reasoning": "Arsenal would need to triumph in a highly competitive tournament with many strong contenders, and their recent squad and managerial stability are still developing; historically they have not reached the final in the past decade, making a win unlikely.",
-  "citations": []
-}

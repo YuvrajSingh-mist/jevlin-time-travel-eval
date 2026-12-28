@@ -1,5 +1,0 @@
-{
-  "probability": 0.12,
-  "reasoning": "Spain has a strong football tradition and a deep talent pool, making them a credible contender by 2026. However, winning a World Cup remains a rare achievement and many factors—team dynamics, injuries, and competition—will influence the outcome, keeping the probability moderate rather than high.",
-  "citations": []
-}

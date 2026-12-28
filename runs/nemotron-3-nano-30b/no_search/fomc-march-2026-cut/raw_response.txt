@@ -1,5 +1,0 @@
-{
-  "probability": 0.55,
-  "reasoning": "Inflation is expected to be near the Fed's 2% target by early 2026, and the central bank is likely to begin an easing cycle after a prolonged tightening period, making a March 2026 cut probable but not certain.",
-  "citations": []
-}
