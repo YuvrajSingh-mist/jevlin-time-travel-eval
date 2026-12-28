@@ -1,10 +1,7 @@
 """Jevlin Time Machine evidence capture, Run Key pinning, and snapshot reuse."""
 from __future__ import annotations
 
-from collections.abc import Mapping
-from dataclasses import fields, is_dataclass
 from datetime import datetime, timedelta, timezone
-from enum import Enum
 import json
 from pathlib import Path
 import tempfile
@@ -14,24 +11,7 @@ from typing import Any
 from jevlin import Client, KeyBudget, KeySource
 from jevlin.errors import JevlinError
 
-
-def serial(value: Any) -> Any:
-    if is_dataclass(value):
-        return {f.name: serial(getattr(value, f.name)) for f in fields(value)}
-    if isinstance(value, Mapping):
-        return {k: serial(v) for k, v in value.items()}
-    if isinstance(value, (list, tuple)):
-        return [serial(v) for v in value]
-    if isinstance(value, datetime):
-        return value.isoformat()
-    if isinstance(value, Enum):
-        return value.value
-    return value
-
-
-def save_json(path: Path, value: Any) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(serial(value), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+from .helpers import save_json, serial
 
 
 def _format_evidence(merged: list[dict[str, Any]], pages: list[dict[str, Any]]) -> str:

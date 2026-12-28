@@ -20,7 +20,11 @@ jevlin-time-travel-eval/
 ├── data/
 │   └── questions.json   # 20 verified surprising 2026 events (10 YES / 10 NO)
 ├── src/
-│   ├── config.py        # paths, profit-maximizing prompt, model registry
+│   ├── config.py        # paths, constants, model registry
+│   ├── prompts.py       # all system & user prompt templates
+│   ├── helpers/
+│   │   ├── io.py        # JSON / JSONL serialization helpers
+│   │   └── parsing.py   # bet JSON & token-usage parsers
 │   ├── evidence.py      # Jevlin Run Keys, as_of_pinned probe, snapshot reuse
 │   ├── models.py        # unified OpenAI / OpenRouter / Gemini callers
 │   ├── scoring.py       # dynamic bankroll P&L, Brier, log loss, RL reward

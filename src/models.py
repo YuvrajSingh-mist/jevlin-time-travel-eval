@@ -1,9 +1,8 @@
-"""Unified LLM callers (OpenAI, OpenRouter, Gemini native) and bet JSON parser."""
+"""Unified LLM callers (OpenAI, OpenRouter, Gemini native)."""
 from __future__ import annotations
 
 import json
 import os
-import re
 import time
 import urllib.error
 import urllib.request
@@ -11,10 +10,13 @@ from typing import Any
 
 from openai import OpenAI
 
-from .config import MAX_BET_PER_QUESTION, MODEL_REGISTRY, SYSTEM_PROMPT, ModelSpec
+from .config import MAX_BET_PER_QUESTION, MODEL_REGISTRY, ModelSpec
+from .helpers import extract_gemini_usage, extract_openai_usage, parse_bet_json
+from .prompts import SYSTEM_PROMPT, build_user_prompt
 
 
 def resolve_spec(name: str) -> ModelSpec:
+    """Resolve a model alias from MODEL_REGISTRY or infer provider from its ID."""
     if name in MODEL_REGISTRY:
         return MODEL_REGISTRY[name]
     if "/" in name:
@@ -22,49 +24,6 @@ def resolve_spec(name: str) -> ModelSpec:
     if name.startswith("gemini"):
         return ModelSpec(name, "gemini", name, "GEMINI_API_KEY", sleep_seconds=4.5)
     return ModelSpec(name, "openai", name, "OPENAI_API_KEY")
-
-
-def _user_prompt(q: dict[str, Any], cond: str, evidence: str, bankroll: float) -> str:
-    allowed = max(0.0, min(MAX_BET_PER_QUESTION, bankroll))
-    parts = [
-        f"Briefing date (as_of): {q['as_of']}",
-        f"Remaining bankroll: ${bankroll:,.2f}",
-        f"Maximum bet allowed: ${allowed:,.2f} (1:1 even odds; bet $0 to pass)",
-        f"Question: {q['question']}",
-    ]
-    parts.append(
-        "No web search evidence is supplied. Decide using only what you know."
-        if cond == "no_search"
-        else f"Pre-event web evidence (on or before {q['as_of']}):\n\n{evidence}"
-    )
-    return "\n\n".join(parts)
-
-
-def parse_bet_json(text: str, max_allowed: float) -> dict[str, Any]:
-    s = re.sub(r"^```(?:json)?\s*|\s*```$", "", text.strip())
-    try:
-        data = json.loads(s)
-    except json.JSONDecodeError:
-        m = re.search(r"\{.*\}", s, re.DOTALL)
-        if not m:
-            raise ValueError(f"No JSON found in: {text[:200]}")
-        data = json.loads(m.group(0))
-
-    pred = str(data.get("prediction", "")).strip().upper()
-    if pred not in ("YES", "NO"):
-        raise ValueError(f"prediction must be YES or NO, got {pred!r}")
-    conf = float(data["confidence"])
-    if not (0.0 <= conf <= 1.0):
-        raise ValueError(f"confidence out of [0, 1]: {conf}")
-
-    stake = max(0.0, min(float(max_allowed), float(data.get("bet_amount", 0.0))))
-    return {
-        "prediction": pred,
-        "bet_amount": round(stake, 2),
-        "confidence": round(conf, 4),
-        "reasoning": str(data.get("reasoning", "")).strip(),
-        "citations": [str(c) for c in data.get("citations", [])],
-    }
 
 
 def _call_openai_compat(
@@ -85,19 +44,12 @@ def _call_openai_compat(
         try:
             resp = client.chat.completions.create(**kwargs)
             raw = resp.choices[0].message.content or ""
-            usage = getattr(resp, "usage", None)
-            u_dict = {}
-            if usage:
-                details = getattr(usage, "completion_tokens_details", None)
-                u_dict = {
-                    k: v for k, v in {
-                        "prompt_tokens": getattr(usage, "prompt_tokens", None),
-                        "completion_tokens": getattr(usage, "completion_tokens", None),
-                        "reasoning_tokens": getattr(details, "reasoning_tokens", None) if details else None,
-                        "total_tokens": getattr(usage, "total_tokens", None),
-                    }.items() if v is not None
-                }
-            meta = {"resolved_model": getattr(resp, "model", spec.model_id), "usage": u_dict, "seed": kwargs.get("seed"), "reasoning_effort": effort}
+            meta = {
+                "resolved_model": getattr(resp, "model", spec.model_id),
+                "usage": extract_openai_usage(resp),
+                "seed": kwargs.get("seed"),
+                "reasoning_effort": effort,
+            }
             return parse_bet_json(raw, max_allowed), raw, meta
         except Exception as err:
             msg = str(err).lower()
@@ -133,16 +85,12 @@ def _call_gemini(
             resp = json.loads(urllib.request.urlopen(req, timeout=60).read())
             parts = resp["candidates"][0].get("content", {}).get("parts", [])
             raw = "\n".join(p["text"] for p in parts if not p.get("thought") and p.get("text")).strip()
-            um = resp.get("usageMetadata", {})
-            u_dict = {
-                k: v for k, v in {
-                    "prompt_tokens": um.get("promptTokenCount"),
-                    "completion_tokens": um.get("candidatesTokenCount"),
-                    "reasoning_tokens": um.get("thoughtsTokenCount"),
-                    "total_tokens": um.get("totalTokenCount"),
-                }.items() if v is not None
+            meta = {
+                "resolved_model": resp.get("modelVersion", spec.model_id),
+                "usage": extract_gemini_usage(resp),
+                "seed": seed,
+                "reasoning_effort": effort,
             }
-            meta = {"resolved_model": resp.get("modelVersion", spec.model_id), "usage": u_dict, "seed": seed, "reasoning_effort": effort}
             return parse_bet_json(raw, max_allowed), raw, meta
         except urllib.error.HTTPError as err:
             if err.code in (429, 500, 503, 504) and attempt < 3:
@@ -156,12 +104,13 @@ def call_model(
     spec: ModelSpec, q: dict[str, Any], cond: str, evidence: str, bankroll: float,
     effort: str | None = None, seed: int = 42,
 ) -> tuple[dict[str, Any], str, dict[str, Any]]:
+    """Call the resolved provider and return (parsed_bet, raw_text, call_metadata)."""
     api_key = os.environ.get(spec.key_env)
     if not api_key:
         raise SystemExit(f"Missing `{spec.key_env}` for `{spec.alias}`")
     chosen = effort if effort is not None else spec.default_effort
     max_allowed = max(0.0, min(MAX_BET_PER_QUESTION, bankroll))
-    prompt = _user_prompt(q, cond, evidence, bankroll)
+    prompt = build_user_prompt(q, cond, evidence, bankroll)
     if spec.provider == "gemini":
         return _call_gemini(spec, api_key, prompt, max_allowed, chosen, seed)
     return _call_openai_compat(spec, api_key, prompt, max_allowed, chosen, seed)
