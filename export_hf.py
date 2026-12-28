@@ -132,9 +132,9 @@ tags:
   - agentic-rl
 ---
 
-# jevlin-time-travel-eval
+# Jevlin Time Travel Experiment
 
-Complete, reproducible artifacts for the time-travel calibration and search-leakage eval using [Jevlin Time Machine](https://jevlin.ai/rl/) (`as_of` dated search and server-enforced Run Keys).
+Complete, reproducible artifacts for the **Jevlin Time Travel Experiment**, testing time-locked calibration and search leakage with [Jevlin Time Machine](https://jevlin.ai/rl/) (`as_of` dated search and server-enforced Run Keys).
 
 - **Code repository:** [YuvrajSingh-mist/jevlin-time-travel-eval](https://github.com/YuvrajSingh-mist/jevlin-time-travel-eval)
 - **Blog post:** [yuvrajsingh.io/posts/jevlin-time-travel-eval](https://yuvrajsingh.io/posts/jevlin-time-travel-eval/)

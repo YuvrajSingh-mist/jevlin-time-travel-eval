@@ -1,4 +1,4 @@
-# I Gave an AI $1,000 to Bet on the Past and Measured When It Cheated
+# Jevlin Time Travel Experiment: I Gave an AI $1,000 to Bet on the Past and Measured When It Cheated
 
 > Paid walkthrough for [Jevlin](https://jevlin.ai/rl/) (`#ad`). The code, scores, and raw reasoning traces are in the repo so you can rerun everything yourself.
 
@@ -6,7 +6,7 @@
 
 ## The Why
 
-If you test a research agent on past events using live web search, the eval breaks as soon as the search tool returns a page written after the event. Today's web already has the 2026 Oscar winners, the FOMC rate decisions, and the Artemis II launch date. An agent running live search can score well simply by reading pages that did not exist yet.
+If you test a research agent on past events using live web search, the experiment breaks as soon as the search tool returns a page written after the event. Today's web already has the 2026 Oscar winners, the FOMC rate decisions, and the Artemis II launch date. An agent running live search can score well simply by reading pages that did not exist yet.
 
 There are two separate ways future information enters a historical eval:
 

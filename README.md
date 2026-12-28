@@ -1,6 +1,6 @@
-# jevlin-time-travel-eval
+# Jevlin Time Travel Experiment
 
-A small eval that gives an LLM $1,000 in virtual money to bet on 10 past events from 2026, using [Jevlin's Time Machine](https://jevlin.ai/rl/) (`as_of` dated search and server-enforced [Run Keys](https://docs.jevlin.ai/api/run-keys)).
+A small experiment that gives an LLM $1,000 in virtual money to bet on 10 past events from 2026, using [Jevlin's Time Machine](https://jevlin.ai/rl/) (`as_of` dated search and server-enforced [Run Keys](https://docs.jevlin.ai/api/run-keys)).
 
 - **Full reproducible artifacts (Hugging Face Dataset):** [YuvrajSingh9886/jevlin-time-travel-eval](https://huggingface.co/datasets/YuvrajSingh9886/jevlin-time-travel-eval) (`questions.jsonl`, `evidence.jsonl`, `predictions.jsonl`, `runs_summary.jsonl`)
 - **Code repository:** [YuvrajSingh-mist/jevlin-time-travel-eval](https://github.com/YuvrajSingh-mist/jevlin-time-travel-eval)
