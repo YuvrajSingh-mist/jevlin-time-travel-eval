@@ -15,32 +15,31 @@ Every question has a verified YES/NO outcome from 2026. Instead of grading free-
 | `dated_search` | Jevlin search pinned server-side to `as_of` via a Run Key | Forecasting with pre-event web evidence |
 | `live_search` | Today's live web | How much future information leaks through normal search |
 
-## Recorded Results (`gpt-4.1-mini`, 10 verified 2026 questions)
+## Recorded Results (`gpt-6-luna` high, 10 verified 2026 questions)
 
 Server-side Run Key probe: **`as_of_pinned` (HTTP 400, enforced=True)**.
 
 | Condition | Accuracy | Mean Brier (↓) | Log Loss (↓) | RL Reward (↑) | Weighted P&L ($1k start) | Flat P&L ($1k start) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| `no_search` | 40% | 0.4473 | 1.4011 | 0.5527 | `-$134.00` | `-$200.00` |
-| `dated_search` | 80% | **0.1331** | **0.4107** | **0.8669** | `+$474.00` | `+$600.00` |
-| `live_search` | **90%** | 0.1421 | 1.0814 | 0.8579 | `+$536.00` | `+$800.00` |
+| `no_search` | 60% | 0.2686 | 0.7579 | 0.7314 | `+$154.00` | `+$200.00` |
+| `dated_search` | 80% | 0.1632 | 0.4984 | 0.8368 | `+$380.00` | `+$600.00` |
+| `live_search` | **90%** | **0.1241** | **0.3848** | **0.8759** | **`+$554.80`** | **`+$800.00`** |
 
-![Bankroll Curve](runs/run-20261228T175909Z/pnl_curve.svg)
+![Bankroll Curve](runs/gpt-6-luna-high/pnl_curve.svg)
 
-![Brier Score Comparison](runs/run-20261228T175909Z/brier_bars.svg)
+![Brier Score Comparison](runs/gpt-6-luna-high/brier_bars.svg)
 
-Full report and raw receipts: [runs/run-20261228T175909Z/report.md](runs/run-20261228T175909Z/report.md).
+Full report and raw receipts: [runs/gpt-6-luna-high/report.md](runs/gpt-6-luna-high/report.md).
 
 ## Multi-Model Comparison (`--reuse-evidence`, Identical Jevlin Text)
 
 | Model | `no_search` Brier (P&L) | `dated_search` Brier (P&L) | `live_search` Brier (P&L) | Leakage Δ Brier |
 | :--- | :---: | :---: | :---: | :---: |
 | `gemini-3.5-flash-lite*` (minimal) | 0.4446 (`-$56`) | 0.1914 (`+$324`) | **0.0355 (`+$774`)** | **`+0.1559`** |
-| `gpt-6-luna` (high) | **0.2686 (`+$154`)** | 0.1632 (`+$380`) | 0.1241 (`+$555`) | `+0.0391` |
+| `gpt-6-luna` (high) | **0.2686 (`+$154`)** | **0.1632 (`+$380`)** | 0.1241 (`+$555`) | `+0.0391` |
 | `gpt-6-luna` (low) | 0.3189 (`+$100`) | 0.1643 (`+$372`) | 0.1380 (`+$524`) | `+0.0263` |
-| `gpt-4.1-mini` | 0.4473 (`-$134`) | **0.1331 (`+$474`)** | 0.1421 (`+$536`) | `-0.0090` |
 
-*`gemini-3.5-flash-lite` ran with `thinking_level="MINIMAL"`. `gemini-helium`, `z-ai/glm-5.3:free`, and `prime-intellect/intellect-4:free` returned upstream 503/429 errors during this session; `nvidia/nemotron-3-ultra-550b-a55b:free` returned 404.
+*`gemini-3.5-flash-lite` ran with `thinking_level="MINIMAL"`. Saved Jevlin evidence snapshots (`search.json` & `reads.json`) live under `runs/run-20261228T175909Z/` (`mode: "evidence_archive"`).
 
 ![Multi-Model Brier Comparison](runs/model_comparison.svg)
 

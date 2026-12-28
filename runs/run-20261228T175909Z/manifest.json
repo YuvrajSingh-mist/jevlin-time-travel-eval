@@ -1,6 +1,6 @@
 {
   "recorded_at": "2026-12-28T17:59:09.179660+00:00",
-  "mode": "llm_eval",
+  "mode": "evidence_archive",
   "model": "gpt-4.1-mini",
   "provider": "keenable",
   "conditions": [
@@ -15,5 +15,6 @@
     "observed": "as_of_pinned",
     "http_status": 400,
     "server_enforced": true
-  }
+  },
+  "note": "Saved Jevlin dated_search & live_search evidence snapshot reused by all models; gpt-4.1-mini removed from comparisons."
 }
