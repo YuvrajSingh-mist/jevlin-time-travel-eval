@@ -2,6 +2,9 @@
 
 A small eval that gives an LLM $1,000 in virtual money to bet on 10 past events from 2026, using [Jevlin's Time Machine](https://jevlin.ai/rl/) (`as_of` dated search and server-enforced [Run Keys](https://docs.jevlin.ai/api/run-keys)).
 
+- **Full reproducible artifacts (Hugging Face Dataset):** [YuvrajSingh9886/jevlin-time-travel-eval](https://huggingface.co/datasets/YuvrajSingh9886/jevlin-time-travel-eval) (`questions.jsonl`, `evidence.jsonl`, `predictions.jsonl`, `runs_summary.jsonl`)
+- **Code repository:** [YuvrajSingh-mist/jevlin-time-travel-eval](https://github.com/YuvrajSingh-mist/jevlin-time-travel-eval)
+
 Every question has a verified YES/NO outcome from 2026. Instead of grading free-text answers with another model, the scorer computes Brier score, log loss, a shifted reward (`1 - Brier`), and simulated profit or loss on a $1,000 starting bankroll.
 
 ## Three Conditions
