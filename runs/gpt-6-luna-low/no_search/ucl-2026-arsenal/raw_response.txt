@@ -1,0 +1,1 @@
+{"probability":0.12,"reasoning":"Without current-season results, I can only estimate from Arsenal’s general standing as a strong European club. The chance of winning is meaningfully below even odds because it also depends on reaching the final and defeating a top opponent.","citations":[]}

@@ -1,0 +1,18 @@
+{
+  "probability": 0.01,
+  "reasoning": "Node.js even-numbered major releases typically become Current in April and are promoted to LTS in October. That makes promotion of Node.js 26 before June 1, 2026 very unlikely.",
+  "citations": [],
+  "searches": 0,
+  "reads": 0,
+  "results": 0,
+  "elapsed_seconds": 0.0,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 210,
+    "completion_tokens": 203,
+    "total_tokens": 413,
+    "reasoning_tokens": 139
+  },
+  "seed": 42,
+  "reasoning_effort": "low"
+}

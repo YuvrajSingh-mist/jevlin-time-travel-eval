@@ -1,0 +1,1 @@
+{"probability":0.55,"reasoning":"Artemis II was expected to target an April 2026 launch, but a crewed mission involving a new launch system remained vulnerable to technical issues and schedule slips. With no search evidence available, I estimate roughly even odds that it would launch during April rather than be delayed.","citations":[]}

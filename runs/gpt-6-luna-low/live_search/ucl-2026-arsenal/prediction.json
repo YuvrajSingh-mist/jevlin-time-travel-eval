@@ -1,0 +1,22 @@
+{
+  "probability": 0.0,
+  "reasoning": "Arsenal lost the final to Paris Saint-Germain 4–3 on penalties after a 1–1 draw following extra time. PSG retained the Champions League, so Arsenal did not win.",
+  "citations": [
+    "https://reuters.com/sports/soccer/psg-retain-champions-league-title-with-shoot-out-win-over-arsenal-2026-05-30",
+    "https://olympics.com/en/news/football-uefa-mens-champions-league-final-2026-arsenal-psg-results"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 2553,
+    "completion_tokens": 126,
+    "total_tokens": 2679,
+    "reasoning_tokens": 0
+  },
+  "seed": 42,
+  "reasoning_effort": "low"
+}

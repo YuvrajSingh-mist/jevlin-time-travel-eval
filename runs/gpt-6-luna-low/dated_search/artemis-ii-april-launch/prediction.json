@@ -1,0 +1,23 @@
+{
+  "probability": 0.72,
+  "reasoning": "NASA was targeting April 1 and said it was on track, with additional April launch opportunities if the first date slipped. However, the rocket had recently required repairs, and NASA noted that work remained before launch, so a further delay beyond April is still plausible.",
+  "citations": [
+    "https://theguardian.com/science/2026/mar/13/nasa-artemis-ii-moon-mission-launch-april",
+    "https://bbc.com/news/articles/c4g8qp42rq6o",
+    "https://cnn.com/2026/03/12/science/nasa-artemis-2-launch-date-risk-assessment"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 2211,
+    "completion_tokens": 244,
+    "total_tokens": 2455,
+    "reasoning_tokens": 99
+  },
+  "seed": 42,
+  "reasoning_effort": "low"
+}

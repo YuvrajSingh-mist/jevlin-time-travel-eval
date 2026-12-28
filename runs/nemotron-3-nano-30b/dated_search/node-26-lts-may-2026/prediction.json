@@ -1,0 +1,22 @@
+{
+  "probability": 0.1,
+  "reasoning": "The release schedule shows 25.x as Current until April 2026 and Maintenance starting June 1, 2026, indicating 26.x will not enter the LTS phase before that date. The announcement that all releases become LTS begins with Node.js 27.x, so 26.x is not expected to be LTS prior to June 1, 2026.",
+  "citations": [
+    "https://github.com/nodejs/Release",
+    "https://nodejs.org/en/blog/announcements/evolving-the-nodejs-release-schedule"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "usage": {
+    "prompt_tokens": 2998,
+    "completion_tokens": 2098,
+    "total_tokens": 5096,
+    "reasoning_tokens": 1948
+  },
+  "seed": 42,
+  "reasoning_effort": null
+}

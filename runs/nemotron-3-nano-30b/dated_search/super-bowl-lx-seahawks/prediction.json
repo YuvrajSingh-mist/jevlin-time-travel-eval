@@ -1,0 +1,22 @@
+{
+  "probability": 0.68,
+  "reasoning": "The Seahawks are listed as a 4.5-point favorite with a -230 moneyline, which translates to roughly a 68-70% implied win probability. Consistent spread and moneyline data across multiple sources support a high likelihood of them winning Super Bowl LX.",
+  "citations": [
+    "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-favored-by-4-5-over-patriots-in-super-bowl-lx",
+    "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-are-the-favorites-to-win-the-super-bowl-after-earning-no-1-seed-in-nfc"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "usage": {
+    "prompt_tokens": 2019,
+    "completion_tokens": 802,
+    "total_tokens": 2821,
+    "reasoning_tokens": 624
+  },
+  "seed": 42,
+  "reasoning_effort": null
+}

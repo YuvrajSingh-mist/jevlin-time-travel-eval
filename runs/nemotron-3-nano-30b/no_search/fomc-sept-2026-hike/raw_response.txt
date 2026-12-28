@@ -1,0 +1,5 @@
+{
+  "probability": 0.30,
+  "reasoning": "Given that inflation is expected to be near the Fed's 2% target by mid‑2026 and the policy rate is already at a high level, the Committee is more likely to hold steady than to raise rates. Historical patterns show that after a series of hikes the Fed typically pauses, making a September 2026 hike improbable.",
+  "citations": []
+}

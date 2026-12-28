@@ -1,0 +1,1 @@
+{"probability": 0.0, "reasoning": "Node.js release cycles follow a predictable pattern where even-numbered versions are promoted to LTS in October of their release year (Node.js 26 would be scheduled for LTS in October 2026). Therefore, it cannot be promoted to LTS by June 1, 2026.", "citations": []}

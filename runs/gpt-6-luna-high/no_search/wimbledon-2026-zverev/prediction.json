@@ -1,0 +1,18 @@
+{
+  "probability": 0.04,
+  "reasoning": "Zverev has the talent and ranking profile to win a major, but his grass-court record is less convincing than his results on other surfaces. With several elite grass-court contenders likely in the field, I’d put his title chance in the low single digits.",
+  "citations": [],
+  "searches": 0,
+  "reads": 0,
+  "results": 0,
+  "elapsed_seconds": 0.0,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 201,
+    "completion_tokens": 320,
+    "total_tokens": 521,
+    "reasoning_tokens": 242
+  },
+  "seed": 42,
+  "reasoning_effort": "high"
+}

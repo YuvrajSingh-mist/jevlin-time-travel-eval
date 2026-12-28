@@ -1,0 +1,21 @@
+{
+  "probability": 0.74,
+  "reasoning": "As of March 1, the available pre-ceremony evidence points to “One Battle After Another” as the leading contender, though “Sinners” makes the race meaningfully uncertain. The award has not yet been decided, so I would favor it without treating the outcome as a sure thing.",
+  "citations": [
+    "https://ew.com/2026-oscar-winner-predictions-11892744"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 2214,
+    "completion_tokens": 594,
+    "total_tokens": 2808,
+    "reasoning_tokens": 491
+  },
+  "seed": 42,
+  "reasoning_effort": "high"
+}

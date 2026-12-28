@@ -1,0 +1,18 @@
+{
+  "probability": 0.2,
+  "reasoning": "A rate cut at a single meeting is less likely than a hold absent clear evidence of weakening growth or inflation easing enough to justify action. With no current economic data or market pricing provided, I assign a modest chance that conditions would support a March cut.",
+  "citations": [],
+  "searches": 0,
+  "reads": 0,
+  "results": 0,
+  "elapsed_seconds": 0.0,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 209,
+    "completion_tokens": 158,
+    "total_tokens": 367,
+    "reasoning_tokens": 84
+  },
+  "seed": 42,
+  "reasoning_effort": "low"
+}

@@ -1,0 +1,21 @@
+{
+  "probability": 0.005,
+  "reasoning": "The official release schedule lists Node.js 26’s initial release for May 5, 2026, and its Active LTS start for October 28, 2026. Since the scheduled LTS promotion is well after June 1, promotion before that date is very unlikely.",
+  "citations": [
+    "https://github.com/nodejs/Release?tab=readme-ov-file"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 2895,
+    "completion_tokens": 317,
+    "total_tokens": 3212,
+    "reasoning_tokens": 219
+  },
+  "seed": 42,
+  "reasoning_effort": "high"
+}

@@ -1,0 +1,1 @@
+{"probability":0.28,"reasoning":"A cut is plausible if inflation continues easing or growth weakens, but the Fed typically waits for clearer evidence before changing policy. With no current economic data or market expectations provided, a hold seems more likely than a cut.","citations":[]}

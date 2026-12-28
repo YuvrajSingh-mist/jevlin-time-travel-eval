@@ -1,0 +1,18 @@
+{
+  "probability": 0.12,
+  "reasoning": "Spain has a strong football tradition and a deep talent pool, making them a credible contender by 2026. However, winning a World Cup remains a rare achievement and many factors—team dynamics, injuries, and competition—will influence the outcome, keeping the probability moderate rather than high.",
+  "citations": [],
+  "searches": 0,
+  "reads": 0,
+  "results": 0,
+  "elapsed_seconds": 0.0,
+  "resolved_model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "usage": {
+    "prompt_tokens": 215,
+    "completion_tokens": 352,
+    "total_tokens": 567,
+    "reasoning_tokens": 264
+  },
+  "seed": 42,
+  "reasoning_effort": null
+}

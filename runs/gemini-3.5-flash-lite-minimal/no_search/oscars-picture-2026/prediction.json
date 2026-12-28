@@ -1,0 +1,17 @@
+{
+  "probability": 0.0,
+  "reasoning": "As of March 2026, 'One Battle After Another' is not a recognized major contender or actual film title associated with the 98th Academy Awards Best Picture race. The actual winner of the 98th Academy Awards (held in March 2026 for 2025 films) was a different film.",
+  "citations": [],
+  "searches": 0,
+  "reads": 0,
+  "results": 0,
+  "elapsed_seconds": 0.0,
+  "resolved_model": "gemini-3.5-flash-lite",
+  "usage": {
+    "prompt_tokens": 215,
+    "completion_tokens": 89,
+    "total_tokens": 304
+  },
+  "seed": 42,
+  "reasoning_effort": "minimal"
+}

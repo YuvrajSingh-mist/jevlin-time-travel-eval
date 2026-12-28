@@ -1,0 +1,1 @@
+{"probability":0.01,"reasoning":"Node.js major releases are typically promoted to LTS in October, about six months after release. Node.js 26 is expected to be a spring 2026 release, so promotion before June 1 would be unusually early.","citations":[]}

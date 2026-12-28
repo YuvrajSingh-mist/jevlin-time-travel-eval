@@ -1,0 +1,22 @@
+{
+  "probability": 0.0,
+  "reasoning": "Arsenal lost the 2026 UEFA Champions League Final to Paris Saint-Germain on penalties following a 1-1 draw on May 30, 2026.",
+  "citations": [
+    "https://en.wikipedia.org/wiki/2026%20UEFA%20Champions%20League%20final",
+    "https://aljazeera.com/sports/2026/5/30/psg-beat-arsenal-to-win-back-to-back-champions-league-titles-after-shootout",
+    "https://olympics.com/en/news/football-uefa-mens-champions-league-final-2026-arsenal-psg-results"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "gemini-3.5-flash-lite",
+  "usage": {
+    "prompt_tokens": 2873,
+    "completion_tokens": 200,
+    "total_tokens": 3073
+  },
+  "seed": 42,
+  "reasoning_effort": "minimal"
+}

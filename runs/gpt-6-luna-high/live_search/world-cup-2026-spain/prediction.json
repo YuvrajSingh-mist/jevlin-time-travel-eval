@@ -1,0 +1,21 @@
+{
+  "probability": 0.11,
+  "reasoning": "As of the briefing date, the available June 28 odds listed Spain at +700, behind France and Argentina. That price implies about a 12.5% chance before accounting for bookmaker margin, so a slightly lower estimate is appropriate; later tournament-result claims are not yet available as of July 1.",
+  "citations": [
+    "https://espn.com/espn/print?id=48386952"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 2515,
+    "completion_tokens": 422,
+    "total_tokens": 2937,
+    "reasoning_tokens": 320
+  },
+  "seed": 42,
+  "reasoning_effort": "high"
+}

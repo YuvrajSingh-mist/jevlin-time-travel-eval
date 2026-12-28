@@ -1,0 +1,9 @@
+{
+  "probability": 0.15,
+  "reasoning": "Current betting odds for Spain range from +450 to +700, which correspond to implied win probabilities of roughly 12% to 18%. A midpoint of these odds suggests about a 15% chance that Spain will win the tournament.",
+  "citations": [
+    "https://espn.com/espn/betting/story/_/id/48386952/espn-soccer-futbol-world-cup-betting-odds-championship-groups",
+    "https://news.yahoo.com/2026-world-cup-betting-odds-for-every-knockout-stage-team-to-win-it-all-141109939.html",
+    "https://sports.betmgm.com/en/blog/world-cup/fifa-world-cup-odds-to-win-bm16"
+  ]
+}

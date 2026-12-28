@@ -1,0 +1,8 @@
+{
+  "probability": 0.57,
+  "reasoning": "Spain's win probability is reported between 56% and 58% across multiple market sources, making them the clear favorite to defeat Argentina in the final. Given this strong consensus, the likelihood they will win the tournament is high but not certain.",
+  "citations": [
+    "https://2026worldcupodds.com/knockout-odds",
+    "https://footballfantasypro.com/en/teams/spain-odds"
+  ]
+}

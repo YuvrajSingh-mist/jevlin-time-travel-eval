@@ -1,0 +1,17 @@
+{
+  "probability": 0.45,
+  "reasoning": "As of March 1, 2026, Timothée Chalamet is a strong contender for Best Actor at the 98th Academy Awards (for his performance in Josh Safdie's *Marty Supreme*, which generated significant awards buzz in late 2025). However, Best Actor races are historically competitive with other major contenders, so without confirmed precursor sweep data in the prompt, a moderately strong but sub-50% probability is appropriate.",
+  "citations": [],
+  "searches": 0,
+  "reads": 0,
+  "results": 0,
+  "elapsed_seconds": 0.0,
+  "resolved_model": "gemini-helium",
+  "usage": {
+    "prompt_tokens": 254,
+    "completion_tokens": 115,
+    "total_tokens": 369
+  },
+  "seed": 42,
+  "reasoning_effort": "minimal"
+}

@@ -1,0 +1,22 @@
+{
+  "probability": 0.0,
+  "reasoning": "Official Federal Reserve statements and news reports confirm that at the March 17–18, 2026 FOMC meeting, the Federal Reserve voted to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent, rather than cutting rates.",
+  "citations": [
+    "https://federalreserve.gov/newsevents/pressreleases/monetary20260318a.htm",
+    "https://cnbc.com/2026/03/18/fed-interest-rate-decision-march-2026.html?taid=69bae9a2fe414600019f75c0",
+    "https://federalreserve.gov/monetarypolicy/fomcminutes20260318.htm"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "gemini-3.5-flash-lite",
+  "usage": {
+    "prompt_tokens": 2338,
+    "completion_tokens": 220,
+    "total_tokens": 2558
+  },
+  "seed": 42,
+  "reasoning_effort": "minimal"
+}

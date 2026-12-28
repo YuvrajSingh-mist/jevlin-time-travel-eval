@@ -1,0 +1,1 @@
+{"probability":0.12,"reasoning":"A rate increase at any single scheduled FOMC meeting is generally less likely than holding rates, absent clear evidence of renewed inflation or overheating. With no current economic data or market expectations supplied, I assign a low but nonzero probability to a September 2026 hike.","citations":[]}

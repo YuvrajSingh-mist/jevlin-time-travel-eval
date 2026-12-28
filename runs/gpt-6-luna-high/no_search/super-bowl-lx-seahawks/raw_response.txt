@@ -1,0 +1,1 @@
+{"probability":0.57,"reasoning":"With no current search evidence, I’d treat Seattle as having a modest chance advantage rather than as a sure winner. A single Super Bowl remains highly uncertain, so I keep the estimate fairly close to even.","citations":[]}

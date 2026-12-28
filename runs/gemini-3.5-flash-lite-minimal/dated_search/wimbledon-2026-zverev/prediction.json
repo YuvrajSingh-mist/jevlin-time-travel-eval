@@ -1,0 +1,22 @@
+{
+  "probability": 0.12,
+  "reasoning": "Alexander Zverev enters the 2026 Wimbledon tournament as a top seed and recent French Open champion, but grass has historically been his least comfortable surface. He faces tough competition from heavy favorite and defending champion Jannik Sinner, as well as grass-court expert Novak Djokovic.",
+  "citations": [
+    "https://sports.yahoo.com/articles/wimbledon-2026-men-odds-jannik-164747427.html",
+    "https://racingpost.com/sport/tennis-tips/wimbledon/2026-wimbledon-mens-singles-betting-tips-and-predictions-title-odds-avLU33n5Qsvj",
+    "https://rotowire.com/tennis/article/tennis-betting-2026-wimbledon-mens-betting-picks-odds-predictions-and-tennis-best-bets-119932"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "gemini-3.5-flash-lite",
+  "usage": {
+    "prompt_tokens": 2559,
+    "completion_tokens": 219,
+    "total_tokens": 2778
+  },
+  "seed": 42,
+  "reasoning_effort": "minimal"
+}

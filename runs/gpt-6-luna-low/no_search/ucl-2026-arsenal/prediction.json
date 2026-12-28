@@ -1,0 +1,18 @@
+{
+  "probability": 0.12,
+  "reasoning": "Without current-season results, I can only estimate from Arsenal’s general standing as a strong European club. The chance of winning is meaningfully below even odds because it also depends on reaching the final and defeating a top opponent.",
+  "citations": [],
+  "searches": 0,
+  "reads": 0,
+  "results": 0,
+  "elapsed_seconds": 0.0,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 198,
+    "completion_tokens": 321,
+    "total_tokens": 519,
+    "reasoning_tokens": 253
+  },
+  "seed": 42,
+  "reasoning_effort": "low"
+}

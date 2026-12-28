@@ -1,0 +1,22 @@
+{
+  "probability": 0.05,
+  "reasoning": "Although Timothée Chalamet was an early-season frontrunner for his role in Marty Supreme, late-season momentum shifted significantly toward Michael B. Jordan for Sinners after major wins like the Actor Awards (SAG). Major industry pundits and forecasters widely agreed that Chalamet's campaign faded down the stretch.",
+  "citations": [
+    "https://variety.com/lists/2026-oscars-best-actor-predictions",
+    "https://latimes.com/entertainment-arts/awards/story/2026-03-11/2026-oscars-predictions-picture-actor-actress-director-more",
+    "https://vanityfair.com/hollywood/story/oscar-winner-predictions-2026"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "gemini-3.5-flash-lite",
+  "usage": {
+    "prompt_tokens": 2638,
+    "completion_tokens": 184,
+    "total_tokens": 2822
+  },
+  "seed": 42,
+  "reasoning_effort": "minimal"
+}

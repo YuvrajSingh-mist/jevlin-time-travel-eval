@@ -1,0 +1,21 @@
+{
+  "probability": 0.06,
+  "reasoning": "As of July 1, Zverev was a contender but not a likely winner: pre-tournament odds listed him at 14-1, while his poor grass record and lack of a Wimbledon quarterfinal appearance were notable concerns. That supports a low single-digit probability, around 6%.",
+  "citations": [
+    "https://racingpost.com/sport/tennis-tips/wimbledon/2026-wimbledon-mens-singles-betting-tips-and-predictions-title-odds-avLU33n5Qsvj"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 1754,
+    "completion_tokens": 278,
+    "total_tokens": 2032,
+    "reasoning_tokens": 149
+  },
+  "seed": 42,
+  "reasoning_effort": "low"
+}

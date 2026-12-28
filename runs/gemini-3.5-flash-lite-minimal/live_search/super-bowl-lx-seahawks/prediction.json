@@ -1,0 +1,21 @@
+{
+  "probability": 0.65,
+  "reasoning": "The Seattle Seahawks enter Super Bowl LX as the betting favorites (-4.5 to -225) against the New England Patriots. Furthermore, ESPN's Football Power Index gives the Seahawks roughly a 60% chance to win outright.",
+  "citations": [
+    "http://espn.com/espn/betting/story/_/id/47692869/super-bowl-60-betting-odds-spreads-lines-totals-new-england-patriots-seattle-seahawks-preview-trends-champions-mvp",
+    "https://espn.com/nfl/story/_/id/47684830/seahawks-patriots-super-bowl-2026-lx-predictions-picks-odds-stats"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "gemini-3.5-flash-lite",
+  "usage": {
+    "prompt_tokens": 2981,
+    "completion_tokens": 189,
+    "total_tokens": 3170
+  },
+  "seed": 42,
+  "reasoning_effort": "minimal"
+}

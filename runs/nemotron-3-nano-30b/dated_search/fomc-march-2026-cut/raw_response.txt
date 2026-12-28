@@ -1,0 +1,8 @@
+{
+  "probability": 0.15,
+  "reasoning": "The JPMorgan outlook states the Fed is expected to remain on hold through the first half of 2026, making a March cut unlikely, while other sources only penciled in later‑year cuts and note considerable uncertainty.",
+  "citations": [
+    "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/market-updates/on-the-minds-of-investors/what-is-next-for-the-federal-reserve",
+    "https://livemint.com/global/the-fed-pencils-in-2-rate-cuts-anything-could-happen/amp-11742439538453.html"
+  ]
+}

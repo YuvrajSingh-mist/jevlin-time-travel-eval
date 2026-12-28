@@ -1,0 +1,8 @@
+{
+  "probability": 0.12,
+  "reasoning": "Recent predictions from Variety, Vanity Fair, and The New York Times indicate that Chalamet's momentum has faded and he is unlikely to win, with Michael B. Jordan and Leonardo DiCaprio emerging as stronger contenders.",
+  "citations": [
+    "https://variety.com/lists/2026-oscars-best-actor-predictions",
+    "https://vanityfair.com/hollywood/story/oscar-winner-predictions-2026"
+  ]
+}

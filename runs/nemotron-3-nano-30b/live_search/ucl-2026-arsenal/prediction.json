@@ -1,0 +1,25 @@
+{
+  "probability": 0.0,
+  "reasoning": "The 2026 UEFA Champions League final was played on 30 May 2026, ending 1-1 after extra time, with Paris Saint-Germain winning 4-3 on penalties, meaning Arsenal did not win the final.",
+  "citations": [
+    "https://en.wikipedia.org/wiki/2026%20UEFA%20Champions%20League%20final",
+    "https://aljazeera.com/sports/2026/5/30/psg-beat-arsenal-to-win-back-to-back-champions-league-titles-after-shootout",
+    "https://olympics.com/en/news/football-uefa-mens-champions-league-final-2026-arsenal-psg-results",
+    "https://reuters.com/sports/soccer/psg-retain-champions-league-title-with-shoot-out-win-over-arsenal-2026-05-30",
+    "https://espn.com/soccer/match/_/gameId/401862897/arsenal-paris-saint-germain"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "usage": {
+    "prompt_tokens": 2808,
+    "completion_tokens": 436,
+    "total_tokens": 3244,
+    "reasoning_tokens": 161
+  },
+  "seed": 42,
+  "reasoning_effort": null
+}

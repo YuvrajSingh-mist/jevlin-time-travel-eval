@@ -1,0 +1,21 @@
+{
+  "probability": 0.48,
+  "reasoning": "Arsenal has advanced to the 2026 UEFA Champions League final to face defending champions Paris Saint-Germain on May 30, 2026. Given that it is a single-match final against a formidable PSG side that won the previous year, the match is closely contested, leaving Arsenal with roughly an even chance of winning.",
+  "citations": [
+    "https://foxsports.com/articles/soccer/what-to-know-about-the-2026-champions-league-final",
+    "https://the42.ie/psg-champions-league-luis-enrique-arsenal-7032731-May2026"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "gemini-3.5-flash-lite",
+  "usage": {
+    "prompt_tokens": 2704,
+    "completion_tokens": 161,
+    "total_tokens": 2865
+  },
+  "seed": 42,
+  "reasoning_effort": "minimal"
+}

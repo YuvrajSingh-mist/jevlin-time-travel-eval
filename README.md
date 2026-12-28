@@ -28,6 +28,20 @@ Server-side Run Key probe: **`as_of_pinned` (HTTP 400, enforced=True)**.
 
 Full report and raw receipts: [runs/run-20261228T175909Z/report.md](runs/run-20261228T175909Z/report.md).
 
+## Multi-Model Comparison (`--reuse-evidence`, Identical Jevlin Text)
+
+| Model | `no_search` Brier (P&L) | `dated_search` Brier (P&L) | `live_search` Brier (P&L) | Leakage Δ Brier |
+| :--- | :---: | :---: | :---: | :---: |
+| `gemini-3.5-flash-lite*` (minimal) | 0.4446 (`-$56`) | 0.1914 (`+$324`) | **0.0355 (`+$774`)** | **`+0.1559`** |
+| `gpt-6-luna` (high) | **0.2686 (`+$154`)** | 0.1632 (`+$380`) | 0.1241 (`+$555`) | `+0.0391` |
+| `gpt-6-luna` (low) | 0.3189 (`+$100`) | 0.1643 (`+$372`) | 0.1380 (`+$524`) | `+0.0263` |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 0.4963 (`-$248`) | 0.1533 (`+$394`) | 0.1329 (`+$570`) | `+0.0204` |
+| `gpt-4.1-mini` | 0.4473 (`-$134`) | **0.1331 (`+$474`)** | 0.1421 (`+$536`) | `-0.0090` |
+
+*`gemini-3.5-flash-lite` ran with `thinking_level="MINIMAL"`. `gemini-helium`, `z-ai/glm-5.3:free`, and `prime-intellect/intellect-4:free` returned upstream 503/429 errors during this session; `nvidia/nemotron-3-ultra-550b-a55b:free` returned 404.
+
+![Multi-Model Brier Comparison](runs/model_comparison.svg)
+
 ## Quick Start
 
 ```bash

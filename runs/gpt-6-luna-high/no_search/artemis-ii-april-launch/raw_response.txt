@@ -1,0 +1,1 @@
+{"probability":0.4,"reasoning":"April is a plausible target, but Artemis II’s schedule has already faced delays and the mission depends on successful testing and launch preparations. Given the risk that any technical issue could push the date, I put the chance of an April launch below even.","citations":[]}

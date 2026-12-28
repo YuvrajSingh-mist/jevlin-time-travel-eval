@@ -1,0 +1,21 @@
+{
+  "probability": 0.6,
+  "reasoning": "As of the briefing date, Seattle was a modest favorite over New England: ESPN reported an opening spread of Seahawks -3.5 and an FPI win probability of about 60%. That makes a Seahawks victory more likely than not, but far from certain in a single game.",
+  "citations": [
+    "https://espn.com/nfl/story/_/id/47684830/seahawks-patriots-super-bowl-2026-lx-predictions-picks-odds-stats"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 2656,
+    "completion_tokens": 247,
+    "total_tokens": 2903,
+    "reasoning_tokens": 127
+  },
+  "seed": 42,
+  "reasoning_effort": "low"
+}

@@ -1,0 +1,1 @@
+{"probability": 0.5, "reasoning": "Without specific search evidence regarding macroeconomic data in early 2026, the probability of a Federal Reserve rate cut at the March 2026 FOMC meeting is estimated as a coin toss based on historical rate-cut cycles and prevailing inflation/employment uncertainties.", "citations": []}

@@ -1,0 +1,18 @@
+{
+  "probability": 0.15,
+  "reasoning": "Arsenal are strong enough to be credible Champions League contenders, but winning requires both reaching the final and beating the other finalist. Without current bracket or finalist information, I estimate a modest overall chance rather than treating their participation as certain.",
+  "citations": [],
+  "searches": 0,
+  "reads": 0,
+  "results": 0,
+  "elapsed_seconds": 0.0,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 198,
+    "completion_tokens": 738,
+    "total_tokens": 936,
+    "reasoning_tokens": 662
+  },
+  "seed": 42,
+  "reasoning_effort": "high"
+}

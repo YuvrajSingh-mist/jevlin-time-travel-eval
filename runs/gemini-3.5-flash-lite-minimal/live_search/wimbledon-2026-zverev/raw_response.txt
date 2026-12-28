@@ -1,0 +1,1 @@
+{"probability": 0.0, "reasoning": "Alexander Zverev reached the final of the 2026 Wimbledon Men's Singles championship but lost to Jannik Sinner in four sets (3 sets to 1). Therefore, he did not win the title.", "citations": ["https://kalshi.com/markets/kxatp/mens-tournament-winner/kxatp-26wim", "https://polycopy.app/polymarket-wimbledon"]}

@@ -1,0 +1,1 @@
+{"probability":0.35,"reasoning":"Chalamet is a plausible contender, given his recent Oscar recognition and the prominent lead role in Marty Supreme. Without current awards-season evidence, though, the field and voting outcome are too uncertain to make him a clear favorite.","citations":[]}

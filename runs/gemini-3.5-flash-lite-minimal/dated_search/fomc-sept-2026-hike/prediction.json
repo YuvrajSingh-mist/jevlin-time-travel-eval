@@ -1,0 +1,22 @@
+{
+  "probability": 0.35,
+  "reasoning": "Although the Fed held rates steady in July by a 9-3 vote with notable hawkish dissents and market pricing gives some probability to a hike, the committee has held rates steady for five consecutive meetings and Chairman Kevin Warsh's leadership has opted for caution. With officials awaiting further clarity on inflation and employment before making a move, a September rate hike remains less likely than a continued pause.",
+  "citations": [
+    "https://finance.yahoo.com/economy/policy/articles/treasuries-jolted-fed-hold-trims-181549130.html",
+    "https://cnbc.com/2026/08/05/feds-kashkari-says-now-is-the-time-to-start-slowly-moving-rates-up.html",
+    "https://investing.com/analysis/fed-holds-rates-but-hawkish-dissent-strengthens-the-case-for-september-hike-200684828"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "gemini-3.5-flash-lite",
+  "usage": {
+    "prompt_tokens": 2319,
+    "completion_tokens": 238,
+    "total_tokens": 2557
+  },
+  "seed": 42,
+  "reasoning_effort": "minimal"
+}

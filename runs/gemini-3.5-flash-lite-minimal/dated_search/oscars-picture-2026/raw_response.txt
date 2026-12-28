@@ -1,0 +1,8 @@
+{
+  "probability": 0.95,
+  "reasoning": "Industry consensus and awards trackers heavily favor 'One Battle After Another' as the dominant frontrunner to win Best Picture at the 98th Academy Awards. Paul Thomas Anderson's film leads critical predictions and precursor tracking by a wide margin.",
+  "citations": [
+    "https://thewrap.com/awards-tracker",
+    "https://latimes.com/entertainment-arts/awards/story/2025-09-24/2026-oscar-predictions-best-picture"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "probability": 0.96,
+  "reasoning": "As of the briefing date, One Battle After Another is a dominant Best Picture favorite: TheWrap’s tracker gives it 99%, and the Los Angeles Times describes it as the consensus pick over Sinners. The race is not certain, but the available predictions strongly favor a win.",
+  "citations": [
+    "https://thewrap.com/awards-tracker",
+    "https://latimes.com/entertainment-arts/awards/story/2025-09-24/2026-oscar-predictions-best-picture"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 2545,
+    "completion_tokens": 278,
+    "total_tokens": 2823,
+    "reasoning_tokens": 154
+  },
+  "seed": 42,
+  "reasoning_effort": "high"
+}

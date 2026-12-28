@@ -1,0 +1,17 @@
+{
+  "probability": 0.15,
+  "reasoning": "NASA's Artemis II mission has faced ongoing technical delays, particularly with heat shield evaluation and life support systems, pushing the targeted launch schedule out. While April 2026 was previously considered as a possibility, subsequent schedule adjustments and readiness reviews make a launch by that specific month unlikely.",
+  "citations": [],
+  "searches": 0,
+  "reads": 0,
+  "results": 0,
+  "elapsed_seconds": 0.0,
+  "resolved_model": "gemini-3.5-flash-lite",
+  "usage": {
+    "prompt_tokens": 208,
+    "completion_tokens": 77,
+    "total_tokens": 285
+  },
+  "seed": 42,
+  "reasoning_effort": "minimal"
+}

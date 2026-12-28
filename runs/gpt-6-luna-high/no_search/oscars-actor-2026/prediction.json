@@ -1,0 +1,18 @@
+{
+  "probability": 0.35,
+  "reasoning": "Chalamet is a plausible contender, given his recent Oscar recognition and the prominent lead role in Marty Supreme. Without current awards-season evidence, though, the field and voting outcome are too uncertain to make him a clear favorite.",
+  "citations": [],
+  "searches": 0,
+  "reads": 0,
+  "results": 0,
+  "elapsed_seconds": 0.0,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 208,
+    "completion_tokens": 507,
+    "total_tokens": 715,
+    "reasoning_tokens": 438
+  },
+  "seed": 42,
+  "reasoning_effort": "high"
+}

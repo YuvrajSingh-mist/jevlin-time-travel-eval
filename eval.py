@@ -15,6 +15,7 @@ from collections.abc import Mapping
 from dataclasses import fields, is_dataclass
 from datetime import datetime, timedelta, timezone
 from enum import Enum
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -204,13 +205,32 @@ def verify_run_key_pin(trainer: Client, sample_q: dict[str, Any], out_dir: Path)
             trainer.run_keys.revoke(minted.info.id)
 
 
+def _extract_usage(resp: Any) -> dict[str, Any]:
+    usage = getattr(resp, "usage", None)
+    if usage is None:
+        return {}
+    out: dict[str, Any] = {
+        "prompt_tokens": getattr(usage, "prompt_tokens", None),
+        "completion_tokens": getattr(usage, "completion_tokens", None),
+        "total_tokens": getattr(usage, "total_tokens", None),
+    }
+    comp_details = getattr(usage, "completion_tokens_details", None)
+    if comp_details is not None:
+        out["reasoning_tokens"] = getattr(comp_details, "reasoning_tokens", None)
+    return {k: v for k, v in out.items() if v is not None}
+
+
 def call_llm(
     llm: Any,
     model: str,
     question: dict[str, Any],
     condition: str,
     evidence_text: str,
-) -> tuple[dict[str, Any], str]:
+    reasoning_effort: str | None = None,
+    seed: int | None = 42,
+    retries: int = 3,
+    retry_delay: float = 4.0,
+) -> tuple[dict[str, Any], str, dict[str, Any]]:
     user_parts = [
         f"Briefing date (as_of): {question['as_of']}",
         f"Question: {question['question']}",
@@ -224,14 +244,54 @@ def call_llm(
         {"role": "system", "content": SYSTEM_PROMPT},
         {"role": "user", "content": "\n\n".join(user_parts)},
     ]
-    resp = llm.chat.completions.create(
-        model=model,
-        messages=messages,
-        temperature=0,
-    )
-    raw = resp.choices[0].message.content or ""
-    parsed = parse_prediction_json(raw)
-    return parsed, raw
+
+    kwargs: dict[str, Any] = {
+        "model": model,
+        "messages": messages,
+    }
+    # Reasoning models often reject non-default temperature; only pass temperature=0 when not forcing high/low reasoning.
+    if not reasoning_effort or reasoning_effort in ("none", "minimal"):
+        kwargs["temperature"] = 0
+    if seed is not None:
+        kwargs["seed"] = seed
+    if reasoning_effort:
+        kwargs["reasoning_effort"] = reasoning_effort
+
+    last_err: Exception | None = None
+    for attempt in range(retries):
+        try:
+            resp = llm.chat.completions.create(**kwargs)
+            raw = resp.choices[0].message.content or ""
+            parsed = parse_prediction_json(raw)
+            call_meta = {
+                "resolved_model": getattr(resp, "model", model),
+                "usage": _extract_usage(resp),
+                "seed": kwargs.get("seed"),
+                "reasoning_effort": reasoning_effort,
+            }
+            return parsed, raw, call_meta
+        except Exception as err:
+            last_err = err
+            msg = str(err).lower()
+            # Graceful fallbacks for provider parameter quirks
+            if "seed" in msg and "seed" in kwargs:
+                kwargs.pop("seed", None)
+                continue
+            if "temperature" in msg and "temperature" in kwargs:
+                kwargs.pop("temperature", None)
+                continue
+            if ("rate" in msg or "429" in msg or "quota" in msg or "overloaded" in msg) and attempt < retries - 1:
+                wait = retry_delay * (attempt + 1)
+                print(f"    rate-limited/retryable ({err.__class__.__name__}), sleeping {wait:.0f}s...", flush=True)
+                time.sleep(wait)
+                continue
+            if "json" in msg or "could not parse" in msg or "out of range" in msg:
+                if attempt < retries - 1:
+                    time.sleep(1.5)
+                    continue
+            raise
+    assert last_err is not None
+    raise last_err
 
 
 def write_report(run_dir: Path, manifest: dict[str, Any], summary: dict[str, Any]) -> None:
@@ -315,6 +375,9 @@ def main() -> None:
     parser.add_argument("--evidence-only", action="store_true", help="Fetch & save Jevlin evidence without calling an LLM")
     parser.add_argument("--reuse-evidence", type=Path, help="Reuse saved search.json/reads.json from a previous run dir (no Jevlin calls)")
     parser.add_argument("--run-name", help="Optional custom folder name under runs/")
+    parser.add_argument("--reasoning-effort", choices=["none", "minimal", "low", "medium", "high"], help="Optional reasoning_effort / thinking level")
+    parser.add_argument("--seed", type=int, default=42, help="Decoding seed for reproducibility (default: 42)")
+    parser.add_argument("--sleep", type=float, default=0.0, help="Seconds to sleep between LLM calls (useful for free-tier RPM limits)")
     parser.add_argument("--skip-probe", action="store_true", help="Skip the run-key as_of_pinned probe")
     args = parser.parse_args()
 
@@ -355,6 +418,9 @@ def main() -> None:
         "recorded_at": datetime.now(timezone.utc).isoformat(),
         "mode": "evidence_only" if args.evidence_only else "llm_eval",
         "model": args.model,
+        "reasoning_effort": args.reasoning_effort,
+        "seed": args.seed,
+        "system_prompt_sha256": hashlib.sha256(SYSTEM_PROMPT.encode("utf-8")).hexdigest(),
         "provider": args.provider,
         "reused_evidence_from": str(args.reuse_evidence) if args.reuse_evidence else None,
         "conditions": selected,
@@ -408,11 +474,18 @@ def main() -> None:
                 print(f"  {q['id']}: results={meta['results']} reads={meta['reads']} ({meta['elapsed_seconds']}s)", flush=True)
                 continue
 
-            pred, raw = call_llm(llm, args.model, q, cond, evidence_text)
+            pred, raw, call_meta = call_llm(
+                llm, args.model, q, cond, evidence_text,
+                reasoning_effort=args.reasoning_effort,
+                seed=args.seed,
+            )
             pred.update(meta)
+            pred.update(call_meta)
             save_json(q_dir / "prediction.json", pred)
             (q_dir / "raw_response.txt").write_text(raw + "\n")
             print(f"  {q['id']}: p={pred['probability']:.2f} (outcome={q['outcome']})", flush=True)
+            if args.sleep > 0:
+                time.sleep(args.sleep)
 
     manifest["complete"] = True
     save_json(out / "manifest.json", manifest)

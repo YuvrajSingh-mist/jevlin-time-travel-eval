@@ -1,0 +1,22 @@
+{
+  "probability": 0.62,
+  "reasoning": "Chalamet appears to be the front-runner: he has won the Critics Choice and Golden Globe, and the January predictions place him among the two leading contenders. The race is not secure, with DiCaprio and other nominees having plausible paths and Chalamet’s youth potentially counting against him with Oscar voters.",
+  "citations": [
+    "https://nytimes.com/2026/01/28/movies/oscars-best-actor-timothee-chalamet-leonardo-dicaprio-michael-b-jordan.html",
+    "https://awardswatch.com/final-2026-oscar-predictions-best-actor"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 2243,
+    "completion_tokens": 290,
+    "total_tokens": 2533,
+    "reasoning_tokens": 143
+  },
+  "seed": 42,
+  "reasoning_effort": "low"
+}

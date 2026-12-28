@@ -30,7 +30,7 @@ def load_runs() -> list[dict]:
         summary = json.loads(s_path.read_text())
         if not summary.get("conditions"):
             continue
-        rows.append({"dir": d.name, "model": manifest["model"], "summary": summary})
+        rows.append({"dir": d.name, "model": manifest["model"], "effort": manifest.get("reasoning_effort"), "summary": summary})
     return rows
 
 
@@ -96,6 +96,8 @@ def render_comparison_svg(runs: list[dict], out_path: Path) -> None:
                 f'font-weight="700" fill="#0f172a">{val:.2f}</text>'
             )
         short_label = r["model"].split("/")[-1].replace(":free", "")
+        if r.get("effort"):
+            short_label += f" ({r['effort']})"
         lines.append(
             f'<text x="{gcx:.1f}" y="{pad_t + plot_h + 24}" text-anchor="middle" font-size="12" '
             f'font-weight="600" fill="#0f172a">{html.escape(short_label)}</text>'
@@ -134,7 +136,8 @@ def main() -> None:
                 cells.append("—")
         gap = r["summary"].get("gaps", {}).get("search_leakage_brier_delta")
         gap_str = f"{gap:+.4f}" if gap is not None else "—"
-        lines.append(f"| `{r['model']}` | {cells[0]} | {cells[1]} | {cells[2]} | {gap_str} |")
+        m_label = f"`{r['model']}`" + (f" ({r['effort']})" if r.get("effort") else "")
+        lines.append(f"| {m_label} | {cells[0]} | {cells[1]} | {cells[2]} | {gap_str} |")
     lines += ["", "![Multi-Model Brier Comparison](model_comparison.svg)", ""]
     (RUNS_DIR / "comparison.md").write_text("\n".join(lines) + "\n")
     render_comparison_svg(runs, RUNS_DIR / "model_comparison.svg")

@@ -1,0 +1,1 @@
+{"probability":0.15,"reasoning":"Arsenal are strong enough to be credible Champions League contenders, but winning requires both reaching the final and beating the other finalist. Without current bracket or finalist information, I estimate a modest overall chance rather than treating their participation as certain.","citations":[]}

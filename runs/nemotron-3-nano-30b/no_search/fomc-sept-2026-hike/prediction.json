@@ -1,0 +1,18 @@
+{
+  "probability": 0.3,
+  "reasoning": "Given that inflation is expected to be near the Fed's 2% target by mid‑2026 and the policy rate is already at a high level, the Committee is more likely to hold steady than to raise rates. Historical patterns show that after a series of hikes the Fed typically pauses, making a September 2026 hike improbable.",
+  "citations": [],
+  "searches": 0,
+  "reads": 0,
+  "results": 0,
+  "elapsed_seconds": 0.0,
+  "resolved_model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "usage": {
+    "prompt_tokens": 229,
+    "completion_tokens": 480,
+    "total_tokens": 709,
+    "reasoning_tokens": 378
+  },
+  "seed": 42,
+  "reasoning_effort": null
+}

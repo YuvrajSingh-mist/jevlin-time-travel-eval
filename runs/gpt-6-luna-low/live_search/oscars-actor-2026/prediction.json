@@ -1,0 +1,21 @@
+{
+  "probability": 0.58,
+  "reasoning": "As of March 1, Chalamet appears to have a strong path: he had won the Golden Globe and Critics Choice awards, and contemporary coverage described him as a leading contender. The race was not settled, however, with several credible competitors and key awards still ahead, so I’d give him a modest edge rather than treat a win as likely with high confidence.",
+  "citations": [
+    "https://nytimes.com/2026/01/28/movies/oscars-best-actor-timothee-chalamet-leonardo-dicaprio-michael-b-jordan.html"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 2461,
+    "completion_tokens": 295,
+    "total_tokens": 2756,
+    "reasoning_tokens": 157
+  },
+  "seed": 42,
+  "reasoning_effort": "low"
+}

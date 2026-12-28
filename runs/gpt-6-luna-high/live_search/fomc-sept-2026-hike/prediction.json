@@ -1,0 +1,22 @@
+{
+  "probability": 1.0,
+  "reasoning": "The supplied Federal Reserve statement says the FOMC voted to raise the federal funds rate target range by 0.25 percentage point at its September 15–16 meeting. The minutes likewise confirm that members agreed to the increase.",
+  "citations": [
+    "https://federalreserve.gov/monetarypolicy/files/monetary20260916a1.pdf",
+    "https://federalreserve.gov/monetarypolicy/fomcminutes20260916.htm"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 2076,
+    "completion_tokens": 251,
+    "total_tokens": 2327,
+    "reasoning_tokens": 138
+  },
+  "seed": 42,
+  "reasoning_effort": "high"
+}

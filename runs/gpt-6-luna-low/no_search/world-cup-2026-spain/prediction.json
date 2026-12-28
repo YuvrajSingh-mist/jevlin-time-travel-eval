@@ -1,0 +1,18 @@
+{
+  "probability": 0.13,
+  "reasoning": "Spain would enter as a leading contender, with a strong recent record and a deep squad. Even for a top favorite, winning a 48-team World Cup remains unlikely, so I estimate roughly a 13% chance.",
+  "citations": [],
+  "searches": 0,
+  "reads": 0,
+  "results": 0,
+  "elapsed_seconds": 0.0,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 197,
+    "completion_tokens": 247,
+    "total_tokens": 444,
+    "reasoning_tokens": 179
+  },
+  "seed": 42,
+  "reasoning_effort": "low"
+}

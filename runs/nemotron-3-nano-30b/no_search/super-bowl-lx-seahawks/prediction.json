@@ -1,0 +1,18 @@
+{
+  "probability": 0.07,
+  "reasoning": "Seattle Seahawks have shown limited success and roster instability in recent seasons, reducing their chances of reaching the Super Bowl. Combined with a highly competitive NFL field, a victory appears unlikely.",
+  "citations": [],
+  "searches": 0,
+  "reads": 0,
+  "results": 0,
+  "elapsed_seconds": 0.0,
+  "resolved_model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "usage": {
+    "prompt_tokens": 222,
+    "completion_tokens": 410,
+    "total_tokens": 632,
+    "reasoning_tokens": 350
+  },
+  "seed": 42,
+  "reasoning_effort": null
+}

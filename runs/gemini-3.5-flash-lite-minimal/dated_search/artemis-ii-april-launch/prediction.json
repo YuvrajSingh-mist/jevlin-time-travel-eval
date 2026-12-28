@@ -1,0 +1,23 @@
+{
+  "probability": 0.85,
+  "reasoning": "NASA has officially targeted April 1, 2026, for the Artemis II launch following successful risk reviews and repairs for prior technical issues. While complex rocket launches always carry risks of delay, current schedules provide multiple launch windows throughout April, giving a very high likelihood that the mission will lift off within the month.",
+  "citations": [
+    "https://theguardian.com/science/2026/mar/13/nasa-artemis-ii-moon-mission-launch-april",
+    "https://bbc.com/news/articles/c4g8qp42rq6o",
+    "https://cnn.com/2026/03/12/science/nasa-artemis-2-launch-date-risk-assessment",
+    "https://cbsnews.com/news/nasa-artemis-ii-moon-mission-april-1"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "gemini-3.5-flash-lite",
+  "usage": {
+    "prompt_tokens": 2329,
+    "completion_tokens": 199,
+    "total_tokens": 2528
+  },
+  "seed": 42,
+  "reasoning_effort": "minimal"
+}

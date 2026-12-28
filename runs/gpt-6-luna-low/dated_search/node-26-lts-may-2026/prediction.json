@@ -1,0 +1,22 @@
+{
+  "probability": 0.01,
+  "reasoning": "Node.js 26 would follow the established schedule: even-numbered releases are promoted to LTS roughly six months after their April release, around October—not before June 1. The announced schedule change begins with Node.js 27, so it does not make an early LTS promotion for 26 likely.",
+  "citations": [
+    "https://github.com/nodejs/Release?tab=readme-ov-file",
+    "https://nodejs.org/en/blog/announcements/evolving-the-nodejs-release-schedule"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 2525,
+    "completion_tokens": 261,
+    "total_tokens": 2786,
+    "reasoning_tokens": 140
+  },
+  "seed": 42,
+  "reasoning_effort": "low"
+}

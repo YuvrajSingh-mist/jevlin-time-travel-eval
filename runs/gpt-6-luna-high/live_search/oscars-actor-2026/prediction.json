@@ -1,0 +1,21 @@
+{
+  "probability": 0.43,
+  "reasoning": "As of the briefing date, Chalamet was a serious contender for “Marty Supreme,” but the race also included plausible alternatives such as Leonardo DiCaprio and Michael B. Jordan. I’d put his chances below even: strong enough to be a leading possibility, but not a certainty in a competitive category.",
+  "citations": [
+    "https://nytimes.com/2026/01/28/movies/oscars-best-actor-timothee-chalamet-leonardo-dicaprio-michael-b-jordan.html"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 2461,
+    "completion_tokens": 1193,
+    "total_tokens": 3654,
+    "reasoning_tokens": 1055
+  },
+  "seed": 42,
+  "reasoning_effort": "high"
+}

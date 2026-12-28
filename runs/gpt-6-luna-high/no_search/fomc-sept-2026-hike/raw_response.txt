@@ -1,0 +1,1 @@
+{"probability":0.12,"reasoning":"With no current inflation, labor-market, or Fed-communications evidence, a hike at a single scheduled meeting is less likely than a hold or cut. I assign a modest probability because unexpected inflation or strong activity could still prompt renewed tightening.","citations":[]}

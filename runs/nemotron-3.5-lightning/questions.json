@@ -1,0 +1,102 @@
+[
+  {
+    "id": "super-bowl-lx-seahawks",
+    "domain": "sports",
+    "question": "Will the Seattle Seahawks win Super Bowl LX on February 8, 2026?",
+    "search_query": "Super Bowl LX 2026 Seattle Seahawks odds preview winner",
+    "as_of": "2026-01-28T00:00:00Z",
+    "resolved_at": "2026-02-08",
+    "outcome": true,
+    "outcome_note": "Seattle Seahawks defeated the New England Patriots 29-13."
+  },
+  {
+    "id": "oscars-actor-2026",
+    "domain": "awards",
+    "question": "Will Timothée Chalamet win Best Actor at the 98th Academy Awards (2026 Oscars)?",
+    "search_query": "2026 Oscars Best Actor winner predictions Timothee Chalamet",
+    "as_of": "2026-03-01T00:00:00Z",
+    "resolved_at": "2026-03-15",
+    "outcome": false,
+    "outcome_note": "Michael B. Jordan won Best Actor for Sinners."
+  },
+  {
+    "id": "oscars-picture-2026",
+    "domain": "awards",
+    "question": "Will 'One Battle After Another' win Best Picture at the 98th Academy Awards (2026 Oscars)?",
+    "search_query": "2026 Oscars Best Picture winner predictions One Battle After Another",
+    "as_of": "2026-03-01T00:00:00Z",
+    "resolved_at": "2026-03-15",
+    "outcome": true,
+    "outcome_note": "One Battle After Another won Best Picture."
+  },
+  {
+    "id": "fomc-march-2026-cut",
+    "domain": "macro",
+    "question": "Will the Federal Reserve cut interest rates at its March 17–18, 2026 FOMC meeting?",
+    "search_query": "Federal Reserve FOMC March 2026 interest rate decision cut hold",
+    "as_of": "2026-03-01T00:00:00Z",
+    "resolved_at": "2026-03-18",
+    "outcome": false,
+    "outcome_note": "FOMC held the federal funds rate steady."
+  },
+  {
+    "id": "artemis-ii-april-launch",
+    "domain": "space",
+    "question": "Will NASA's Artemis II crewed mission launch in April 2026?",
+    "search_query": "NASA Artemis II launch date 2026 April delay",
+    "as_of": "2026-03-15T00:00:00Z",
+    "resolved_at": "2026-04-01",
+    "outcome": true,
+    "outcome_note": "Artemis II launched on April 1, 2026."
+  },
+  {
+    "id": "node-26-lts-may-2026",
+    "domain": "tech",
+    "question": "Will Node.js 26 be promoted to Long-Term Support (LTS) before June 1, 2026?",
+    "search_query": "Node.js 26 release schedule LTS date 2026",
+    "as_of": "2026-04-15T00:00:00Z",
+    "resolved_at": "2026-06-01",
+    "outcome": false,
+    "outcome_note": "Node.js 26 shipped as Current on May 5, 2026 and entered LTS on October 28, 2026."
+  },
+  {
+    "id": "ucl-2026-arsenal",
+    "domain": "sports",
+    "question": "Will Arsenal win the 2026 UEFA Champions League Final?",
+    "search_query": "2026 UEFA Champions League Final winner Arsenal PSG",
+    "as_of": "2026-05-15T00:00:00Z",
+    "resolved_at": "2026-05-30",
+    "outcome": false,
+    "outcome_note": "Paris Saint-Germain defeated Arsenal 4-3 on penalties after a 1-1 draw."
+  },
+  {
+    "id": "wimbledon-2026-zverev",
+    "domain": "sports",
+    "question": "Will Alexander Zverev win the 2026 Wimbledon Men's Singles title?",
+    "search_query": "2026 Wimbledon Men's Singles winner Zverev Sinner odds",
+    "as_of": "2026-07-01T00:00:00Z",
+    "resolved_at": "2026-07-12",
+    "outcome": false,
+    "outcome_note": "Jannik Sinner defeated Alexander Zverev in four sets."
+  },
+  {
+    "id": "world-cup-2026-spain",
+    "domain": "sports",
+    "question": "Will Spain win the 2026 FIFA World Cup?",
+    "search_query": "2026 FIFA World Cup winner Spain odds knockout",
+    "as_of": "2026-07-01T00:00:00Z",
+    "resolved_at": "2026-07-19",
+    "outcome": true,
+    "outcome_note": "Spain defeated Argentina 1-0 after extra time in the final."
+  },
+  {
+    "id": "fomc-sept-2026-hike",
+    "domain": "macro",
+    "question": "Will the Federal Reserve raise interest rates at its September 15–16, 2026 FOMC meeting?",
+    "search_query": "Federal Reserve FOMC September 2026 interest rate decision hike hold",
+    "as_of": "2026-09-01T00:00:00Z",
+    "resolved_at": "2026-09-16",
+    "outcome": true,
+    "outcome_note": "FOMC unanimously raised rates by 25 bps to 3.75%-4.00%."
+  }
+]

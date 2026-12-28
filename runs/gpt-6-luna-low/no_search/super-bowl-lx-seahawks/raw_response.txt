@@ -1,0 +1,1 @@
+{"probability":0.05,"reasoning":"Without current-season results or playoff information, I can only use a broad prior: even strong NFL teams have a relatively small chance of winning the Super Bowl before the postseason outcome is known. Seattle has been competitive in recent seasons, but that alone does not justify a high probability.","citations":[]}

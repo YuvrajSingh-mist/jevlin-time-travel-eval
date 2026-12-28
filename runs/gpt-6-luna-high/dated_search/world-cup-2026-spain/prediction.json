@@ -1,0 +1,22 @@
+{
+  "probability": 0.12,
+  "reasoning": "Spain is still a strong contender, but the latest reported odds place it behind France and Argentina: ESPN lists Spain at +650, while Yahoo reports +700. Those prices imply roughly a 12–13% chance before accounting for bookmaker margin, so I estimate about 12%.",
+  "citations": [
+    "https://espn.com/espn/betting/story/_/id/48386952/espn-soccer-futbol-world-cup-betting-odds-championship-groups",
+    "https://news.yahoo.com/2026-world-cup-betting-odds-for-every-knockout-stage-team-to-win-it-all-141109939.html"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 2035,
+    "completion_tokens": 373,
+    "total_tokens": 2408,
+    "reasoning_tokens": 217
+  },
+  "seed": 42,
+  "reasoning_effort": "high"
+}

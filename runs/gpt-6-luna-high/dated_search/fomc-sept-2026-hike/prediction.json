@@ -1,0 +1,22 @@
+{
+  "probability": 0.62,
+  "reasoning": "A September hike is more likely than not: after the July hold, swaps reportedly priced roughly a 70% chance of a hike at the next meeting, and three policymakers dissented in favor of raising rates. But the July hold trimmed hike bets, and Kashkari said the September decision would depend on incoming data, so the outcome remains uncertain.",
+  "citations": [
+    "https://finance.yahoo.com/economy/policy/articles/treasuries-jolted-fed-hold-trims-181549130.html",
+    "https://cnbc.com/2026/08/05/feds-kashkari-says-now-is-the-time-to-start-slowly-moving-rates-up.html"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 2146,
+    "completion_tokens": 331,
+    "total_tokens": 2477,
+    "reasoning_tokens": 174
+  },
+  "seed": 42,
+  "reasoning_effort": "high"
+}

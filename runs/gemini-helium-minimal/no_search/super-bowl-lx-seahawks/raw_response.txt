@@ -1,0 +1,1 @@
+{"probability": 0.65, "reasoning": "As of January 28, 2026, the NFL conference championship games have concluded, and the Seattle Seahawks have advanced to Super Bowl LX against the New England Patriots. With Seattle entering as a slight favorite according to betting markets and strong late-season form, their probability of winning is above even odds.", "citations": []}

@@ -1,0 +1,8 @@
+{
+  "probability": 0.09,
+  "reasoning": "Zverev is listed at +1100 to +900 odds, implying an implied win probability of roughly 8‑10%, and the evidence shows he is a distant contender behind Sinner and Djokovic with no strong recent form or injury advantage.",
+  "citations": [
+    "https://sports.yahoo.com/articles/wimbledon-2026-men-odds-jannik-164747427.html",
+    "https://rotowire.com/tennis/article/tennis-betting-2026-wimbledon-mens-betting-picks-odds-predictions-and-tennis-best-bets-119932"
+  ]
+}

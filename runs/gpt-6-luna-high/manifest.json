@@ -1,0 +1,17 @@
+{
+  "recorded_at": "2026-12-28T18:19:06.847250+00:00",
+  "mode": "llm_eval",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "high",
+  "seed": 42,
+  "system_prompt_sha256": "b7421e86460e925624c0ba8c78d24ee962e66e3ff6975bf7c283eb8e6f600b12",
+  "provider": "keenable",
+  "reused_evidence_from": "runs/run-20261228T175909Z",
+  "conditions": [
+    "no_search",
+    "dated_search",
+    "live_search"
+  ],
+  "num_questions": 10,
+  "complete": true
+}

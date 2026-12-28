@@ -1,0 +1,22 @@
+{
+  "probability": 0.85,
+  "reasoning": "Multiple authoritative forecasts, including The Hollywood Reporter and TheWrap, project 'One Battle After Another' as the clear frontrunner with an 80% chance and a historic record of precursor wins that never lost Best Picture.",
+  "citations": [
+    "https://hollywoodreporter.com/lists/2026-oscar-winner-predictions-feinberg-forecast-awards-show/best-picture-151",
+    "https://thewrap.com/industry-news/awards/oscar-predictions-2026-one-battle-after-another-sinners-odds"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "usage": {
+    "prompt_tokens": 2408,
+    "completion_tokens": 877,
+    "total_tokens": 3285,
+    "reasoning_tokens": 725
+  },
+  "seed": 42,
+  "reasoning_effort": null
+}

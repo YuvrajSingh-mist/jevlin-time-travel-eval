@@ -1,0 +1,1 @@
+{"probability":0.0,"reasoning":"The FOMC statement says the Committee maintained its target range at 3.5%–3.75%, so it did not cut rates. One member dissented in favor of a cut, but the committee’s decision was to hold.","citations":["https://federalreserve.gov/newsevents/pressreleases/monetary20260318a.htm","https://federalreserve.gov/monetarypolicy/fomcminutes20260318.htm"]}

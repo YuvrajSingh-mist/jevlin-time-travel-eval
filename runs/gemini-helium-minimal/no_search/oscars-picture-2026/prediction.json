@@ -1,0 +1,17 @@
+{
+  "probability": 0.65,
+  "reasoning": "As of March 1, 2026, Paul Thomas Anderson's 'One Battle After Another' has emerged as the clear frontrunner for Best Picture at the 98th Academy Awards after winning top prizes across the major guild and precursor awards. While a few strong contenders remain in the race, its combination of critical acclaim, industry goodwill for Anderson, and precursor momentum makes it the favorite to win.",
+  "citations": [],
+  "searches": 0,
+  "reads": 0,
+  "results": 0,
+  "elapsed_seconds": 0.0,
+  "resolved_model": "gemini-helium",
+  "usage": {
+    "prompt_tokens": 254,
+    "completion_tokens": 102,
+    "total_tokens": 356
+  },
+  "seed": 42,
+  "reasoning_effort": "minimal"
+}

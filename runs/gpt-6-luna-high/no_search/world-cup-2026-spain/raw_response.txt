@@ -1,0 +1,1 @@
+{"probability":0.13,"reasoning":"Spain are a perennial contender and arrive with a strong generation of players, but winning a 48-team World Cup requires several high-variance knockout matches. Without current tournament results or other evidence, I estimate their chance at about 13%.","citations":[]}

@@ -1,0 +1,3 @@
+```json
+{"probability": 0.55, "reasoning": "Timothée Chalamet enters the race as a strong front-runner, having secured major precursor wins at the Golden Globes and Critics Choice Awards for his role in Marty Supreme. However, the Best Actor category features a fierce contest against formidable veterans like Leonardo DiCaprio, and historical academy skepticism toward younger actors keeps the race close.", "citations": ["https://nytimes.com/2026/01/28/movies/oscars-best-actor-timothee-chalamet-leonardo-dicaprio-michael-b-jordan.html", "https://awardswatch.com/final-2026-oscar-predictions-best-actor", "https://imdb.com/news/ni65612480"]}
+```

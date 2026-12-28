@@ -1,0 +1,8 @@
+{
+  "probability": 0.05,
+  "reasoning": "The FOMC statement and minutes indicate the Committee kept the federal funds rate unchanged at 3.5%‑3.75%, with only one member dissenting in favor of a cut. This strong consensus to hold rates steady makes a rate cut at the March 2026 meeting highly unlikely.",
+  "citations": [
+    "https://federalreserve.gov/newsevents/pressreleases/monetary20260318a.htm",
+    "https://federalreserve.gov/monetarypolicy/fomcminutes20260318.htm"
+  ]
+}

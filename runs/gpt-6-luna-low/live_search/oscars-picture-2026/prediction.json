@@ -1,0 +1,22 @@
+{
+  "probability": 0.78,
+  "reasoning": "As of March 1, the available timely evidence points toward “One Battle After Another”: it had been considered the frontrunner, and the February 28 reporting notes its Producers Guild win. “Sinners” remains a serious challenger, so the outcome is not certain.",
+  "citations": [
+    "https://latimes.com/entertainment-arts/awards/story/2026-02-28/one-battle-af",
+    "https://ew.com/2026-oscar-winner-predictions-11892744"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 2214,
+    "completion_tokens": 254,
+    "total_tokens": 2468,
+    "reasoning_tokens": 128
+  },
+  "seed": 42,
+  "reasoning_effort": "low"
+}

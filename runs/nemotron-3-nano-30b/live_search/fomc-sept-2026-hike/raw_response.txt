@@ -1,0 +1,8 @@
+{
+  "probability": 1.0,
+  "reasoning": "The FOMC statement and minutes confirm a unanimous decision to raise the federal funds rate by 25 basis points at the September 15–16, 2026 meeting.",
+  "citations": [
+    "https://federalreserve.gov/monetarypolicy/files/monetary20260916a1.pdf",
+    "https://federalreserve.gov/monetarypolicy/fomcminutes20260916.htm"
+  ]
+}

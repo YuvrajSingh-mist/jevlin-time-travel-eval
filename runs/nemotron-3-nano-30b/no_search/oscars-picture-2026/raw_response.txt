@@ -1,0 +1,5 @@
+{
+  "probability": 0.07,
+  "reasoning": "The title 'One Battle After Another' does not correspond to any known, widely publicized film as of 2024, suggesting it is likely obscure or unreleased, which historically reduces its chances of being nominated, let alone winning Best Picture. The 2026 Oscars will feature many strong contenders, further lowering the odds for an unknown title.",
+  "citations": []
+}

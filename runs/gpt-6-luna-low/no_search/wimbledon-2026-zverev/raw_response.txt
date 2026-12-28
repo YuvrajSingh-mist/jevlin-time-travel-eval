@@ -1,0 +1,1 @@
+{"probability":0.04,"reasoning":"Zverev is an elite player with the ability to make a deep run, but he has not won a major and Wimbledon’s grass-court conditions make the title especially uncertain. Without current draw, form, or match-result evidence, I estimate his chance at roughly 4%.","citations":[]}

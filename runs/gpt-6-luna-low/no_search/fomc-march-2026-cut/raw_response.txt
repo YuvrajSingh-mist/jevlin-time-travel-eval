@@ -1,0 +1,1 @@
+{"probability":0.2,"reasoning":"A rate cut at a single meeting is less likely than a hold absent clear evidence of weakening growth or inflation easing enough to justify action. With no current economic data or market pricing provided, I assign a modest chance that conditions would support a March cut.","citations":[]}

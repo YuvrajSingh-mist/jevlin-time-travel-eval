@@ -1,0 +1,22 @@
+{
+  "probability": 0.76,
+  "reasoning": "NASA has completed its Flight Readiness Review and is targeting April 1, with several backup launch opportunities later in April. The mission has already been delayed by technical issues, and NASA describes remaining work and test-flight risk, so an April launch is likely but not assured.",
+  "citations": [
+    "https://edition.cnn.com/2026/03/12/science/nasa-artemis-2-launch-date-risk-assessment",
+    "https://theguardian.com/science/2026/mar/13/nasa-artemis-ii-moon-mission-launch-april"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 2289,
+    "completion_tokens": 199,
+    "total_tokens": 2488,
+    "reasoning_tokens": 66
+  },
+  "seed": 42,
+  "reasoning_effort": "low"
+}

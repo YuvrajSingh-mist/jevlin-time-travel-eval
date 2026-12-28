@@ -1,0 +1,21 @@
+{
+  "probability": 0.001,
+  "reasoning": "The supplied Federal Reserve statement says the committee maintained the target range at 3½%–3¾% at the March 17–18 meeting. It records one dissent favoring a cut, but the committee’s action was to hold rates steady.",
+  "citations": [
+    "https://federalreserve.gov/newsevents/pressreleases/monetary20260318a.htm"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 2126,
+    "completion_tokens": 207,
+    "total_tokens": 2333,
+    "reasoning_tokens": 110
+  },
+  "seed": 42,
+  "reasoning_effort": "low"
+}

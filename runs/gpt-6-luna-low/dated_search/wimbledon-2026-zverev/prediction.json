@@ -1,0 +1,22 @@
+{
+  "probability": 0.09,
+  "reasoning": "Zverev is a credible contender after winning the French Open and is priced around +900 to +1100, implying roughly a 8–10% chance before accounting for bookmaker margin. Sinner and Djokovic are stronger grass-court favorites, so Zverev’s title is possible but unlikely.",
+  "citations": [
+    "https://espn.com/betting/tennis/story/_/id/49072110/wimbledon-championship-odds-tennis-2026",
+    "https://sports.yahoo.com/articles/wimbledon-2026-men-odds-jannik-164747427.html"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 2335,
+    "completion_tokens": 199,
+    "total_tokens": 2534,
+    "reasoning_tokens": 60
+  },
+  "seed": 42,
+  "reasoning_effort": "low"
+}

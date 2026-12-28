@@ -1,0 +1,1 @@
+{"probability":0.12,"reasoning":"Using only evidence available by the July 1 briefing date, Spain were listed at +700 to win on June 28, implying roughly a 12.5% chance before adjusting for bookmaker margin. The later reports about Spain reaching the final are beyond the briefing date and are not used.","citations":["https://espn.com/espn/print?id=48386952"]}

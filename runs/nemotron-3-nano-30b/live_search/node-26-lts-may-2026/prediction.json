@@ -1,0 +1,23 @@
+{
+  "probability": 0.99,
+  "reasoning": "Node.js 26 was promoted to LTS on October 28, 2026, which is after the June 1, 2026 cutoff, so it will not be LTS before that date.",
+  "citations": [
+    "https://github.com/nodejs/Release?tab=readme-ov-file",
+    "https://devopen.io/nodejs-26-lts",
+    "https://osseva.io/blog/nodejs-lts-schedule"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "usage": {
+    "prompt_tokens": 3369,
+    "completion_tokens": 585,
+    "total_tokens": 3954,
+    "reasoning_tokens": 458
+  },
+  "seed": 42,
+  "reasoning_effort": null
+}

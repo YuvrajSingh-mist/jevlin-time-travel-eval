@@ -1,0 +1,22 @@
+{
+  "probability": 1.0,
+  "reasoning": "Yes. The Federal Reserve’s September 16 statement explicitly says the FOMC raised the target range by 1/4 percentage point, and the meeting minutes confirm the decision was unanimous.",
+  "citations": [
+    "https://federalreserve.gov/monetarypolicy/files/monetary20260916a1.pdf",
+    "https://federalreserve.gov/monetarypolicy/fomcminutes20260916.htm"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 2076,
+    "completion_tokens": 99,
+    "total_tokens": 2175,
+    "reasoning_tokens": 0
+  },
+  "seed": 42,
+  "reasoning_effort": "low"
+}

@@ -1,0 +1,17 @@
+{
+  "probability": 0.15,
+  "reasoning": "Spain is one of the top football nations and possesses a talented squad entering the 2026 World Cup, making them among the favorites. However, winning a World Cup requires navigating a rigorous knockout tournament where many elite teams like France, Brazil, and Argentina also have strong chances, resulting in an implied probability well below certainty.",
+  "citations": [],
+  "searches": 0,
+  "reads": 0,
+  "results": 0,
+  "elapsed_seconds": 0.0,
+  "resolved_model": "gemini-3.5-flash-lite",
+  "usage": {
+    "prompt_tokens": 203,
+    "completion_tokens": 85,
+    "total_tokens": 288
+  },
+  "seed": 42,
+  "reasoning_effort": "minimal"
+}

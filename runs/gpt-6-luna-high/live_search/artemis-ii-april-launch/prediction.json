@@ -1,0 +1,22 @@
+{
+  "probability": 0.82,
+  "reasoning": "NASA has cleared Artemis II through its Flight Readiness Review and is targeting an April 1 launch, with multiple backup opportunities later in the month. The recent technical delay and the inherent risks of a first crewed flight on this vehicle leave a meaningful chance of another postponement, but an April launch appears more likely than not.",
+  "citations": [
+    "https://edition.cnn.com/2026/03/12/science/nasa-artemis-2-launch-date-risk-assessment",
+    "https://theguardian.com/science/2026/mar/13/nasa-artemis-ii-moon-mission-launch-april"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 2289,
+    "completion_tokens": 288,
+    "total_tokens": 2577,
+    "reasoning_tokens": 144
+  },
+  "seed": 42,
+  "reasoning_effort": "high"
+}

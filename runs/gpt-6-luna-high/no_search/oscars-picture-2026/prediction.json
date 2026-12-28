@@ -1,0 +1,18 @@
+{
+  "probability": 0.38,
+  "reasoning": "One Battle After Another has strong Best Picture prospects, given Paul Thomas Anderson’s profile and the film’s likely appeal to critics and Academy voters. But with no current awards-season evidence and several plausible contenders, I’d treat it as a leading possibility rather than a clear favorite.",
+  "citations": [],
+  "searches": 0,
+  "reads": 0,
+  "results": 0,
+  "elapsed_seconds": 0.0,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 208,
+    "completion_tokens": 590,
+    "total_tokens": 798,
+    "reasoning_tokens": 512
+  },
+  "seed": 42,
+  "reasoning_effort": "high"
+}

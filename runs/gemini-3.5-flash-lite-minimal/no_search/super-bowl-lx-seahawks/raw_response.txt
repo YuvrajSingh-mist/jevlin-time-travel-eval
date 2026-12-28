@@ -1,0 +1,1 @@
+{"probability": 0.0, "reasoning": "Super Bowl LX (60) takes place on February 8, 2026. As of January 28, 2026, the NFL playoffs have already concluded and the matchups for Super Bowl LX have been decided, and the Seattle Seahawks are not playing in it.", "citations": []}

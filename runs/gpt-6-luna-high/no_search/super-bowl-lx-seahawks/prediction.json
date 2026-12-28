@@ -1,0 +1,18 @@
+{
+  "probability": 0.57,
+  "reasoning": "With no current search evidence, I’d treat Seattle as having a modest chance advantage rather than as a sure winner. A single Super Bowl remains highly uncertain, so I keep the estimate fairly close to even.",
+  "citations": [],
+  "searches": 0,
+  "reads": 0,
+  "results": 0,
+  "elapsed_seconds": 0.0,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 203,
+    "completion_tokens": 1497,
+    "total_tokens": 1700,
+    "reasoning_tokens": 1420
+  },
+  "seed": 42,
+  "reasoning_effort": "high"
+}

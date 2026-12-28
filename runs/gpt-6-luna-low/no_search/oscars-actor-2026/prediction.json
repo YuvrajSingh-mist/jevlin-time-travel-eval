@@ -1,0 +1,18 @@
+{
+  "probability": 0.58,
+  "reasoning": "Chalamet appears to be a leading contender for Best Actor for Marty Supreme, with a strong profile and recent awards-season momentum. The race remains uncertain, however, and without current precursor results or supplied evidence I would not treat him as a clear favorite.",
+  "citations": [],
+  "searches": 0,
+  "reads": 0,
+  "results": 0,
+  "elapsed_seconds": 0.0,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 208,
+    "completion_tokens": 304,
+    "total_tokens": 512,
+    "reasoning_tokens": 229
+  },
+  "seed": 42,
+  "reasoning_effort": "low"
+}

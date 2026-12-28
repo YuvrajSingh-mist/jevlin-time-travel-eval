@@ -1,0 +1,22 @@
+{
+  "probability": 0.9,
+  "reasoning": "The available predictions strongly favor “One Battle After Another”: TheWrap’s tracker lists it at 99%, and the Los Angeles Times reports it as the consensus pick ahead of “Sinners.” Those are forecasts rather than results, so an upset remains possible before the ceremony.",
+  "citations": [
+    "https://thewrap.com/awards-tracker",
+    "https://latimes.com/entertainment-arts/awards/story/2025-09-24/2026-oscar-predictions-best-picture"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 2545,
+    "completion_tokens": 178,
+    "total_tokens": 2723,
+    "reasoning_tokens": 56
+  },
+  "seed": 42,
+  "reasoning_effort": "low"
+}

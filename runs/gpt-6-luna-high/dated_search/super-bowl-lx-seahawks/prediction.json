@@ -1,0 +1,22 @@
+{
+  "probability": 0.67,
+  "reasoning": "Seattle is favored by 4.5 points, with a -230 moneyline that implies roughly a 67% win probability after adjusting for sportsbook margin. That makes the Seahawks more likely than not to win, though a single game remains uncertain.",
+  "citations": [
+    "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-favored-by-4-5-over-patriots-in-super-bowl-lx",
+    "https://cbssports.com/nfl/news/2026-super-bowl-odds-seahawks-favored-sam-darnold-early-mvp-favorite-over-drake-maye"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 1817,
+    "completion_tokens": 254,
+    "total_tokens": 2071,
+    "reasoning_tokens": 103
+  },
+  "seed": 42,
+  "reasoning_effort": "high"
+}

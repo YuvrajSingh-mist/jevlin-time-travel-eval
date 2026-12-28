@@ -1,0 +1,21 @@
+{
+  "probability": 0.67,
+  "reasoning": "Seattle is a substantial but not overwhelming favorite: the reported moneyline of -230 versus New England at +190 implies roughly a 67% Seattle win probability after adjusting for the bookmaker margin. The Seahawks’ 4.5-point spread supports treating them as more likely than not to win, while a single game still leaves considerable upset risk.",
+  "citations": [
+    "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-favored-by-4-5-over-patriots-in-super-bowl-lx"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "gpt-6-luna",
+  "usage": {
+    "prompt_tokens": 1817,
+    "completion_tokens": 202,
+    "total_tokens": 2019,
+    "reasoning_tokens": 72
+  },
+  "seed": 42,
+  "reasoning_effort": "low"
+}
