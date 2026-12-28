@@ -1,0 +1,5 @@
+{
+  "probability": 0.4,
+  "reasoning": "Inflation has likely eased toward the Fed's 2% target by March 2026, but persistent services inflation and labor market strength may prompt the FOMC to hold rates steady. The March meeting often features a data-dependent decision, making a cut possible but not certain.",
+  "citations": []
+}

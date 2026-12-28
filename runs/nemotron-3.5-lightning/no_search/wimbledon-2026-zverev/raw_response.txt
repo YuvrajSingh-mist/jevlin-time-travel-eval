@@ -1,0 +1,1 @@
+{"probability": 0.07, "reasoning": "Zverev remains a top-5 player with a proven grass-court title at Queen's Club, yet he has not captured a Wimbledon men's singles crown. His 2026 probability is moderated by strong competition from Alcaraz, Djokovic, and Sinner.", "citations": []}

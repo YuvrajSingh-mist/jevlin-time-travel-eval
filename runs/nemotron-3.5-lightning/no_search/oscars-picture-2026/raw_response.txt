@@ -1,0 +1,1 @@
+{"probability": 0.05, "reasoning": "As of the briefing date, the 98th Academy Awards ceremony had already occurred, and I have no specific information about the film \"One Battle After Another\" being nominated or winning. Without evidence, I assign a low base-rate probability reflecting the many contenders and the random chance of any single film winning.", "citations": []}

@@ -1,0 +1,25 @@
+{
+  "probability": 0.45,
+  "reasoning": "The provided evidence confirms Arsenal will face PSG in the 2026 Champions League Final on May 30, but does not predict the match outcome. Given PSG's status as defending champions with a potent attack and Arsenal's appearance in only their second final without a UCL title, a slight edge is assigned to PSG, yielding a 0.45 probability for an Arsenal win.",
+  "citations": [
+    "https://foxsports.com/articles/soccer/what-to-know-about-the-2026-champions-league-final",
+    "https://the42.ie/psg-champions-league-luis-enrique-arsenal-7032731-May2026",
+    "https://africa.espn.com/football/story/_/id/48699334/uefa-champions-league-stats-kvaratskhelia-record-seven-game-streak-dembele-16-goal-contributions-arsenal-unbeaten-14",
+    "https://foxsports.com.au/football/its-madness-german-giants-fume-at-stupid-referee-call-as-reigning-champs-eye-36year-first/news-story/6cb879e46c10b0b4b56f38dc03d36dad",
+    "https://thisdaylive.com/2026/05/07/its-psg-arsenal-champions-league-final-in-budapest-on-may-30"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "nvidia/nemotron-3.5-lightning:free",
+  "usage": {
+    "prompt_tokens": 2692,
+    "completion_tokens": 3021,
+    "total_tokens": 5713,
+    "reasoning_tokens": 2672
+  },
+  "seed": 42,
+  "reasoning_effort": null
+}

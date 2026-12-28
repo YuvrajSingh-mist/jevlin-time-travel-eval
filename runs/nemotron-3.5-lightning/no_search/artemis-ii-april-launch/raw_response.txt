@@ -1,0 +1,1 @@
+{"probability": 0.25, "reasoning": "As of March 2026, Artemis II has experienced repeated schedule slips from its initial targets; a launch in April 2026 is possible if final integration and testing proceed without further issues, but historical delays make it uncertain.", "citations": []}

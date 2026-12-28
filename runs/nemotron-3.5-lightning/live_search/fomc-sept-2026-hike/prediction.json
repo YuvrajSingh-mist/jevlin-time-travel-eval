@@ -1,0 +1,25 @@
+{
+  "probability": 1.0,
+  "reasoning": "The FOMC unanimously voted to raise the federal funds rate by 25 basis points to 3.75%-4.00% at the September 15–16, 2026 meeting, as confirmed by the official statement and minutes. This decision was made in support of the Fed's dual mandate amid elevated inflation and resilient economic activity.",
+  "citations": [
+    "https://federalreserve.gov/monetarypolicy/files/monetary20260916a1.pdf",
+    "https://federalreserve.gov/monetarypolicy/fomcminutes20260916.htm",
+    "https://cnbc.com/2026/09/16/fed-rate-decision-september-2026.html",
+    "https://am.jpmorgan.com/us/en/asset-management/liq/insights/portfolio-insights/fixed-income/fixed-income-perspectives/fomc-statement-september-2026",
+    "https://finance.yahoo.com/economy/policy/article/the-fed-was-unanimous-about-raising-rates-in-september-economic-signals-have-since-changed-184839972.html"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "nvidia/nemotron-3.5-lightning:free",
+  "usage": {
+    "prompt_tokens": 2277,
+    "completion_tokens": 2234,
+    "total_tokens": 4511,
+    "reasoning_tokens": 1955
+  },
+  "seed": 42,
+  "reasoning_effort": null
+}

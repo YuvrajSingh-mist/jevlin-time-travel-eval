@@ -1,0 +1,25 @@
+{
+  "probability": 0.57,
+  "reasoning": "Based on multiple market sources (Opta, Kalshi, Polymarket) reflecting Spain's progression to the final and current win probabilities of 56–58%, Spain are the favored team to lift the 2026 World Cup trophy. Their odds shifted from a 16.1% pre-tournament probability to over 57% after strong knockout-stage performances.",
+  "citations": [
+    "https://espn.com/espn/print?id=48386952",
+    "https://worldcup2026odds.com/teams/spain-odds",
+    "https://2026worldcupodds.com/knockout-odds",
+    "https://worldcup2026odds.com/knockout-odds",
+    "https://footballfantasypro.com/en/teams/spain-odds"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "nvidia/nemotron-3.5-lightning:free",
+  "usage": {
+    "prompt_tokens": 2832,
+    "completion_tokens": 4773,
+    "total_tokens": 7605,
+    "reasoning_tokens": 4571
+  },
+  "seed": 42,
+  "reasoning_effort": null
+}

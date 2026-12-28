@@ -1,0 +1,22 @@
+{
+  "probability": 0.12,
+  "reasoning": "Polymarket data priced Alexander Zverev at approximately 9% a week before and 19% the day before the 2026 Wimbledon result, while pretournament expert analysis (Racing Post) highlights his poor grass-court record at Wimbledon as a major drawback. Jannik Sinner is consistently odds-on favorite across all sources, making a Zverev victory unlikely.",
+  "citations": [
+    "https://polycopy.app/polymarket-wimbledon",
+    "https://racingpost.com/sport/tennis-tips/wimbledon/2026-wimbledon-mens-singles-betting-tips-and-predictions-title-odds-avLU33n5Qsvj"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "nvidia/nemotron-3.5-lightning:free",
+  "usage": {
+    "prompt_tokens": 2038,
+    "completion_tokens": 6592,
+    "total_tokens": 8630,
+    "reasoning_tokens": 6428
+  },
+  "seed": 42,
+  "reasoning_effort": null
+}

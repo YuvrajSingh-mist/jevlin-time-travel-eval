@@ -1,0 +1,25 @@
+{
+  "probability": 0.85,
+  "reasoning": "Multiple expert projections and precursor award sweeps (PGA, DGA, BAFTA, Golden Globes, Critics Choice, WGA) have coalesced around 'One Battle After Another,' with The Hollywood Reporter and The Wrap citing statistical histories that no film with such a broad precursor haul has ever lost Best Picture. While 'Sinners' holds some major awards, the breadth and consistency of 'One Battle's' wins make it the overwhelming favorite per the supplied evidence.",
+  "citations": [
+    "https://hollywoodreporter.com/lists/2026-oscar-winner-predictions-feinberg-forecast-awards-show/best-picture-151",
+    "https://variety.com/lists/2026-oscars-best-picture-predictions",
+    "https://latimes.com/entertainment-arts/awards/story/2026-03-11/2026-oscars-predictions-picture-actor-actress-director-more",
+    "https://ew.com/2026-oscar-winner-predictions-11892744",
+    "https://thewrap.com/industry-news/awards/oscar-predictions-2026-one-battle-after-another-sinners-odds"
+  ],
+  "searches": 1,
+  "reads": 2,
+  "results": 5,
+  "elapsed_seconds": 0.0,
+  "reused": true,
+  "resolved_model": "nvidia/nemotron-3.5-lightning:free",
+  "usage": {
+    "prompt_tokens": 2408,
+    "completion_tokens": 3322,
+    "total_tokens": 5730,
+    "reasoning_tokens": 3031
+  },
+  "seed": 42,
+  "reasoning_effort": null
+}
