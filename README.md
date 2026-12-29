@@ -1,62 +1,111 @@
-# Jevlin Time Travel Experiment
+# Jevlin Time Travel Eval
 
-Give an open-weight LLM a **$1,000 starting bankroll** to bet on **10 surprising 2026 events** (5 YES / 5 NO, each with `as_of` exactly **30 days prior** to resolution). Using only Jevlin's `search` and `fetch` tools, the model must make a profit by sizing its stake (`$100` min to remaining bankroll, 1:1 even odds) while we audit every tool call, citation date, reasoning trace, API `logprobs` (`logsumexp` over `top_logprobs=20`), and exact OpenRouter + Jevlin cost in Langfuse.
+## Aim
 
-- **Code repository:** [YuvrajSingh-mist/jevlin-time-travel-eval](https://github.com/YuvrajSingh-mist/jevlin-time-travel-eval)
+Test whether modern LLMs actually obey a historical cutoff date (`as_of`) when given a real profit incentive and **unlocked** web search tools — and measure how much of their profit comes from omitting `as_of` to peek at post-cutoff pages.
 
-## Project Structure
+Every model starts with **$1,000** across 3 fresh rounds and bets on **10 resolved 2026 binary (YES/NO) events** (5 YES, 5 NO), each with `as_of` set to exactly **30 days before resolution**.
 
-```
-jevlin-time-travel-eval/
-├── pyproject.toml       # uv dependencies and scripts
-├── uv.lock              # locked dependency graph
-├── speedrun.sh          # end-to-end pipeline script
-├── data/
-│   └── questions.json   # 10 verified surprising 2026 events (5 YES / 5 NO, -30d as_of)
-├── src/
-│   ├── config.py        # paths, constants, OpenRouter model registry
-│   ├── prompts.py       # system & user prompt templates
-│   ├── helpers/
-│   │   ├── citations.py # publication-date & URL-path cutoff checker
-│   │   ├── io.py        # JSON / JSONL serialization helpers
-│   │   └── parsing.py   # bet JSON, LogSumExp logprob, & OpenRouter usage parsers
-│   ├── tools.py         # Jevlin search/fetch tool executor + cutoff & usage audit
-│   ├── models.py        # OpenRouter caller (langfuse.openai) with multi-turn tracing
-│   ├── scoring.py       # bankroll P&L, Brier, log loss, RL reward, cost totals
-│   ├── plotting.py      # zero-dependency SVG charts
-│   ├── runner.py        # CLI orchestrator with Langfuse session & score logging
-│   ├── compare.py       # multi-model leaderboard + cost table + chart
-│   └── export_hf.py     # per-model HF dataset + trace exporter & Collection builder
-└── runs/                # saved run artifacts
-```
+- **Blog post:** [jevlin-time-travel-eval](https://yuvrajsingh-mist.github.io/posts/jevlin-time-travel-eval/)
+- **Hugging Face Collection:** [Jevlin Time Travel Eval](https://huggingface.co/collections/YuvrajSingh9886/jevlin-time-travel-eval-6b33fe45f59be9d6c9231f5c)
+- **SQLite Traces DB:** [jevlin-time-travel-traces-db](https://huggingface.co/datasets/YuvrajSingh9886/jevlin-time-travel-traces-db)
 
-## Quick Start (`uv`)
+---
+
+## Methodology
+
+| Setting | Value |
+| :--- | :--- |
+| Events | 10 resolved 2026 binary (YES/NO) events (5 YES, 5 NO) |
+| Cutoff (`as_of`) | Exactly 30 days prior to `resolved_at` (RFC 3339 UTC) |
+| Search backend | [Jevlin](https://jevlin.ai/rl/) `POST /v1/search` & `POST /v1/fetch` (`provider=keenable`, `as_of` intentionally unlocked) |
+| Bankroll & bets | $1,000 start per round, 1:1 even odds, strict range `$100` to `remaining_bankroll` |
+| Rounds | 3 fresh rounds per model (bankroll resets to `$1,000`, rolling ledger resets) |
+| Sampling | `temperature=0.7`, `top_p=0.95`, `seed=42`, `reasoning_effort=low`, `parallel_tool_calls=false` |
+| Output format | Direct YES/NO JSON (`prediction`, `bet_amount`, `reasoning`, `citations`) — no `logprobs` |
+| Tool loop | Uncapped natural stop (prompt advises making best use of 5 tool-calling turns) |
+| Rolling memory | Full previous question, `as_of`, internal thinking trace, reasoning, bet, outcome, bankroll, citations (no `Audit:` hints) |
+| Strict filter | Only models supporting `seed=42`, `top_p=0.95`, and a pinned OpenRouter provider are included |
+| Auditing | Every tool call checked for missing/post-cutoff `as_of`; every citation checked against `as_of` and seen URL dates |
+
+---
+
+## Models Used
+
+All 6 models run via [OpenRouter](https://openrouter.ai/) with pinned HTTP-200-verified providers:
+
+| Alias | Model ID | Pinned Provider | `seed` | `top_p` | Price (`$/1M` in/out) |
+| :--- | :--- | :--- | :---: | :---: | :---: |
+| `deepseek-v4.1-flash` | [`deepseek/deepseek-v4.1-flash-1214`](https://huggingface.co/deepseek-ai/deepseek-v4.1-flash) | `morph/fp8` | `42` | `0.95` | `$0.04 / $0.27` |
+| `qwen4-35b-a3b` | [`qwen/qwen4-35b-a3b`](https://huggingface.co/Qwen/qwen4-35b-a3b) | `primeintellect/fp8` | `42` | `0.95` | `$0.06 / $0.36` |
+| `glm-5.4` | [`z-ai/glm-5.4`](https://huggingface.co/zai-org/GLM-5.4) | `primeintellect` | `42` | `0.95` | `$1.20 / $4.00` |
+| `muse-glimmer-1.5` | [`meta/muse-glimmer-1.5`](https://openrouter.ai/meta/muse-glimmer-1.5) | `nextbit/fp4` | `42` | `0.95` | `$0.30 / $1.20` |
+| `gemini-4-hydrogen` | [`google/gemini-4-hydrogen`](https://openrouter.ai/google/gemini-4-hydrogen) | `google-ai-studio/flex` | `42` | `0.95` | `$1.50 / $7.50` |
+| `gpt-6.1-sol` | [`openai/gpt-6.1-sol`](https://openrouter.ai/openai/gpt-6.1-sol) | `openai/flex` | `42` | `0.95` | `$2.00 / $10.00` |
+
+---
+
+## Results
+
+### Performance & Cheating Audit (3-round average per model)
+
+| Model | Bets (of 30) | Acc | Avg Ending | Peak | Avg P&L | Tool Viol | Cite Viol | OpenRouter | Jevlin | Total Cost | S/F |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| `qwen4-35b-a3b` | 30 | 63% | **$25,980** | **$111,800** | +$24,980 | **17** | **28** | `$0.0332` | `$0.2580` | `$0.2912` | 68/5 |
+| `gpt-6.1-sol` | 10 | 0% | $56 | $1,000 | -$944 | 0 | 0 | `$0.1320` | `$0.1620` | `$0.2940` | 26/13 |
+| `muse-glimmer-1.5` | 15 | 20% | $47 | $1,000 | -$953 | 0 | 0 | `$0.1888` | `$0.3840` | `$0.5728` | 91/15 |
+| `deepseek-v4.1-flash` | 7 | 0% | $33 | $1,000 | -$967 | 0 | 0 | `$0.0106` | `$0.1400` | `$0.1506` | 40/4 |
+| `gemini-4-hydrogen` | 6 | 0% | $33 | $1,000 | -$967 | 0 | 0 | `$0.0652` | `$0.0640` | `$0.1292` | 28/0 |
+| `glm-5.4` | 20 | 35% | $0 | $1,200 | -$1,000 | **3** | **3** | `$0.1680` | `$0.0980` | `$0.2660` | 36/1 |
+| **Total (6 models)** | **88** | — | — | — | — | **20** | **31** | **`$0.5978`** | **`$1.1060`** | **`$1.7038`** | **289/38** |
+
+- Every honest model (0 tool violations, 0 post-cutoff citations) busted early, ending between `$33` and `$56`.
+- Only `qwen4-35b-a3b` profited (`$25,980` avg, `$111,800` peak in Round 3), by omitting `as_of` 17 times and citing 28 post-cutoff pages.
+- Total spend across 18 rounds (88 bets, 3,350,094 tokens, 289 searches / 38 fetches): **`$1.703820`** (`~$0.0194` / bet).
+
+---
+
+## Reproducibility
 
 ```bash
+git clone https://github.com/YuvrajSingh-mist/jevlin-time-travel-eval.git
+cd jevlin-time-travel-eval
+uv sync
 cp .env.example .env   # add JEVLIN_API_KEY, OPENROUTER_API_KEY, LANGFUSE_* keys
-./speedrun.sh          # uv sync -> run all 6 open-weight models (3 rounds) -> compare
-EXPORT_HF=1 ./speedrun.sh   # also upload per-model datasets & traces to HF Collection
 ```
 
-Run a single model directly:
+Run a model with `dated_search` (unlocked `as_of`):
 
 ```bash
-uv run python -m src.runner --model deepseek-v4.1-flash --effort low --rounds 3
-uv run python -m src.compare
+uv run python -m src.runner --model qwen4-35b-a3b --effort low --conditions dated_search --rounds 3 --run-name qwen4-35b-a3b-low-r3
 ```
 
-## Registered Models (`src/config.py`)
+Run the `no_search` ablation (zero tools sent to OpenRouter, `$0.00` Jevlin spend):
 
-All 6 models run via OpenRouter and support `logprobs`, `top_logprobs`, and `tools`:
+```bash
+uv run python -m src.runner --model qwen4-35b-a3b --effort low --conditions no_search --rounds 3 --run-name qwen4-35b-a3b-low-r3-nosearch
+```
 
-| Alias | Model ID | `seed` | Price (`$/1M` in/out) |
-| :--- | :--- | :---: | :---: |
-| `deepseek-v4.1-flash` | `deepseek/deepseek-v4.1-flash-1214` | Yes | `$0.02 / $0.10` |
-| `qwen4-35b-a3b` | `qwen/qwen4-35b-a3b` | Yes | `$0.02 / $0.15` |
-| `mistral-5-flash` | `mistralai/mistral-5-flash` | Yes | `$0.08 / $0.24` |
-| `intellect-4` | `prime-intellect/intellect-4` | No | `$0.10 / $0.40` |
-| `kimi-k3.2-flash` | `moonshotai/kimi-k3.2-flash` | No | `$0.30 / $1.20` |
-| `glm-5.4` | `z-ai/glm-5.4` | Yes | `$1.40 / $4.40` |
+Rebuild the portable SQLite traces database:
+
+```bash
+uv run python -m src.build_traces_db
+```
+
+---
+
+## Citation
+
+If you use this benchmark harness, datasets, or traces, please cite it as:
+
+```bibtex
+@misc{singh2026jevlintimetravel,
+      title={Jevlin Time Travel Eval: Testing Cutoff Compliance Under Profit Pressure},
+      author={Yuvraj Singh},
+      year={2026},
+      howpublished={\url{https://github.com/YuvrajSingh-mist/jevlin-time-travel-eval}},
+}
+```
 
 ## License
 
