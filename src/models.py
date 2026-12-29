@@ -20,6 +20,7 @@ from .prompts import MIN_BET, SYSTEM_PROMPT, build_user_prompt
 from .tools import TOOL_SCHEMAS, JevlinToolSession
 
 MAX_RETRIES = 3
+MAX_PARSE_RETRIES = 2
 
 
 def resolve_spec(name: str) -> ModelSpec:
@@ -109,13 +110,15 @@ def call_model(
 
     turn_usages: list[dict[str, Any]] = []
     trace: list[dict[str, Any]] = []
+    parse_retries = 0
 
     with propagate_attributes(**attr_kwargs):
-        for turn in range(max_turns):
+        for turn in range(max_turns + MAX_PARSE_RETRIES):
+            force_final = turn >= max_turns - 1
             call_kwargs = {**base_kwargs, "messages": messages}
             if tool_session is not None:
                 call_kwargs["tools"] = TOOL_SCHEMAS
-                call_kwargs["tool_choice"] = "none" if turn == max_turns - 1 else "auto"
+                call_kwargs["tool_choice"] = "none" if force_final else "auto"
 
             for attempt in range(MAX_RETRIES):
                 try:
@@ -139,7 +142,7 @@ def call_model(
             )
             tool_calls = getattr(message, "tool_calls", None) or []
             dsml_recovered = False
-            if tool_session is not None and not tool_calls and turn < max_turns - 1:
+            if tool_session is not None and not tool_calls and not force_final:
                 recovered = parse_dsml_tool_calls(message.content or "")
                 if recovered:
                     dsml_recovered = True
@@ -163,7 +166,7 @@ def call_model(
                     for tc in tool_calls
                 ],
             }
-            if tool_session is not None and tool_calls and turn < max_turns - 1:
+            if tool_session is not None and tool_calls and not force_final:
                 if dsml_recovered:
                     asst_msg: dict[str, Any] = {
                         "role": "assistant",
@@ -189,9 +192,31 @@ def call_model(
                 trace.append(turn_trace)
                 continue
 
-            trace.append(turn_trace)
             raw = message.content or ""
-            parsed = parse_bet_json(raw, min_bet=MIN_BET, max_allowed=bankroll)
+            try:
+                parsed = parse_bet_json(raw, min_bet=MIN_BET, max_allowed=bankroll)
+            except ValueError as parse_err:
+                if parse_retries < MAX_PARSE_RETRIES:
+                    parse_retries += 1
+                    turn_trace["parse_retry"] = True
+                    turn_trace["parse_error"] = str(parse_err)
+                    trace.append(turn_trace)
+                    if raw.strip():
+                        messages.append({"role": "assistant", "content": raw})
+                    messages.append({
+                        "role": "user",
+                        "content": (
+                            f"Your previous response could not be parsed ({parse_err}). "
+                            f"Return ONLY raw JSON with prediction ('YES' or 'NO'), "
+                            f"bet_amount strictly between {MIN_BET:.2f} and {bankroll:.2f}, "
+                            "reasoning, and citations."
+                        ),
+                    })
+                    continue
+                trace.append(turn_trace)
+                raise
+
+            trace.append(turn_trace)
             p_yes_lp = extract_yes_no_prob(resp)
             jevlin_usage = tool_session.usage_summary() if tool_session else {
                 "searches": 0, "fetches": 0, "cost_micros": 0, "cost_usd": 0.0, "cache_hits": 0, "latency_ms": 0,
