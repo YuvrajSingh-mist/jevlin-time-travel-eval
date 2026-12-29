@@ -38,7 +38,7 @@ def call_model(
     effort: str | None = None,
     seed: int = 42,
     tool_session: JevlinToolSession | None = None,
-    max_turns: int = 5,
+    max_turns: int = 6,
     session_id: str | None = None,
     condition: str | None = None,
     round_num: int | None = None,
