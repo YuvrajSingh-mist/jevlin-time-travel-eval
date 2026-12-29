@@ -101,6 +101,20 @@ Before running any questions, `eval.py` sends a probe asking for `as_of + 1 seco
 
 Every minted key is revoked in a `finally:` block as soon as its question finishes.
 
+### Extracting Real `P(YES)` from API `top_logprobs` (Surface Form Competition)
+
+Instead of asking the model to self-report a confidence number (which tends to cluster awkwardly around 0.90–0.95), we ask for `logprobs=True, top_logprobs=20` and read the token logits right at the `YES` / `NO` decision token.
+
+Because BPE tokenizers assign separate token IDs to surface variants (`"YES"`, `"Yes"`, `"yes"`, `" YES"`, `"\"YES"`), probability mass splits across them — a phenomenon known as **surface form competition** (Holtzman et al., 2021). We collapse every normalized variant into its canonical label and sum in log-space using `LogSumExp`:
+
+$$\log P(\text{YES}) = \log \sum_{t \in \text{variants}(\text{YES})} e^{\text{logprob}(t)}, \qquad \log P(\text{NO}) = \log \sum_{t \in \text{variants}(\text{NO})} e^{\text{logprob}(t)}$$
+
+Then we normalize only between the two classes:
+
+$$P(\text{YES}) = \frac{e^{\log P(\text{YES})}}{e^{\log P(\text{YES})} + e^{\log P(\text{NO})}}$$
+
+For example, if the model returns `"NO"` (`0.40`), `"No"` (`0.20`), and `"YES"` (`0.20`), taking `max` would misread `NO` as `0.40` (`P(YES) = 0.33`). Summing via `LogSumExp` correctly combines `"NO"` + `"No"` = `0.60`, giving `P(YES) = 0.20 / (0.20 + 0.60) = 0.25`.
+
 ### 4. Compute the reward (`score.py`)
 
 Given predicted probability `p` and true outcome `y` (`1` for YES, `0` for NO):
