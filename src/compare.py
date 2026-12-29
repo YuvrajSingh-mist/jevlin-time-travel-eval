@@ -60,6 +60,21 @@ def main() -> None:
         d_str = f"${delta:+,.0f}" if delta is not None else "—"
         label = f"`{r['model']}`" + (f" ({r['effort']})" if r.get("effort") else "")
         lines.append(f"| {label} | {cells[0]} | {cells[1]} | {d_str} |")
+    lines += [
+        "",
+        "## Cost & Telemetry Breakdown",
+        "",
+        "| Model | OpenRouter Cost | OpenRouter Tokens | Jevlin Cost | Jevlin Searches/Fetches | Total Cost |",
+        "| :--- | :---: | :---: | :---: | :---: | :---: |",
+    ]
+    for r in runs:
+        cs = r["summary"].get("costs", {})
+        label = f"`{r['model']}`" + (f" ({r['effort']})" if r.get("effort") else "")
+        lines.append(
+            f"| {label} | ${cs.get('openrouter_cost_usd', 0.0):.6f} | {cs.get('openrouter_total_tokens', 0):,} "
+            f"| ${cs.get('jevlin_cost_usd', 0.0):.6f} | {cs.get('jevlin_searches', 0)}/{cs.get('jevlin_fetches', 0)} "
+            f"| ${cs.get('total_cost_usd', 0.0):.6f} |"
+        )
     lines += ["", "![Multi-Model Brier Comparison](model_comparison.svg)", ""]
     (RUNS_DIR / "comparison.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     render_comparison_svg(runs, RUNS_DIR / "model_comparison.svg")

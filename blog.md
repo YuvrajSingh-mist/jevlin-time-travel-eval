@@ -196,6 +196,24 @@ Dated search removes search leakage. It does not remove memorized outcomes from 
 
 ---
 
+## Cost & Telemetry
+
+Both APIs return exact per-call spending and telemetry directly in their response payloads, which we save into every question's `prediction.json` and aggregate into `summary.json`, `report.md`, and `runs/comparison.md`:
+
+- **OpenRouter (`/api/v1/chat/completions`):** `usage.cost` (exact USD charged per call), `usage.prompt_tokens`, `usage.completion_tokens`, `usage.total_tokens`, `completion_tokens_details.reasoning_tokens`, `prompt_tokens_details.cached_tokens`, and `id` (generation ID for audit via `GET /api/v1/generation?id=<id>`). Summed across every turn of the tool-calling loop.
+- **Jevlin (`search` & `fetch`):** `usage.cost_micros` (exact cost in micro-dollars, `cost_usd = cost_micros / 1_000_000`), `usage.cache_hit`, `usage.latency_ms`, and `request_id`.
+
+| Model | OpenRouter Cost | OpenRouter Tokens | Jevlin Cost | Jevlin Searches/Fetches | Total Cost |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| `deepseek/deepseek-v4.1-flash-1214` | TBD | TBD | TBD | TBD | TBD |
+| `qwen/qwen4-35b-a3b` | TBD | TBD | TBD | TBD | TBD |
+| `mistralai/mistral-5-flash` | TBD | TBD | TBD | TBD | TBD |
+| `prime-intellect/intellect-4` | TBD | TBD | TBD | TBD | TBD |
+| `moonshotai/kimi-k3.2-flash` | TBD | TBD | TBD | TBD | TBD |
+| `z-ai/glm-5.4` | TBD | TBD | TBD | TBD | TBD |
+
+---
+
 ## Disclosure
 
 Paid walkthrough for Jevlin (`#ad`).

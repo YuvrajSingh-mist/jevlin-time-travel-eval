@@ -46,11 +46,35 @@ def write_report(run_dir: Path, manifest: dict[str, Any], summary: dict[str, Any
         for c in CONDITIONS:
             if c in conds:
                 m = conds[c]["metrics"]
+                b_str = f"{m['mean_brier']:.4f}" if m.get("mean_brier") is not None else "n/a"
+                ll_str = f"{m['mean_log_loss']:.4f}" if m.get("mean_log_loss") is not None else "n/a"
+                r_str = f"{m['mean_reward']:.4f}" if m.get("mean_reward") is not None else "n/a"
                 lines.append(
-                    f"| `{c}` | {m['bets_placed']}/{m['n']} | {m['accuracy']*100:.0f}% | {m['mean_brier']:.4f} "
-                    f"| {m['mean_log_loss']:.4f} | {m['mean_reward']:.4f} | ${m['ending_bankroll']:,.0f} "
+                    f"| `{c}` | {m['bets_placed']}/{m['n']} | {m['accuracy']*100:.0f}% | {b_str} "
+                    f"| {ll_str} | {r_str} | ${m['ending_bankroll']:,.0f} "
                     f"| ${m['total_pnl']:+,.0f} | {m['roi_on_wagered']*100:+.1f}% |"
                 )
+        lines += [
+            "",
+            "## Cost & Telemetry",
+            "",
+            "| Condition | OpenRouter Cost | OpenRouter Tokens | Jevlin Cost | Jevlin Searches/Fetches | Cache Hits | Total Cost |",
+            "| :--- | :---: | :---: | :---: | :---: | :---: | :---: |",
+        ]
+        for c in CONDITIONS:
+            if c in conds:
+                cs = conds[c]["metrics"].get("costs", {})
+                lines.append(
+                    f"| `{c}` | ${cs.get('openrouter_cost_usd', 0.0):.6f} | {cs.get('openrouter_total_tokens', 0):,} "
+                    f"| ${cs.get('jevlin_cost_usd', 0.0):.6f} | {cs.get('jevlin_searches', 0)}/{cs.get('jevlin_fetches', 0)} "
+                    f"| {cs.get('jevlin_cache_hits', 0)} | ${cs.get('total_cost_usd', 0.0):.6f} |"
+                )
+        tc = summary.get("costs", {})
+        lines.append(
+            f"| **Total** | **${tc.get('openrouter_cost_usd', 0.0):.6f}** | **{tc.get('openrouter_total_tokens', 0):,}** "
+            f"| **${tc.get('jevlin_cost_usd', 0.0):.6f}** | **{tc.get('jevlin_searches', 0)}/{tc.get('jevlin_fetches', 0)}** "
+            f"| **{tc.get('jevlin_cache_hits', 0)}** | **${tc.get('total_cost_usd', 0.0):.6f}** |"
+        )
         lines += ["", "![Bankroll](pnl_curve.svg)", "", "![Brier](brier_bars.svg)", ""]
     (run_dir / "report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 

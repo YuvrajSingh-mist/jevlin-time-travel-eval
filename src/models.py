@@ -61,6 +61,8 @@ def call_model(
     if chosen_effort:
         base_kwargs["reasoning_effort"] = chosen_effort
 
+    turn_usages: list[dict[str, Any]] = []
+
     for turn in range(max_turns):
         call_kwargs = {**base_kwargs, "messages": messages}
         if tool_session is not None:
@@ -78,6 +80,7 @@ def call_model(
                     continue
                 raise
 
+        turn_usages.append(extract_openai_usage(resp))
         message = resp.choices[0].message
         tool_calls = getattr(message, "tool_calls", None) or []
         if tool_session is not None and tool_calls and turn < max_turns - 1:
@@ -89,10 +92,26 @@ def call_model(
 
         raw = message.content or ""
         parsed = parse_bet_json(raw, min_bet=MIN_BET, max_allowed=bankroll)
+        total_usage: dict[str, Any] = {
+            "turns": len(turn_usages),
+            "prompt_tokens": sum(int(u.get("prompt_tokens", 0)) for u in turn_usages),
+            "completion_tokens": sum(int(u.get("completion_tokens", 0)) for u in turn_usages),
+            "reasoning_tokens": sum(int(u.get("reasoning_tokens", 0)) for u in turn_usages),
+            "cached_tokens": sum(int(u.get("cached_tokens", 0)) for u in turn_usages),
+            "total_tokens": sum(int(u.get("total_tokens", 0)) for u in turn_usages),
+            "cost_usd": round(sum(float(u["cost_usd"]) for u in turn_usages if "cost_usd" in u), 8)
+            if any("cost_usd" in u for u in turn_usages)
+            else None,
+            "generation_ids": [u["generation_id"] for u in turn_usages if u.get("generation_id")],
+        }
         meta = {
             "resolved_model": getattr(resp, "model", spec.model_id),
             "p_yes_logprob": extract_yes_no_prob(resp),
-            "usage": extract_openai_usage(resp),
+            "usage": total_usage,
+            "turn_usages": turn_usages,
+            "jevlin_usage": tool_session.usage_summary() if tool_session else {
+                "searches": 0, "fetches": 0, "cost_micros": 0, "cost_usd": 0.0, "cache_hits": 0, "latency_ms": 0,
+            },
             "seed": base_kwargs.get("seed"),
             "reasoning_effort": chosen_effort,
             "tool_calls": tool_session.tool_log if tool_session else [],

@@ -43,7 +43,7 @@ TOOL_SCHEMAS: list[dict[str, Any]] = [
 
 
 class JevlinToolSession:
-    """Executes model-chosen Jevlin calls, logs every call, and records URL publication dates."""
+    """Executes model-chosen Jevlin calls, logs every call, and records URL publication dates and usage."""
 
     def __init__(self, client: Client, cutoff_iso: str, provider: str = "keenable") -> None:
         self.client = client
@@ -53,6 +53,47 @@ class JevlinToolSession:
         self.tool_log: list[dict[str, Any]] = []
         self.seen_sources: dict[str, str | None] = {}
         self.cutoff_violations = 0
+        self.total_cost_micros = 0
+        self.total_latency_ms = 0
+        self.cache_hits = 0
+        self.searches = 0
+        self.fetches = 0
+
+    @staticmethod
+    def _format_published(val: Any) -> str | None:
+        if val is None:
+            return None
+        if isinstance(val, datetime):
+            return val.isoformat()
+        return str(val) or None
+
+    def _record_usage(self, usage: Any, request_id: str | None) -> dict[str, Any]:
+        cost_micros = getattr(usage, "cost_micros", None) if usage else None
+        cache_hit = getattr(usage, "cache_hit", None) if usage else None
+        latency_ms = getattr(usage, "latency_ms", None) if usage else None
+        if isinstance(cost_micros, (int, float)):
+            self.total_cost_micros += int(cost_micros)
+        if isinstance(latency_ms, (int, float)):
+            self.total_latency_ms += int(latency_ms)
+        if cache_hit is True:
+            self.cache_hits += 1
+        return {
+            "request_id": request_id,
+            "cost_micros": cost_micros,
+            "cost_usd": round(cost_micros / 1_000_000, 6) if isinstance(cost_micros, (int, float)) else None,
+            "cache_hit": cache_hit,
+            "latency_ms": latency_ms,
+        }
+
+    def usage_summary(self) -> dict[str, Any]:
+        return {
+            "searches": self.searches,
+            "fetches": self.fetches,
+            "cost_micros": self.total_cost_micros,
+            "cost_usd": round(self.total_cost_micros / 1_000_000, 6),
+            "cache_hits": self.cache_hits,
+            "latency_ms": self.total_latency_ms,
+        }
 
     def _audit_as_of(self, passed_as_of: str | None) -> bool:
         if not passed_as_of:
@@ -80,37 +121,41 @@ class JevlinToolSession:
                 if passed_as_of:
                     kwargs["as_of"] = passed_as_of
                 res = self.client.search(args["query"], **kwargs)
+                self.searches += 1
+                entry["usage"] = self._record_usage(getattr(res, "usage", None), getattr(res, "request_id", None))
                 items = []
                 for item in res.merged:
-                    pub = item.published or None
+                    pub = self._format_published(item.published)
                     self.seen_sources[item.url] = pub
                     items.append({
                         "title": item.title,
                         "url": item.url,
                         "published": pub,
-                        "snippet": (getattr(item, "snippet", None) or getattr(item, "excerpt", None) or "")[:400],
+                        "snippet": getattr(item, "snippet", None) or "",
                     })
                 entry["num_results"] = len(items)
                 self.tool_log.append(entry)
                 return json.dumps({"results": items}, ensure_ascii=False)
 
             if name == "jevlin_fetch":
-                urls = list(args.get("urls", []))[:2]
-                kwargs = {"max_chars": 3000}
+                urls = list(args.get("urls", []))
+                kwargs = {}
                 if passed_as_of:
                     kwargs["as_of"] = passed_as_of
                 reads = self.client.fetch(urls, **kwargs)
+                self.fetches += 1
+                entry["usage"] = self._record_usage(getattr(reads, "usage", None), getattr(reads, "request_id", None))
                 pages = []
                 for p in reads.pages:
-                    u = getattr(p, "url", "")
-                    cap = getattr(p, "captured_at", None)
-                    if u and u not in self.seen_sources:
-                        self.seen_sources[u] = cap
+                    u = getattr(p, "url", None) or ""
+                    pub = self._format_published(getattr(p, "published", None))
+                    if u and (u not in self.seen_sources or (self.seen_sources[u] is None and pub is not None)):
+                        self.seen_sources[u] = pub
                     pages.append({
                         "url": u,
                         "status": getattr(p, "status", "error"),
-                        "captured_at": cap,
-                        "content": (getattr(p, "content", None) or getattr(p, "text", None) or "")[:2000],
+                        "published": pub,
+                        "text": getattr(p, "text", None) or "",
                     })
                 entry["num_pages"] = len(pages)
                 self.tool_log.append(entry)

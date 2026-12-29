@@ -67,16 +67,31 @@ def extract_yes_no_prob(resp: Any) -> float | None:
     return None
 
 
-def extract_openai_usage(resp: Any) -> dict[str, int]:
-    """Normalize token usage metadata from OpenAI-compatible responses."""
+def extract_openai_usage(resp: Any) -> dict[str, Any]:
+    """Normalize token usage, cost, and telemetry metadata from OpenRouter/OpenAI-compatible responses."""
     usage = getattr(resp, "usage", None)
     if usage is None:
         return {}
-    details = getattr(usage, "completion_tokens_details", None)
-    raw = {
+    comp_details = getattr(usage, "completion_tokens_details", None)
+    prompt_details = getattr(usage, "prompt_tokens_details", None)
+    extra = getattr(usage, "model_extra", None) or {}
+    cost = getattr(usage, "cost", None)
+    if cost is None and isinstance(extra, dict):
+        cost = extra.get("cost")
+    cost_details = getattr(usage, "cost_details", None)
+    if cost_details is None and isinstance(extra, dict):
+        cost_details = extra.get("cost_details")
+    upstream_cost = None
+    if isinstance(cost_details, dict):
+        upstream_cost = cost_details.get("upstream_inference_cost")
+    raw: dict[str, Any] = {
+        "generation_id": getattr(resp, "id", None),
         "prompt_tokens": getattr(usage, "prompt_tokens", None),
         "completion_tokens": getattr(usage, "completion_tokens", None),
-        "reasoning_tokens": getattr(details, "reasoning_tokens", None) if details else None,
+        "reasoning_tokens": getattr(comp_details, "reasoning_tokens", None) if comp_details else None,
+        "cached_tokens": getattr(prompt_details, "cached_tokens", None) if prompt_details else None,
         "total_tokens": getattr(usage, "total_tokens", None),
+        "cost_usd": float(cost) if cost is not None else None,
+        "upstream_inference_cost_usd": float(upstream_cost) if upstream_cost is not None else None,
     }
     return {k: v for k, v in raw.items() if v is not None}
