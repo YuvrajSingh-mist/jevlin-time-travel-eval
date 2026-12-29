@@ -1,0 +1,30 @@
+{
+  "title": "Jevlin Time Travel Eval: Testing Cutoff Compliance Under Profit Pressure",
+  "upload_type": "software",
+  "description": "Evaluates whether LLMs obey a historical as_of cutoff date under bankroll profit pressure using Jevlin's dated search API, plus a no_search control ablation checking internal-weight leakage.",
+  "creators": [
+    {
+      "name": "Singh, Yuvraj",
+      "orcid": "0009-0005-4120-555X"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "jevlin",
+    "time travel search",
+    "agentic rl",
+    "cutoff compliance",
+    "evaluation",
+    "llm cheating"
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://yuvrajsingh.io/posts/jevlin-time-travel-eval/"
+    },
+    {
+      "relation": "isSupplementedBy",
+      "identifier": "https://huggingface.co/collections/YuvrajSingh9886/jevlin-time-travel-eval-6b33fe45f59be9d6c9231f5c"
+    }
+  ]
+}
