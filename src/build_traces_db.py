@@ -1,4 +1,4 @@
-"""Pack all 10 Experiment 2 models' predictions, reasoning traces, tool audits, and Langfuse links into a portable SQLite traces.db."""
+"""Pack the 6 strictly-seeded, pinned Experiment 2 models' predictions, reasoning traces, tool audits, and Langfuse links into a portable SQLite traces.db."""
 from __future__ import annotations
 
 import json
@@ -10,15 +10,11 @@ from .config import DATA_DIR, RUNS_DIR
 OUT_DB = DATA_DIR / "traces.db"
 TARGET_RUNS = [
     "qwen4-35b-a3b-low-r3-exp2",
-    "kimi-k3.2-flash-low-r3-exp2",
-    "intellect-4-low-r3-exp2",
     "gpt-6.1-sol-low-r3-exp2",
     "muse-glimmer-1.5-low-r3-exp2",
     "deepseek-v4.1-flash-low-r3-exp2",
     "gemini-4-hydrogen-low-r3-exp2",
-    "mistral-5-flash-low-r3-exp2",
     "glm-5.4-low-r3-exp2",
-    "gemini-3.5-flash-low-r3-exp2",
 ]
 
 
