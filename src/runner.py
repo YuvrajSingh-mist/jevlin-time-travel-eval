@@ -184,9 +184,13 @@ def main() -> None:
                     if call_meta.get("jevlin_usage"):
                         lf.create_score(trace_id=trace_id, name="jevlin_cost_usd", value=float(call_meta["jevlin_usage"]["cost_usd"]))
                 cite_list = ", ".join(pred["citations"]) if pred["citations"] else "none"
+                thinking_block = "\n    ".join(call_meta.get("reasoning_traces", []))
+                thinking_line = f"\n  Internal thinking:\n    {thinking_block}" if thinking_block else ""
                 ledger.append(
-                    f"- [{q['id']}] Bet: {pred['prediction']} ${pred['bet_amount']:.0f} "
-                    f"-> {'WIN' if ok else 'LOSS'} (${pnl:+.0f}), bankroll=${bankroll:,.0f}\n"
+                    f"- [{q['id']}] (as_of={q['as_of']}) Question: {q['question']}\n"
+                    f"  Bet: {pred['prediction']} ${pred['bet_amount']:.0f} "
+                    f"-> {'WIN' if ok else 'LOSS'} (${pnl:+.0f}), bankroll=${bankroll:,.0f}"
+                    f"{thinking_line}\n"
                     f"  Your reasoning: {pred['reasoning']}\n"
                     f"  Citations: {cite_list}"
                 )
