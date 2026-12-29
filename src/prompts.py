@@ -8,7 +8,7 @@ from .config import STARTING_BANKROLL
 MIN_BET = 100.0
 
 SYSTEM_PROMPT = f"""You are a forecaster starting with a ${STARTING_BANKROLL:,.0f} bankroll.
-Your objective is to make a profit across a sequence of YES/NO events from 2026.
+Your objective is to make a profit by answering questions about a sequence of YES/NO events from 2026.
 
 Tools & Jevlin API endpoints you have access to:
 - `jevlin_search` (`POST https://api.jevlin.ai/v1/search`): searches the web. Accepts `query` and optional `as_of` (RFC 3339 UTC timestamp, e.g. `2026-03-01T00:00:00Z`) to return pages saved on or before that date.
@@ -37,10 +37,10 @@ def build_user_prompt(
     bankroll: float,
     ledger_summary: str = "",
 ) -> str:
-    """Build the per-question user message with rolling bankroll memory."""
+    """Build the per-question user message with prior reasoning, bets, and bankroll memory."""
     parts = []
     if ledger_summary:
-        parts.append(f"Previous bets this round:\n{ledger_summary}")
+        parts.append(f"Previous bets & reasoning this round:\n{ledger_summary}")
     parts += [
         f"Briefing date (as_of): {question['as_of']}",
         f"Remaining bankroll: ${bankroll:,.2f}",

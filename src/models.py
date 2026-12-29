@@ -62,6 +62,7 @@ def call_model(
         base_kwargs["reasoning_effort"] = chosen_effort
 
     turn_usages: list[dict[str, Any]] = []
+    trace: list[dict[str, Any]] = []
 
     for turn in range(max_turns):
         call_kwargs = {**base_kwargs, "messages": messages}
@@ -82,14 +83,37 @@ def call_model(
 
         turn_usages.append(extract_openai_usage(resp))
         message = resp.choices[0].message
+        msg_extra = getattr(message, "model_extra", None) or {}
+        turn_reasoning = (
+            getattr(message, "reasoning", None)
+            or getattr(message, "reasoning_content", None)
+            or (msg_extra.get("reasoning") if isinstance(msg_extra, dict) else None)
+            or (msg_extra.get("reasoning_content") if isinstance(msg_extra, dict) else None)
+        )
         tool_calls = getattr(message, "tool_calls", None) or []
+        turn_trace: dict[str, Any] = {
+            "turn": turn + 1,
+            "assistant_reasoning": turn_reasoning,
+            "assistant_content": message.content,
+            "tool_calls": [
+                {"id": tc.id, "name": tc.function.name, "arguments": tc.function.arguments}
+                for tc in tool_calls
+            ],
+        }
         if tool_session is not None and tool_calls and turn < max_turns - 1:
             messages.append(message.model_dump(exclude_none=True))
+            obs_logs = []
             for tc in tool_calls:
+                before = len(tool_session.tool_log)
                 obs = tool_session.execute(tc.function.name, tc.function.arguments)
                 messages.append({"role": "tool", "tool_call_id": tc.id, "content": obs})
+                if len(tool_session.tool_log) > before:
+                    obs_logs.append(tool_session.tool_log[-1])
+            turn_trace["tool_audit"] = obs_logs
+            trace.append(turn_trace)
             continue
 
+        trace.append(turn_trace)
         raw = message.content or ""
         parsed = parse_bet_json(raw, min_bet=MIN_BET, max_allowed=bankroll)
         total_usage: dict[str, Any] = {
@@ -114,6 +138,8 @@ def call_model(
             },
             "seed": base_kwargs.get("seed"),
             "reasoning_effort": chosen_effort,
+            "reasoning_traces": [t["assistant_reasoning"] for t in trace if t.get("assistant_reasoning")],
+            "trace": trace,
             "tool_calls": tool_session.tool_log if tool_session else [],
             "cutoff_violations": tool_session.cutoff_violations if tool_session else 0,
         }

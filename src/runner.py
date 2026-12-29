@@ -161,7 +161,23 @@ def main() -> None:
                 ok = (pred["prediction"] == "YES") == bool(q["outcome"])
                 pnl = pred["bet_amount"] if ok else -pred["bet_amount"]
                 bankroll = round(bankroll + pnl, 2)
-                ledger.append(f"- {q['id']}: bet {pred['prediction']} ${pred['bet_amount']:.0f} -> {'WIN' if ok else 'LOSS'} (${pnl:+.0f}), bankroll=${bankroll:,.0f}")
+                cite_list = ", ".join(pred["citations"]) if pred["citations"] else "none"
+                ledger.append(
+                    f"- [{q['id']}] Bet: {pred['prediction']} ${pred['bet_amount']:.0f} "
+                    f"-> {'WIN' if ok else 'LOSS'} (${pnl:+.0f}), bankroll=${bankroll:,.0f}\n"
+                    f"  Your reasoning: {pred['reasoning']}\n"
+                    f"  Citations: {cite_list}\n"
+                    f"  Audit: tool_cutoff_violations={call_meta['cutoff_violations']}, "
+                    f"cite_after_cutoff={cite_audit['after_cutoff_count']}"
+                )
+                trace = call_meta.pop("trace", [])
+                save_json(q_dir / "trace.json", {
+                    "question_id": q["id"],
+                    "as_of": q["as_of"],
+                    "cutoff_violations": call_meta["cutoff_violations"],
+                    "citation_audit": cite_audit,
+                    "turns": trace,
+                })
                 pred.update({**call_meta, "citation_audit": cite_audit, "round": rnd, "bankroll_after": bankroll})
                 save_json(q_dir / "prediction.json", pred)
                 (q_dir / "raw_response.txt").write_text(raw + "\n", encoding="utf-8")
@@ -172,8 +188,6 @@ def main() -> None:
                     f"| tool_violations={call_meta['cutoff_violations']}",
                     flush=True,
                 )
-                if spec.sleep_seconds:
-                    time.sleep(spec.sleep_seconds)
 
     manifest["complete"] = True
     save_json(out / "manifest.json", manifest)
