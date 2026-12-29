@@ -102,6 +102,16 @@ Rebuild the portable SQLite traces database:
 uv run python -m src.build_traces_db
 ```
 
+### Live API endpoint (`api/predict.py`)
+
+`api/predict.py` is a thin HTTP wrapper around the same `src/` components (`resolve_spec`, `call_model`, `JevlinToolSession`, and `check_citations`). Dependencies are managed via `pyproject.toml` and `uv.lock`:
+
+```bash
+uv sync --extra api   # installs only jevlin, openai, langfuse, pyyaml
+```
+
+Set `JEVLIN_API_KEY` and `OPENROUTER_API_KEY` in your deployment environment (e.g. Vercel, configured via `vercel.json`) and `POST /api/predict` with `{"question", "as_of", "model", "outcome", "bankroll"}`.
+
 ### CLI flags (`python -m src.runner`)
 
 | Flag | Default | Description |

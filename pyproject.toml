@@ -1,7 +1,7 @@
 [project]
 name = "jevlin-time-travel-eval"
 version = "0.2.0"
-description = "Jevlin Time Travel Experiment: betting $1,000 on 20 surprising 2026 events with server-pinned Run Keys."
+description = "Jevlin Time Travel Eval: testing whether 6 strictly-seeded LLMs obey a -30 day as_of cutoff with $1,000 at stake."
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
@@ -9,6 +9,14 @@ dependencies = [
     "openai>=1.60.0",
     "huggingface-hub>=0.28.0",
     "python-dotenv>=1.0.0",
+    "langfuse>=5.3.0",
+    "pyyaml>=6.0.5",
+]
+
+[project.optional-dependencies]
+api = [
+    "jevlin",
+    "openai>=1.60.0",
     "langfuse>=5.3.0",
     "pyyaml>=6.0.5",
 ]

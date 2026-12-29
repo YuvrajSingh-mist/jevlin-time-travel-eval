@@ -392,15 +392,28 @@ dependencies = [
     { name = "pyyaml" },
 ]
 
+[package.optional-dependencies]
+api = [
+    { name = "jevlin" },
+    { name = "langfuse" },
+    { name = "openai" },
+    { name = "pyyaml" },
+]
+
 [package.metadata]
 requires-dist = [
     { name = "huggingface-hub", specifier = ">=0.28.0" },
     { name = "jevlin" },
+    { name = "jevlin", marker = "extra == 'api'" },
     { name = "langfuse", specifier = ">=5.3.0" },
+    { name = "langfuse", marker = "extra == 'api'", specifier = ">=5.3.0" },
     { name = "openai", specifier = ">=1.60.0" },
+    { name = "openai", marker = "extra == 'api'", specifier = ">=1.60.0" },
     { name = "python-dotenv", specifier = ">=1.0.0" },
     { name = "pyyaml", specifier = ">=6.0.5" },
+    { name = "pyyaml", marker = "extra == 'api'", specifier = ">=6.0.5" },
 ]
+provides-extras = ["api"]
 
 [[package]]
 name = "jiter"

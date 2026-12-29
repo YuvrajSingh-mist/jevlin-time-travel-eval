@@ -1,3 +1,0 @@
-jevlin
-openai>=1.60.0
-langfuse
