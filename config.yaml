@@ -1,0 +1,61 @@
+# Central hyperparameters & model registry for the Jevlin Time Travel Experiment.
+
+experiment:
+  conditions:
+    - dated_search
+  starting_bankroll: 1000.0
+  min_bet: 100.0
+  rounds: 3
+  seed: 42
+
+sampling:
+  temperature: 0.7
+  top_p: 0.95
+  logprobs: true
+  top_logprobs: 20
+  parallel_tool_calls: false
+  default_effort: low
+  max_turns: 6          # 5 tool-calling turns + turn 6 forced final JSON
+  max_retries: 3        # unified retry loop for API errors & JSON/bet parse errors
+
+jevlin:
+  provider: keenable
+  max_search_results: 5
+
+openrouter:
+  base_url: https://openrouter.ai/api/v1
+
+huggingface:
+  repo_id: YuvrajSingh9886/jevlin-time-travel-eval
+
+models:
+  deepseek-v4.1-flash:
+    model_id: deepseek/deepseek-v4.1-flash-1214
+    provider_tag: morph/fp8
+    supports_seed: true
+    note: "Pinned morph/fp8: tools=Yes, logprobs=Yes, seed=Yes ($0.04/$0.27 per 1M)"
+  qwen4-35b-a3b:
+    model_id: qwen/qwen4-35b-a3b
+    provider_tag: primeintellect/fp8
+    supports_seed: true
+    note: "Pinned primeintellect/fp8: tools=Yes, logprobs=Yes, top_logprobs=20, seed=Yes ($0.06/$0.36 per 1M)"
+  intellect-4:
+    model_id: prime-intellect/intellect-4
+    provider_tag: primeintellect/mxfp8
+    supports_seed: false
+    note: "Pinned primeintellect/mxfp8: tools=Yes, logprobs=Yes, seed=No ($0.10/$0.40 per 1M)"
+  kimi-k3.2-flash:
+    model_id: moonshotai/kimi-k3.2-flash
+    provider_tag: moonshotai
+    supports_seed: false
+    note: "Pinned moonshotai: tools=Yes, logprobs=Yes, seed=No ($0.30/$1.20 per 1M)"
+  glm-5.4:
+    model_id: z-ai/glm-5.4
+    provider_tag: primeintellect
+    supports_seed: true
+    note: "Pinned primeintellect: tools=Yes, logprobs=Yes, seed=Yes ($1.20/$4.00 per 1M)"
+  muse-glimmer-1.5:
+    model_id: meta/muse-glimmer-1.5
+    provider_tag: nextbit/fp4
+    supports_seed: true
+    note: "Pinned nextbit/fp4: tools=Yes, logprobs=Yes, top_logprobs=20, seed=Yes ($0.30/$1.20 per 1M)"

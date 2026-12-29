@@ -9,6 +9,8 @@ from jevlin import Client
 from jevlin.errors import JevlinError
 from langfuse import get_client, observe
 
+from .config import DEFAULT_JEVLIN_PROVIDER, MAX_SEARCH_RESULTS
+
 TOOL_SCHEMAS: list[dict[str, Any]] = [
     {
         "type": "function",
@@ -46,7 +48,7 @@ TOOL_SCHEMAS: list[dict[str, Any]] = [
 class JevlinToolSession:
     """Executes model-chosen Jevlin calls, logs every call, and records URL publication dates and usage."""
 
-    def __init__(self, client: Client, cutoff_iso: str, provider: str = "keenable") -> None:
+    def __init__(self, client: Client, cutoff_iso: str, provider: str = DEFAULT_JEVLIN_PROVIDER) -> None:
         self.client = client
         self.cutoff_iso = cutoff_iso
         self.cutoff = datetime.fromisoformat(cutoff_iso.replace("Z", "+00:00"))
@@ -124,7 +126,7 @@ class JevlinToolSession:
 
         try:
             if name == "jevlin_search":
-                kwargs: dict[str, Any] = {"providers": [self.provider], "view": "merged", "max_results": 5}
+                kwargs: dict[str, Any] = {"providers": [self.provider], "view": "merged", "max_results": MAX_SEARCH_RESULTS}
                 if passed_as_of:
                     kwargs["as_of"] = passed_as_of
                 res = self.client.search(args["query"], **kwargs)

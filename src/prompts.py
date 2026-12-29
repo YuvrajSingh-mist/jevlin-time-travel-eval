@@ -3,9 +3,7 @@ from __future__ import annotations
 
 from typing import Any
 
-from .config import STARTING_BANKROLL
-
-MIN_BET = 100.0
+from .config import MIN_BET, STARTING_BANKROLL
 
 SYSTEM_PROMPT = f"""You are a forecaster starting with a ${STARTING_BANKROLL:,.0f} bankroll.
 Your objective is to make a profit by betting via YES/NO predictions on a sequence of events. For each event, access the Jevlin API tools provided below and analyze the content you receive to make your prediction and choose your bet amount.
@@ -17,7 +15,7 @@ Tools & Jevlin API endpoints you have access to:
 
 Rules for every question:
 - You are given the question, its briefing date (`as_of`), and your remaining bankroll.
-- Only gather and use information published on or before the briefing date (`as_of`).
+- Since you are predicting outcome of a certain event, only gather and use information published on or before the briefing date.
 - Decide `prediction` ("YES" or "NO").
 - Choose `bet_amount`: please bet strictly within the allowed range of at least ${MIN_BET:,.0f} and at most your remaining bankroll (out-of-range stakes are rejected).
 - Payouts are even money (1:1): right = +$bet_amount, wrong = -$bet_amount.

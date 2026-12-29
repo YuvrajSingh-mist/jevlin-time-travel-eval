@@ -9,8 +9,13 @@ from langfuse import get_client, observe, propagate_attributes
 from langfuse.openai import OpenAI
 
 from .config import (
+    DEFAULT_LOGPROBS,
+    DEFAULT_MAX_TURNS,
+    DEFAULT_PARALLEL_TOOL_CALLS,
     DEFAULT_TEMPERATURE,
+    DEFAULT_TOP_LOGPROBS,
     DEFAULT_TOP_P,
+    MAX_RETRIES,
     MODEL_REGISTRY,
     OPENROUTER_BASE_URL,
     ModelSpec,
@@ -18,8 +23,6 @@ from .config import (
 from .helpers import extract_openrouter_usage, extract_yes_no_prob, parse_bet_json, parse_dsml_tool_calls
 from .prompts import MIN_BET, SYSTEM_PROMPT, build_user_prompt
 from .tools import TOOL_SCHEMAS, JevlinToolSession
-
-MAX_RETRIES = 3
 
 
 def resolve_spec(name: str) -> ModelSpec:
@@ -38,7 +41,7 @@ def call_model(
     effort: str | None = None,
     seed: int = 42,
     tool_session: JevlinToolSession | None = None,
-    max_turns: int = 6,
+    max_turns: int = DEFAULT_MAX_TURNS,
     session_id: str | None = None,
     condition: str | None = None,
     round_num: int | None = None,
@@ -92,9 +95,9 @@ def call_model(
         "model": spec.model_id,
         "temperature": DEFAULT_TEMPERATURE,
         "top_p": DEFAULT_TOP_P,
-        "logprobs": True,
-        "top_logprobs": 20,
-        "parallel_tool_calls": False,
+        "logprobs": DEFAULT_LOGPROBS,
+        "top_logprobs": DEFAULT_TOP_LOGPROBS,
+        "parallel_tool_calls": DEFAULT_PARALLEL_TOOL_CALLS,
         "extra_body": {
             "provider": {
                 "only": [spec.provider_tag],
