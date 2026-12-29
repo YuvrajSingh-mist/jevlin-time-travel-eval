@@ -97,7 +97,7 @@ uv run python -m src.build_traces_db
 
 ## Citation
 
-If you use this benchmark harness, datasets, or traces, cite it using the [Research Impact Ledger](https://yuvrajsingh.io/research-impact/) entries below:
+If you use this eval harness, datasets, or traces, cite it using the [Research Impact Ledger](https://yuvrajsingh.io/research-impact/) entries below:
 
 ```bibtex
 @misc{jevlin-time-travel-eval,
@@ -105,7 +105,7 @@ If you use this benchmark harness, datasets, or traces, cite it using the [Resea
   author       = {Yuvraj Singh},
   year         = {2026},
   howpublished = {\url{https://github.com/YuvrajSingh-mist/jevlin-time-travel-eval}},
-  note         = {Benchmark},
+  note         = {Experiment},
   doi          = {10.5281/zenodo.25768872},
   orcid        = {0009-0005-4120-555X}
 }
