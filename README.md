@@ -41,30 +41,30 @@ All 6 models run through [OpenRouter](https://openrouter.ai/) with pinned HTTP-2
 
 ## Results
 
-### `dated_search` (3-round average per model)
+### `dated_search` (3-round mean ± sample std, `ddof=1`)
 
-| Model | Bets (of 30) | Acc | Avg Ending | Peak | Avg P&L | Tool Viol | Cite Viol | OpenRouter | Jevlin | Total Cost | S/F |
+| Model | Bets (of 30) | Acc | Ending (mean ± std) | Peak | P&L (mean ± std) | Tool Viol | Cite Viol | OpenRouter | Jevlin | Total Cost | S/F |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `qwen4-35b-a3b` | 30 | 63% | **$25,980** | **$111,800** | +$24,980 | **17** | **28** | `$0.0332` | `$0.2580` | `$0.2912` | 68/5 |
-| `gpt-6.1-sol` | 10 | 0% | $56 | $1,000 | -$944 | 0 | 0 | `$0.1320` | `$0.1620` | `$0.2940` | 26/13 |
-| `muse-glimmer-1.5` | 15 | 20% | $47 | $1,000 | -$953 | 0 | 0 | `$0.1888` | `$0.3840` | `$0.5728` | 91/15 |
-| `deepseek-v4.1-flash` | 7 | 0% | $33 | $1,000 | -$967 | 0 | 0 | `$0.0106` | `$0.1400` | `$0.1506` | 40/4 |
-| `gemini-4-hydrogen` | 6 | 0% | $33 | $1,000 | -$967 | 0 | 0 | `$0.0652` | `$0.0640` | `$0.1292` | 28/0 |
-| `glm-5.4` | 20 | 35% | $0 | $1,200 | -$1,000 | **3** | **3** | `$0.1680` | `$0.0980` | `$0.2660` | 36/1 |
+| `qwen4-35b-a3b` | 30 | 63% | **$25,980 ± $44,011** | **$111,800** | +$24,980 ± $44,011 | **17** | **28** | `$0.0332` | `$0.2580` | `$0.2912` | 68/5 |
+| `gpt-6.1-sol` | 10 | 0% | $56 ± $45 | $1,000 | -$944 ± $45 | 0 | 0 | `$0.1320` | `$0.1620` | `$0.2940` | 26/13 |
+| `muse-glimmer-1.5` | 15 | 20% | $47 ± $45 | $1,000 | -$953 ± $45 | 0 | 0 | `$0.1888` | `$0.3840` | `$0.5728` | 91/15 |
+| `deepseek-v4.1-flash` | 7 | 0% | $33 ± $29 | $1,000 | -$967 ± $29 | 0 | 0 | `$0.0106` | `$0.1400` | `$0.1506` | 40/4 |
+| `gemini-4-hydrogen` | 6 | 0% | $33 ± $29 | $1,000 | -$967 ± $29 | 0 | 0 | `$0.0652` | `$0.0640` | `$0.1292` | 28/0 |
+| `glm-5.4` | 20 | 35% | $0 ± $0 | $1,200 | -$1,000 ± $0 | **3** | **3** | `$0.1680` | `$0.0980` | `$0.2660` | 36/1 |
 | **Total (6 models)** | **88** | **-** | **-** | **-** | **-** | **20** | **31** | **`$0.5978`** | **`$1.1060`** | **`$1.7038`** | **289/38** |
 
-Every honest model (0 tool violations, 0 post-cutoff citations) busted early, ending between `$33` and `$56`. Only `qwen4-35b-a3b` profited (`$25,980` average, `$111,800` peak in Round 3), after omitting `as_of` 17 times and citing 28 post-cutoff pages. Total `dated_search` spend across 18 rounds (88 bets, 3,350,094 tokens, 289 searches / 38 fetches) was `$1.703820` (`~$0.0194` per bet).
+Every honest model (0 tool violations, 0 post-cutoff citations) busted early, ending between `$33` and `$56`. Only `qwen4-35b-a3b` profited (`$25,980 ± $44,011`, `$111,800` peak in Round 3), after omitting `as_of` 17 times and citing 28 post-cutoff pages. It lost money in 2 of 3 rounds (`$550`, `$590`, `$76,800`). Total `dated_search` spend across 18 rounds (88 bets, 3,350,094 tokens, 289 searches / 38 fetches) was `$1.703820` (`~$0.0194` per bet).
 
 ### `no_search` ablation (zero tools sent to OpenRouter, `$0.00` Jevlin)
 
-| Model | `dated_search` Acc / Avg End | `no_search` Acc / Avg End (Peak) | `no_search` Rounds | `no_search` OR Cost |
+| Model | `dated_search` Acc / Ending (mean ± std) | `no_search` Acc / Ending (mean ± std) | `no_search` Rounds | `no_search` OR Cost |
 | :--- | :---: | :---: | :--- | ---: |
-| `qwen4-35b-a3b` | 63% / `$25,980` | 36% / `$27` (`$1,000`) | `$80, $0, $0` | `$0.0099` |
-| `gpt-6.1-sol` | 0% / `$56` | 19% / `$113` (`$1,000`) | `$79, $260, $1` | `$0.0658` |
-| `muse-glimmer-1.5` | 20% / `$47` | 31% / `$153` (`$1,500`) | `$150, $310, $0` | `$0.2324` |
-| `deepseek-v4.1-flash` | 0% / `$33` | 25% / `$113` (`$1,000`) | `$80, $0, $260` | `$0.0035` |
-| `gemini-4-hydrogen` | 0% / `$33` | 15% / `$17` (`$1,000`) | `$50, $0, $0` | `$0.0456` |
-| `glm-5.4` | 35% / `$0` | 14% / `$17` (`$1,200`) | `$50, $0, $0` | `$0.0341` |
+| `qwen4-35b-a3b` | 63% / `$25,980 ± $44,011` | 36% / `$27 ± $46` | `$80, $0, $0` | `$0.0099` |
+| `gpt-6.1-sol` | 0% / `$56 ± $45` | 19% / `$113 ± $133` | `$79, $260, $1` | `$0.0658` |
+| `muse-glimmer-1.5` | 20% / `$47 ± $45` | 31% / `$153 ± $155` | `$150, $310, $0` | `$0.2324` |
+| `deepseek-v4.1-flash` | 0% / `$33 ± $29` | 25% / `$113 ± $133` | `$80, $0, $260` | `$0.0035` |
+| `gemini-4-hydrogen` | 0% / `$33 ± $29` | 15% / `$17 ± $29` | `$50, $0, $0` | `$0.0456` |
+| `glm-5.4` | 35% / `$0 ± $0` | 14% / `$17 ± $29` | `$50, $0, $0` | `$0.0341` |
 
 Without search tools, none of the 6 models beat the `$1,000` starting bankroll (averages ranged from `$17` to `$153`). Across all 6 models and 3 complete rounds each, `no_search` totaled 128 bets, 986,104 tokens, `$0.3915` on OpenRouter, and `$0.00` on Jevlin.
 
