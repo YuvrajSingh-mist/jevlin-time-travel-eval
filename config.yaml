@@ -15,7 +15,6 @@ sampling:
   top_logprobs: 20
   parallel_tool_calls: false
   default_effort: low
-  max_turns: 6          # 5 tool-calling turns + turn 6 forced final JSON
   max_retries: 3        # unified retry loop for API errors & JSON/bet parse errors
 
 jevlin:

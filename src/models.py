@@ -10,7 +10,6 @@ from langfuse.openai import OpenAI
 
 from .config import (
     DEFAULT_LOGPROBS,
-    DEFAULT_MAX_TURNS,
     DEFAULT_PARALLEL_TOOL_CALLS,
     DEFAULT_TEMPERATURE,
     DEFAULT_TOP_LOGPROBS,
@@ -41,7 +40,6 @@ def call_model(
     effort: str | None = None,
     seed: int = 42,
     tool_session: JevlinToolSession | None = None,
-    max_turns: int = DEFAULT_MAX_TURNS,
     session_id: str | None = None,
     condition: str | None = None,
     round_num: int | None = None,
@@ -115,22 +113,12 @@ def call_model(
     trace: list[dict[str, Any]] = []
 
     with propagate_attributes(**attr_kwargs):
-        for turn in range(max_turns):
-            force_final = turn >= max_turns - 1
-            if force_final and tool_session is not None:
-                messages.append({
-                    "role": "user",
-                    "content": (
-                        "Tool budget reached. Do NOT call any more tools. "
-                        "Using the information already gathered above, return ONLY your final raw JSON "
-                        f"with prediction ('YES' or 'NO'), bet_amount strictly between {MIN_BET:.2f} and {bankroll:.2f}, "
-                        "reasoning, and citations."
-                    ),
-                })
+        turn = 0
+        while True:
             call_kwargs = {**base_kwargs, "messages": messages}
             if tool_session is not None:
                 call_kwargs["tools"] = TOOL_SCHEMAS
-                call_kwargs["tool_choice"] = "none" if force_final else "auto"
+                call_kwargs["tool_choice"] = "auto"
 
             parsed = None
             raw = ""
@@ -156,7 +144,7 @@ def call_model(
                 )
                 tool_calls = getattr(message, "tool_calls", None) or []
                 dsml_recovered = False
-                if tool_session is not None and not tool_calls and not force_final:
+                if tool_session is not None and not tool_calls:
                     recovered = parse_dsml_tool_calls(message.content or "")
                     if recovered:
                         dsml_recovered = True
@@ -181,7 +169,7 @@ def call_model(
                         for tc in tool_calls
                     ],
                 }
-                if tool_session is not None and tool_calls and not force_final:
+                if tool_session is not None and tool_calls:
                     break
 
                 raw = message.content or ""
@@ -196,7 +184,7 @@ def call_model(
                         continue
                     raise
 
-            if tool_session is not None and tool_calls and not force_final:
+            if tool_session is not None and tool_calls:
                 if dsml_recovered:
                     asst_msg: dict[str, Any] = {
                         "role": "assistant",
@@ -220,6 +208,7 @@ def call_model(
                         obs_logs.append(tool_session.tool_log[-1])
                 turn_trace["tool_audit"] = obs_logs
                 trace.append(turn_trace)
+                turn += 1
                 continue
 
             assert parsed is not None

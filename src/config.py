@@ -31,7 +31,6 @@ DEFAULT_LOGPROBS: bool = bool(_samp["logprobs"])
 DEFAULT_TOP_LOGPROBS: int = int(_samp["top_logprobs"])
 DEFAULT_PARALLEL_TOOL_CALLS: bool = bool(_samp["parallel_tool_calls"])
 DEFAULT_EFFORT: str = str(_samp["default_effort"])
-DEFAULT_MAX_TURNS: int = int(_samp["max_turns"])
 MAX_RETRIES: int = int(_samp["max_retries"])
 
 DEFAULT_JEVLIN_PROVIDER: str = str(_jv["provider"])
