@@ -75,7 +75,7 @@ def write_report(run_dir: Path, manifest: dict[str, Any], summary: dict[str, Any
             f"| **${tc.get('jevlin_cost_usd', 0.0):.6f}** | **{tc.get('jevlin_searches', 0)}/{tc.get('jevlin_fetches', 0)}** "
             f"| **{tc.get('jevlin_cache_hits', 0)}** | **${tc.get('total_cost_usd', 0.0):.6f}** |"
         )
-        lines += ["", "![Bankroll](pnl_curve.svg)", "", "![Brier](brier_bars.svg)", ""]
+        lines += ["", "![Bankroll](pnl_curve.svg)", ""]
     (run_dir / "report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 

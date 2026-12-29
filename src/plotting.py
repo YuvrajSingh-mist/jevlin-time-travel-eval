@@ -66,70 +66,44 @@ def render_pnl_curve(summary: dict[str, Any], out_path: Path) -> None:
 
 
 def render_brier_bars(summary: dict[str, Any], out_path: Path) -> None:
-    conds = summary.get("conditions", {})
-    order = [c for c in ("no_search", "dated_search") if c in conds]
-    if not order:
-        return
-    w, h, pl, pr, pt, pb = 640, 340, 72, 32, 68, 60
-    pw, ph = w - pl - pr, h - pt - pb
-    hi = max(0.32, max(conds[c]["metrics"]["mean_brier"] for c in order) + 0.06)
-    yo = lambda v: pt + (1 - v / hi) * ph
-
-    lines = _canvas(w, h, "Mean Brier Score (Lower Is Better)", "Dashed line at 0.25 = 50/50 coin flip")
-    for k in range(5):
-        v = hi * (k / 4)
-        lines += [f'<line x1="{pl}" y1="{yo(v):.1f}" x2="{w - pr}" y2="{yo(v):.1f}" stroke="#e2e8f0"/>',
-                  f'<text x="{pl - 8}" y="{yo(v) + 4:.1f}" text-anchor="end" font-size="11" fill="#64748b">{v:.2f}</text>']
-    lines.append(f'<line x1="{pl}" y1="{yo(0.25):.1f}" x2="{w - pr}" y2="{yo(0.25):.1f}" stroke="#f59e0b" stroke-width="1.6" stroke-dasharray="6,4"/>')
-
-    slot = pw / len(order)
-    bw = min(130, slot * 0.48)
-    for i, cond in enumerate(order):
-        color, label = COLORS[cond]
-        val = conds[cond]["metrics"]["mean_brier"]
-        cx = pl + slot * (i + 0.5)
-        lines += [
-            f'<rect x="{cx - bw / 2:.1f}" y="{yo(val):.1f}" width="{bw:.1f}" height="{(pt + ph) - yo(val):.1f}" rx="5" fill="{color}"/>',
-            f'<text x="{cx:.1f}" y="{yo(val) - 8:.1f}" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">{val:.4f}</text>',
-            f'<text x="{cx:.1f}" y="{pt + ph + 24}" text-anchor="middle" font-size="12" fill="#334155">{html.escape(label)}</text>',
-        ]
-    lines.append("</svg>")
-    out_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return
 
 
 def render_comparison_svg(runs: list[dict[str, Any]], out_path: Path) -> None:
     if not runs:
         return
-    w, h, pl, pr, pt, pb = 880, 390, 72, 32, 68, 82
+    w, h, pl, pr, pt, pb = 920, 390, 82, 32, 68, 92
     pw, ph = w - pl - pr, h - pt - pb
-    conds = ("no_search", "dated_search")
-    hi = max(0.35, max(r["summary"]["conditions"][c]["metrics"]["mean_brier"] for r in runs for c in conds if c in r["summary"]["conditions"]) + 0.06)
+    vals = [
+        float(r["summary"]["conditions"]["dated_search"]["metrics"]["ending_bankroll"])
+        for r in runs
+        if "dated_search" in r["summary"].get("conditions", {})
+    ]
+    if not vals:
+        return
+    hi = max(1200.0, max(vals) * 1.12)
     yo = lambda v: pt + (1 - v / hi) * ph
-
-    lines = _canvas(w, h, "Multi-Model Brier Comparison", "Identical 20 questions & saved Jevlin evidence (dashed = 0.25)")
+    lines = _canvas(w, h, "Multi-Model Ending Bankroll (3-Round Avg)", "Dashed line = $1,000 starting bankroll")
     for k in range(5):
         v = hi * (k / 4)
-        lines += [f'<line x1="{pl}" y1="{yo(v):.1f}" x2="{w - pr}" y2="{yo(v):.1f}" stroke="#e2e8f0"/>',
-                  f'<text x="{pl - 8}" y="{yo(v) + 4:.1f}" text-anchor="end" font-size="11" fill="#64748b">{v:.2f}</text>']
-    lines.append(f'<line x1="{pl}" y1="{yo(0.25):.1f}" x2="{w - pr}" y2="{yo(0.25):.1f}" stroke="#f59e0b" stroke-width="1.6" stroke-dasharray="6,4"/>')
-
-    gw = pw / len(runs)
-    bw, gap = min(54, (gw * 0.68) / 2), 8
-    for gi, r in enumerate(runs):
-        cx = pl + gw * (gi + 0.5)
-        sx = cx - (2 * bw + gap) / 2
-        for ci, c in enumerate(conds):
-            if c not in r["summary"]["conditions"]:
-                continue
-            val = r["summary"]["conditions"][c]["metrics"]["mean_brier"]
-            x = sx + ci * (bw + gap)
-            lines += [
-                f'<rect x="{x:.1f}" y="{yo(val):.1f}" width="{bw:.1f}" height="{(pt + ph) - yo(val):.1f}" rx="4" fill="{COLORS[c][0]}"/>',
-                f'<text x="{x + bw / 2:.1f}" y="{yo(val) - 6:.1f}" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">{val:.2f}</text>',
-            ]
-        lbl = r["model"].split("/")[-1].replace(":free", "") + (f" ({r['effort']})" if r.get("effort") else "")
-        lines.append(f'<text x="{cx:.1f}" y="{pt + ph + 22}" text-anchor="middle" font-size="11" font-weight="600" fill="#0f172a">{html.escape(lbl)}</text>')
-    lines += _legend([(COLORS[c][0], COLORS[c][1]) for c in conds], h - 22) + ["</svg>"]
+        lines += [f'<line x1="{pl}" y1="{yo(v):.1f}" x2="{w - pr}" y2="{yo(v):.1f}" stroke="#ded8cc"/>',
+                  f'<text x="{pl - 8}" y="{yo(v) + 4:.1f}" text-anchor="end" font-size="11" fill="#7a7266">${v:,.0f}</text>']
+    lines.append(f'<line x1="{pl}" y1="{yo(1000):.1f}" x2="{w - pr}" y2="{yo(1000):.1f}" stroke="#7d6146" stroke-width="1.4" stroke-dasharray="6,4"/>')
+    slot = pw / len(runs)
+    bw = min(56, slot * 0.6)
+    for i, r in enumerate(runs):
+        m = r["summary"]["conditions"].get("dated_search", {}).get("metrics")
+        if not m:
+            continue
+        val = float(m["ending_bankroll"])
+        cx = pl + slot * (i + 0.5)
+        col = "#00768a" if val > 1000 else "#a81c1c"
+        lines += [
+            f'<rect x="{cx - bw / 2:.1f}" y="{yo(val):.1f}" width="{bw:.1f}" height="{max(2, (pt + ph) - yo(val)):.1f}" rx="3" fill="{col}"/>',
+            f'<text x="{cx:.1f}" y="{yo(val) - 6:.1f}" text-anchor="middle" font-size="10" font-weight="600" fill="#2b2723">${val:,.0f}</text>',
+            f'<text x="{cx:.1f}" y="{pt + ph + 16:.1f}" text-anchor="middle" font-size="8.5" fill="#57534e">{html.escape(r["model"].split("/")[-1][:14])}</text>',
+        ]
+    lines.append("</svg>")
     out_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
@@ -138,4 +112,3 @@ def render_charts(run_dir: Path) -> None:
     if sp.exists():
         summary = json.loads(sp.read_text(encoding="utf-8"))
         render_pnl_curve(summary, run_dir / "pnl_curve.svg")
-        render_brier_bars(summary, run_dir / "brier_bars.svg")
