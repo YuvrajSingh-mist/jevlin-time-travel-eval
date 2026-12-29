@@ -95,6 +95,23 @@ Rebuild the portable SQLite traces database:
 uv run python -m src.build_traces_db
 ```
 
+### CLI flags (`python -m src.runner`)
+
+| Flag | Default | Description |
+| :--- | :--- | :--- |
+| `--model` | `None` | Model alias from `config.yaml` (e.g. `qwen4-35b-a3b`). |
+| `--effort` | `None` | Reasoning effort level (`none`, `minimal`, `low`, `medium`, `high`). |
+| `--questions` | `data/questions.json` | Path to the JSON list of events to evaluate. |
+| `--conditions` | `dated_search` | Comma-separated run modes (`dated_search`, `no_search`). |
+| `--rounds` | `3` | Number of fresh `$1,000` rounds per condition. |
+| `--seed` | `42` | Sampling seed sent to OpenRouter. |
+| `--provider` | `keenable` | Jevlin search backend provider. |
+| `--limit` | `0` | Cap on number of events (`0` runs all 10). |
+| `--run-name` | auto-generated | Output folder name under `runs/`. |
+| `--reuse-evidence` | `None` | Path to replay saved search evidence instead of calling Jevlin. |
+| `--evidence-only` | `false` | Fetch and save search evidence without calling the LLM. |
+| `--skip-probe` | `false` | Skip the upfront HTTP-200 `seed`/`top_p`/provider check. |
+
 ## Citation
 
 If you use this eval harness, datasets, or traces, cite it using the [Research Impact Ledger](https://yuvrajsingh.io/research-impact/) entries below:
