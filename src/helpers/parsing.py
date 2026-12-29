@@ -76,8 +76,8 @@ def extract_yes_no_prob(resp: Any) -> float | None:
     return None
 
 
-def extract_openai_usage(resp: Any) -> dict[str, Any]:
-    """Normalize token usage, cost, and telemetry metadata from OpenRouter/OpenAI-compatible responses."""
+def extract_openrouter_usage(resp: Any) -> dict[str, Any]:
+    """Normalize token usage, cost, and telemetry metadata from OpenRouter responses."""
     usage = getattr(resp, "usage", None)
     if usage is None:
         return {}

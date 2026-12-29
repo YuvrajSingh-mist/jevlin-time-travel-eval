@@ -15,7 +15,7 @@ from .config import (
     OPENROUTER_BASE_URL,
     ModelSpec,
 )
-from .helpers import extract_openai_usage, extract_yes_no_prob, parse_bet_json
+from .helpers import extract_openrouter_usage, extract_yes_no_prob, parse_bet_json
 from .prompts import MIN_BET, SYSTEM_PROMPT, build_user_prompt
 from .tools import TOOL_SCHEMAS, JevlinToolSession
 
@@ -121,7 +121,7 @@ def call_model(
                         continue
                     raise
 
-            turn_usages.append(extract_openai_usage(resp))
+            turn_usages.append(extract_openrouter_usage(resp))
             message = resp.choices[0].message
             msg_extra = getattr(message, "model_extra", None) or {}
             turn_reasoning = (

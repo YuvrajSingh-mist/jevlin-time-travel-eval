@@ -46,7 +46,7 @@ As in my [Agentic RL for Beginners](https://www.neatrl.com/agentic-rl) notes on 
 
 - Python 3.10+
 - A Jevlin API key with `keys:mint` scope (for server-pinned Run Keys)
-- Any OpenAI-compatible LLM key (`OPENAI_API_KEY`, OpenRouter, Gemini OpenAI-compat, or local Ollama)
+- An OpenRouter API key (`OPENROUTER_API_KEY`) for open-weight models with `logprobs` + `tools`
 - `questions.json`, `eval.py`, `score.py`, and `plot.py`
 
 ### 1. Install dependencies
@@ -59,7 +59,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 
 export JEVLIN_API_KEY="your-jevlin-key"
-export OPENAI_API_KEY="your-llm-key"
+export OPENROUTER_API_KEY="your-openrouter-key"
 ```
 
 ### 2. Lock 10 binary questions (`questions.json`)
@@ -184,15 +184,8 @@ python eval.py \
   --reuse-evidence runs/run-20261228T175909Z \
   --run-name gemma-4-31b-free
 
-# Free-tier Gemini via Google AI Studio OpenAI-compat endpoint
-python eval.py \
-  --model gemini-helium \
-  --base-url https://generativelanguage.googleapis.com/v1beta/openai/ \
-  --reuse-evidence runs/run-20261228T175909Z \
-  --run-name gemini-helium-minimal
-
 # Build the multi-model table and SVG chart
-python compare.py
+python -m src.compare
 ```
 
 ---
