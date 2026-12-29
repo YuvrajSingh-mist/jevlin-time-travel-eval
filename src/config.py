@@ -54,4 +54,16 @@ MODEL_REGISTRY: dict[str, ModelSpec] = {
         supports_seed=False,
         note="logprobs=Yes, seed=No, tools=Yes ($0.30/$1.20 per 1M)",
     ),
+    "glm-5.4": ModelSpec(
+        alias="glm-5.4",
+        model_id="z-ai/glm-5.4",
+        supports_seed=True,
+        note="logprobs=Yes, seed=Yes, tools=Yes ($1.40/$4.40 per 1M)",
+    ),
+    "mistral-5-flash": ModelSpec(
+        alias="mistral-5-flash",
+        model_id="mistralai/mistral-5-flash",
+        supports_seed=True,
+        note="logprobs=Yes, seed=Yes, tools=Yes ($0.08/$0.24 per 1M)",
+    ),
 }
