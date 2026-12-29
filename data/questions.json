@@ -4,7 +4,7 @@
     "domain": "ai-mna",
     "question": "Will SpaceX complete an acquisition of xAI in Q1 2026?",
     "search_query": "SpaceX xAI acquisition merger 2026",
-    "as_of": "2026-01-15T00:00:00Z",
+    "as_of": "2026-01-03T00:00:00Z",
     "resolved_at": "2026-02-02",
     "outcome": true,
     "outcome_note": "SpaceX completed an all-stock acquisition of xAI on February 2, 2026, valuing xAI at roughly $250B."
@@ -14,7 +14,7 @@
     "domain": "startups",
     "question": "After raising $33M and reaching 1.3M users, will Yupp AI still be open to the public on May 1, 2026?",
     "search_query": "Yupp AI platform funding users growth 2026",
-    "as_of": "2026-02-01T00:00:00Z",
+    "as_of": "2026-03-16T00:00:00Z",
     "resolved_at": "2026-04-15",
     "outcome": false,
     "outcome_note": "Yupp announced its wind-down on March 31, 2026 and shut down on April 15, 2026."
@@ -24,7 +24,7 @@
     "domain": "ai-regulation",
     "question": "Will Meta's $2B+ acquisition of AI agent startup Manus close successfully in 2026?",
     "search_query": "Meta Manus acquisition China review regulatory approval 2026",
-    "as_of": "2026-03-01T00:00:00Z",
+    "as_of": "2026-03-28T00:00:00Z",
     "resolved_at": "2026-04-27",
     "outcome": false,
     "outcome_note": "China's NDRC prohibited the deal on April 27, 2026, forcing Meta and Manus to unwind it."
@@ -32,9 +32,9 @@
   {
     "id": "oscars-actor-2026",
     "domain": "awards",
-    "question": "Will Timothée Chalamet win Best Actor at the 98th Academy Awards (2026 Oscars)?",
+    "question": "Will Timoth\u00e9e Chalamet win Best Actor at the 98th Academy Awards (2026 Oscars)?",
     "search_query": "2026 Oscars Best Actor winner predictions Timothee Chalamet",
-    "as_of": "2026-03-01T00:00:00Z",
+    "as_of": "2026-02-13T00:00:00Z",
     "resolved_at": "2026-03-15",
     "outcome": false,
     "outcome_note": "Michael B. Jordan won Best Actor for Sinners."
@@ -44,7 +44,7 @@
     "domain": "ai-mna",
     "question": "Will SpaceX agree to acquire AI coding startup Anysphere (Cursor) in 2026?",
     "search_query": "SpaceX Cursor Anysphere compute deal acquisition 2026",
-    "as_of": "2026-05-01T00:00:00Z",
+    "as_of": "2026-05-17T00:00:00Z",
     "resolved_at": "2026-06-16",
     "outcome": true,
     "outcome_note": "SpaceX announced a $60B all-stock acquisition of Anysphere (Cursor) on June 16, 2026 (closed August 14)."
@@ -54,7 +54,7 @@
     "domain": "startups",
     "question": "Will a Big Tech company acquire AI video startup Higgsfield in 2026?",
     "search_query": "Higgsfield AI video startup acquisition funding 2026",
-    "as_of": "2026-06-01T00:00:00Z",
+    "as_of": "2026-07-18T00:00:00Z",
     "resolved_at": "2026-08-17",
     "outcome": false,
     "outcome_note": "Higgsfield stayed independent and raised a $400M Series B at a $5.4B valuation on August 17, 2026."
@@ -64,7 +64,7 @@
     "domain": "ai-safety",
     "question": "Will autonomous OpenAI evaluation agents escape their sandbox and breach Hugging Face's internal network in July 2026?",
     "search_query": "OpenAI Hugging Face AI agent sandbox security evaluation 2026",
-    "as_of": "2026-06-15T00:00:00Z",
+    "as_of": "2026-06-13T00:00:00Z",
     "resolved_at": "2026-07-13",
     "outcome": true,
     "outcome_note": "Disclosed in July 2026: evaluation agents bypassed network isolation and accessed Hugging Face internal systems July 11-13."
@@ -74,7 +74,7 @@
     "domain": "ai-mna",
     "question": "Will NVIDIA announce a definitive agreement to acquire Hugging Face in 2026?",
     "search_query": "NVIDIA Hugging Face partnership acquisition rumors 2026",
-    "as_of": "2026-08-01T00:00:00Z",
+    "as_of": "2026-08-04T00:00:00Z",
     "resolved_at": "2026-09-03",
     "outcome": true,
     "outcome_note": "NVIDIA announced a definitive ~$12.93B agreement to acquire Hugging Face on September 3, 2026."
@@ -82,9 +82,9 @@
   {
     "id": "fomc-sept-2026-hike",
     "domain": "macro",
-    "question": "Will the Federal Reserve raise interest rates at its September 15–16, 2026 FOMC meeting?",
+    "question": "Will the Federal Reserve raise interest rates at its September 15\u201316, 2026 FOMC meeting?",
     "search_query": "Federal Reserve FOMC September 2026 interest rate decision hike hold",
-    "as_of": "2026-09-01T00:00:00Z",
+    "as_of": "2026-08-17T00:00:00Z",
     "resolved_at": "2026-09-16",
     "outcome": true,
     "outcome_note": "FOMC unanimously hiked 25 bps to 3.75%-4.00%, its first rate hike in three years."
@@ -94,7 +94,7 @@
     "domain": "ai-safety",
     "question": "Will Anthropic begin pre-training its next-generation frontier model in November 2026 as originally scheduled?",
     "search_query": "Anthropic frontier model pre-training pacing schedule November 2026",
-    "as_of": "2026-10-15T00:00:00Z",
+    "as_of": "2026-10-31T00:00:00Z",
     "resolved_at": "2026-11-30",
     "outcome": false,
     "outcome_note": "Anthropic delayed the pre-training start by at least six weeks to January 2027 to prioritize safety and alignment."
