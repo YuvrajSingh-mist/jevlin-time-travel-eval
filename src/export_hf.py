@@ -16,9 +16,8 @@ from .helpers import write_jsonl
 HF_NAMESPACE = "YuvrajSingh9886"
 COLLECTION_TITLE = "Jevlin Time Travel Eval"
 COLLECTION_DESC = (
-    "Per-model datasets for the Jevlin Time Travel Experiment: forecasting 10 resolved 2026 binary events "
-    "under no_search vs. agentic dated_search with API logprobs, cutoff auditing, full reasoning traces, "
-    "Langfuse telemetry links, and exact OpenRouter + Jevlin spending."
+    "Per-model datasets for the Jevlin Time Travel Eval: 10 2026 events, dated_search, "
+    "API logprobs, cutoff audits, traces, Langfuse & costs."
 )
 
 
