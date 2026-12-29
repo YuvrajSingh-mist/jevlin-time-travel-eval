@@ -29,6 +29,8 @@ We run the same model on 10 resolved binary events from 2026 (5 YES, 5 NO, acros
 | `dated_search` | Jevlin search pinned server-side to `as_of` | Fair run using only pre-event web evidence |
 | `live_search` | Today's live web | Measure how much future search results inflate scores |
 
+> **Quick note on `as_of`:** Each question's `as_of` cutoff is set to **exactly 30 days before resolution**. `as_of` is strictly an **upper bound (ceiling)**, not a lower bound — a 2016 page is technically allowed under `<= as_of`. Jevlin's underlying search engine (Keenable) keeps results recent by ranking on relevance to the model's query (e.g., `"SpaceX xAI acquisition 2026"`).
+
 ### Agentic RL View (MDP Formulation)
 
 As in my [Agentic RL for Beginners](https://www.neatrl.com/agentic-rl) notes on NeatRL, this eval already has the structure of an RL environment even before any training:
