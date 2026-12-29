@@ -93,7 +93,7 @@ def call_model(
         "temperature": DEFAULT_TEMPERATURE,
         "top_p": DEFAULT_TOP_P,
         "logprobs": True,
-        "top_logprobs": 5,
+        "top_logprobs": 20,
     }
     if spec.supports_seed:
         base_kwargs["seed"] = seed

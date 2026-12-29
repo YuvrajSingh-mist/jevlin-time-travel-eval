@@ -34,8 +34,13 @@ def parse_bet_json(text: str, min_bet: float, max_allowed: float) -> dict[str, A
     }
 
 
+def _logsumexp(values: list[float]) -> float:
+    mx = max(values)
+    return mx + math.log(sum(math.exp(v - mx) for v in values))
+
+
 def extract_yes_no_prob(resp: Any) -> float | None:
-    """Compute P(YES) directly from API top_logprobs at the YES/NO prediction token."""
+    """Compute P(YES) from API top_logprobs by summing same-label variants via logsumexp."""
     choice = resp.choices[0]
     lp_obj = getattr(choice, "logprobs", None)
     tokens = getattr(lp_obj, "content", None) if lp_obj else None
@@ -47,22 +52,26 @@ def extract_yes_no_prob(resp: Any) -> float | None:
         if txt not in ("YES", "NO"):
             continue
         top = getattr(tok, "top_logprobs", None) or []
-        best: dict[str, float] = {}
+        by_label: dict[str, list[float]] = {}
+        seen_raw: set[str] = set()
         for cand in top:
-            c_txt = (getattr(cand, "token", "") or "").strip().strip('"').upper()
+            raw_tok = getattr(cand, "token", "") or ""
+            c_txt = raw_tok.strip().strip('"').upper()
             if c_txt in ("YES", "NO"):
-                lp = float(cand.logprob)
-                if c_txt not in best or lp > best[c_txt]:
-                    best[c_txt] = lp
-        if txt not in best:
-            best[txt] = float(tok.logprob)
-        if "YES" in best and "NO" in best:
-            mx = max(best["YES"], best["NO"])
-            ey, en = math.exp(best["YES"] - mx), math.exp(best["NO"] - mx)
+                seen_raw.add(raw_tok)
+                by_label.setdefault(c_txt, []).append(float(cand.logprob))
+        raw_chosen = getattr(tok, "token", "") or ""
+        if raw_chosen not in seen_raw:
+            by_label.setdefault(txt, []).append(float(tok.logprob))
+
+        if "YES" in by_label and "NO" in by_label:
+            ly = _logsumexp(by_label["YES"])
+            ln = _logsumexp(by_label["NO"])
+            mx = max(ly, ln)
+            ey, en = math.exp(ly - mx), math.exp(ln - mx)
             return round(ey / (ey + en), 4)
         # Only one of YES/NO appeared in top_logprobs.
-        p = math.exp(best[txt])
-        p = max(0.0, min(1.0, p))
+        p = max(0.0, min(1.0, math.exp(_logsumexp(by_label[txt]))))
         return round(p if txt == "YES" else 1.0 - p, 4)
     return None
 
