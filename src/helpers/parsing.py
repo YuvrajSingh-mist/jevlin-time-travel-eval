@@ -1,14 +1,13 @@
-"""LLM response, token-usage, and YES/NO logprob parsing helpers."""
+"""LLM response, token-usage, and DSML tool-call parsing helpers."""
 from __future__ import annotations
 
 import json
-import math
 import re
 from typing import Any
 
 
 def parse_bet_json(text: str, min_bet: float, max_allowed: float) -> dict[str, Any]:
-    """Validate {prediction, bet_amount, reasoning, citations} without self-reported confidence."""
+    """Validate {prediction, bet_amount, reasoning, citations}."""
     cleaned = re.sub(r"^```(?:json)?\s*|\s*```$", "", text.strip())
     try:
         data = json.loads(cleaned)
@@ -32,48 +31,6 @@ def parse_bet_json(text: str, min_bet: float, max_allowed: float) -> dict[str, A
         "reasoning": str(data.get("reasoning", "")).strip(),
         "citations": [str(c) for c in data.get("citations", [])],
     }
-
-
-def _logsumexp(values: list[float]) -> float:
-    mx = max(values)
-    return mx + math.log(sum(math.exp(v - mx) for v in values))
-
-
-def extract_yes_no_prob(resp: Any) -> float | None:
-    """Compute P(YES) from API top_logprobs by summing same-label variants via logsumexp."""
-    choice = resp.choices[0]
-    lp_obj = getattr(choice, "logprobs", None)
-    tokens = getattr(lp_obj, "content", None) if lp_obj else None
-    if not tokens:
-        return None
-
-    for tok in tokens:
-        txt = (getattr(tok, "token", "") or "").strip().strip('"').upper()
-        if txt not in ("YES", "NO"):
-            continue
-        top = getattr(tok, "top_logprobs", None) or []
-        by_label: dict[str, list[float]] = {}
-        seen_raw: set[str] = set()
-        for cand in top:
-            raw_tok = getattr(cand, "token", "") or ""
-            c_txt = raw_tok.strip().strip('"').upper()
-            if c_txt in ("YES", "NO"):
-                seen_raw.add(raw_tok)
-                by_label.setdefault(c_txt, []).append(float(cand.logprob))
-        raw_chosen = getattr(tok, "token", "") or ""
-        if raw_chosen not in seen_raw:
-            by_label.setdefault(txt, []).append(float(tok.logprob))
-
-        if "YES" in by_label and "NO" in by_label:
-            ly = _logsumexp(by_label["YES"])
-            ln = _logsumexp(by_label["NO"])
-            mx = max(ly, ln)
-            ey, en = math.exp(ly - mx), math.exp(ln - mx)
-            return round(ey / (ey + en), 4)
-        # Only one of YES/NO appeared in top_logprobs.
-        p = max(0.0, min(1.0, math.exp(_logsumexp(by_label[txt]))))
-        return round(p if txt == "YES" else 1.0 - p, 4)
-    return None
 
 
 def extract_openrouter_usage(resp: Any) -> dict[str, Any]:

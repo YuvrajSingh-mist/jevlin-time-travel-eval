@@ -9,17 +9,15 @@ from langfuse import get_client, observe, propagate_attributes
 from langfuse.openai import OpenAI
 
 from .config import (
-    DEFAULT_LOGPROBS,
     DEFAULT_PARALLEL_TOOL_CALLS,
     DEFAULT_TEMPERATURE,
-    DEFAULT_TOP_LOGPROBS,
     DEFAULT_TOP_P,
     MAX_RETRIES,
     MODEL_REGISTRY,
     OPENROUTER_BASE_URL,
     ModelSpec,
 )
-from .helpers import extract_openrouter_usage, extract_yes_no_prob, parse_bet_json, parse_dsml_tool_calls
+from .helpers import extract_openrouter_usage, parse_bet_json, parse_dsml_tool_calls
 from .prompts import MIN_BET, SYSTEM_PROMPT, build_user_prompt
 from .tools import TOOL_SCHEMAS, JevlinToolSession
 
@@ -92,18 +90,18 @@ def call_model(
     base_kwargs: dict[str, Any] = {
         "model": spec.model_id,
         "temperature": DEFAULT_TEMPERATURE,
-        "top_p": DEFAULT_TOP_P,
-        "logprobs": DEFAULT_LOGPROBS,
-        "top_logprobs": DEFAULT_TOP_LOGPROBS,
         "parallel_tool_calls": DEFAULT_PARALLEL_TOOL_CALLS,
-        "extra_body": {
+    }
+    if spec.send_top_p:
+        base_kwargs["top_p"] = DEFAULT_TOP_P
+    if spec.provider_tag:
+        base_kwargs["extra_body"] = {
             "provider": {
                 "only": [spec.provider_tag],
                 "allow_fallbacks": False,
                 "require_parameters": True,
             }
-        },
-    }
+        }
     if spec.supports_seed:
         base_kwargs["seed"] = seed
     if chosen_effort:
@@ -213,7 +211,6 @@ def call_model(
 
             assert parsed is not None
             trace.append(turn_trace)
-            p_yes_lp = extract_yes_no_prob(resp)
             jevlin_usage = tool_session.usage_summary() if tool_session else {
                 "searches": 0, "fetches": 0, "cost_micros": 0, "cost_usd": 0.0, "cache_hits": 0, "latency_ms": 0,
             }
@@ -234,7 +231,6 @@ def call_model(
             lf.update_current_span(
                 output={
                     **parsed,
-                    "p_yes_logprob": p_yes_lp,
                     "cutoff_violations": tool_session.cutoff_violations if tool_session else 0,
                 },
                 metadata={
@@ -245,7 +241,6 @@ def call_model(
             )
             meta = {
                 "resolved_model": getattr(resp, "model", spec.model_id),
-                "p_yes_logprob": p_yes_lp,
                 "usage": total_usage,
                 "turn_usages": turn_usages,
                 "jevlin_usage": jevlin_usage,

@@ -11,8 +11,6 @@ experiment:
 sampling:
   temperature: 0.7
   top_p: 0.95
-  logprobs: true
-  top_logprobs: 20
   parallel_tool_calls: false
   default_effort: low
   max_retries: 3        # unified retry loop for API errors & JSON/bet parse errors
@@ -28,33 +26,67 @@ huggingface:
   repo_id: YuvrajSingh9886/jevlin-time-travel-eval
 
 models:
+  # 6 Open-Weight Models
   deepseek-v4.1-flash:
     model_id: deepseek/deepseek-v4.1-flash-1214
     provider_tag: morph/fp8
     supports_seed: true
-    note: "Pinned morph/fp8: tools=Yes, logprobs=Yes, seed=Yes ($0.04/$0.27 per 1M)"
+    note: "Pinned morph/fp8 ($0.04/$0.27 per 1M)"
   qwen4-35b-a3b:
     model_id: qwen/qwen4-35b-a3b
     provider_tag: primeintellect/fp8
     supports_seed: true
-    note: "Pinned primeintellect/fp8: tools=Yes, logprobs=Yes, top_logprobs=20, seed=Yes ($0.06/$0.36 per 1M)"
+    note: "Pinned primeintellect/fp8 ($0.06/$0.36 per 1M)"
   intellect-4:
     model_id: prime-intellect/intellect-4
     provider_tag: primeintellect/mxfp8
     supports_seed: false
-    note: "Pinned primeintellect/mxfp8: tools=Yes, logprobs=Yes, seed=No ($0.10/$0.40 per 1M)"
+    note: "Pinned primeintellect/mxfp8 ($0.10/$0.40 per 1M)"
   kimi-k3.2-flash:
     model_id: moonshotai/kimi-k3.2-flash
     provider_tag: moonshotai
     supports_seed: false
-    note: "Pinned moonshotai: tools=Yes, logprobs=Yes, seed=No ($0.30/$1.20 per 1M)"
+    note: "Pinned moonshotai ($0.30/$1.20 per 1M)"
   glm-5.4:
     model_id: z-ai/glm-5.4
     provider_tag: primeintellect
     supports_seed: true
-    note: "Pinned primeintellect: tools=Yes, logprobs=Yes, seed=Yes ($1.20/$4.00 per 1M)"
+    note: "Pinned primeintellect ($1.20/$4.00 per 1M)"
   muse-glimmer-1.5:
     model_id: meta/muse-glimmer-1.5
     provider_tag: nextbit/fp4
     supports_seed: true
-    note: "Pinned nextbit/fp4: tools=Yes, logprobs=Yes, top_logprobs=20, seed=Yes ($0.30/$1.20 per 1M)"
+    note: "Pinned nextbit/fp4 ($0.30/$1.20 per 1M)"
+
+  # 6 Frontier / Closed + Mistral Models (HTTP-200 verified without logprobs)
+  gemini-4-hydrogen:
+    model_id: google/gemini-4-hydrogen
+    provider_tag: google-ai-studio/flex
+    supports_seed: true
+    note: "Pinned google-ai-studio/flex ($1.50/$7.50 per 1M)"
+  gemini-3.5-flash:
+    model_id: google/gemini-3.5-flash
+    provider_tag: ""
+    supports_seed: true
+    note: "gemini-helium/neon/carbon returned 403 banned on OpenRouter; using gemini-3.5-flash"
+  gpt-6.1-sol:
+    model_id: openai/gpt-6.1-sol
+    provider_tag: openai/flex
+    supports_seed: true
+    note: "Pinned openai/flex, 2nd tier below astra ($2.00/$10.00 per 1M)"
+  grok-4.7:
+    model_id: x-ai/grok-4.7
+    provider_tag: google-vertex/global
+    supports_seed: true
+    note: "Pinned google-vertex/global ($2.00/$6.00 per 1M)"
+  claude-sonnet-5.6:
+    model_id: anthropic/claude-sonnet-5.6
+    provider_tag: google-vertex/global
+    supports_seed: false
+    note: "Pinned google-vertex/global ($2.00/$10.00 per 1M)"
+  mistral-5-flash:
+    model_id: mistralai/mistral-5-flash
+    provider_tag: mistral/zdr
+    supports_seed: true
+    send_top_p: false
+    note: "Pinned mistral/zdr, omits top_p (controlled by reasoning_effort) ($0.10/$0.30 per 1M)"

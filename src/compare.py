@@ -44,16 +44,15 @@ def main() -> None:
     lines = [
         "# Multi-Model Comparison (10 Surprising 2026 Events — `dated_search`)",
         "",
-        "| Model | Accuracy | Brier (↓) | Ending Bankroll | Total P&L |",
-        "| :--- | :---: | :---: | :---: | :---: |",
+        "| Model | Accuracy | Ending Bankroll | Total P&L |",
+        "| :--- | :---: | :---: | :---: |",
     ]
     for r in runs:
         m = r["summary"]["conditions"].get("dated_search", {}).get("metrics")
         if not m:
             continue
-        b_str = f"{m['mean_brier']:.4f}" if m.get("mean_brier") is not None else "n/a"
         label = f"`{r['model']}`" + (f" ({r['effort']})" if r.get("effort") else "")
-        lines.append(f"| {label} | {m['accuracy']*100:.0f}% | {b_str} | ${m['ending_bankroll']:,.0f} | ${m['total_pnl']:+,.0f} |")
+        lines.append(f"| {label} | {m['accuracy']*100:.0f}% | ${m['ending_bankroll']:,.0f} | ${m['total_pnl']:+,.0f} |")
     lines += [
         "",
         "## Cost & Telemetry Breakdown",

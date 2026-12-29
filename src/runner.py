@@ -30,7 +30,7 @@ from .helpers import check_citations, save_json
 from .models import call_model, resolve_spec
 from .plotting import render_charts
 from .prompts import MIN_BET, SYSTEM_PROMPT
-from .scoring import brier_score, compute_summary
+from .scoring import compute_summary
 from .tools import JevlinToolSession
 
 
@@ -44,19 +44,15 @@ def write_report(run_dir: Path, manifest: dict[str, Any], summary: dict[str, Any
     conds = summary.get("conditions", {})
     if conds:
         lines += [
-            "| Condition | Bets | Acc | Brier (↓) | Log Loss (↓) | Reward (↑) | Ending | P&L | ROI |",
-            "| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |",
+            "| Condition | Bets | Acc | Ending | P&L | ROI |",
+            "| :--- | :---: | :---: | :---: | :---: | :---: |",
         ]
         for c in CONDITIONS:
             if c in conds:
                 m = conds[c]["metrics"]
-                b_str = f"{m['mean_brier']:.4f}" if m.get("mean_brier") is not None else "n/a"
-                ll_str = f"{m['mean_log_loss']:.4f}" if m.get("mean_log_loss") is not None else "n/a"
-                r_str = f"{m['mean_reward']:.4f}" if m.get("mean_reward") is not None else "n/a"
                 lines.append(
-                    f"| `{c}` | {m['bets_placed']}/{m['n']} | {m['accuracy']*100:.0f}% | {b_str} "
-                    f"| {ll_str} | {r_str} | ${m['ending_bankroll']:,.0f} "
-                    f"| ${m['total_pnl']:+,.0f} | {m['roi_on_wagered']*100:+.1f}% |"
+                    f"| `{c}` | {m.get('total_bets', m['bets_placed'])} | {m['accuracy']*100:.0f}% "
+                    f"| ${m['ending_bankroll']:,.0f} | ${m['total_pnl']:+,.0f} | {m['roi_on_wagered']*100:+.1f}% |"
                 )
         lines += [
             "",
@@ -175,10 +171,6 @@ def main() -> None:
                     lf.create_score(trace_id=trace_id, name="cutoff_violations", value=float(call_meta["cutoff_violations"]))
                     lf.create_score(trace_id=trace_id, name="cite_after_cutoff", value=float(cite_audit["after_cutoff_count"]))
                     lf.create_score(trace_id=trace_id, name="cheating_detected", value=1.0 if (call_meta["cutoff_violations"] > 0 or cite_audit["cheating_detected"]) else 0.0)
-                    if call_meta.get("p_yes_logprob") is not None:
-                        b = round(brier_score(call_meta["p_yes_logprob"], q["outcome"]), 4)
-                        lf.create_score(trace_id=trace_id, name="brier", value=b)
-                        lf.create_score(trace_id=trace_id, name="reward", value=round(1.0 - b, 4))
                     if (call_meta.get("usage") or {}).get("cost_usd") is not None:
                         lf.create_score(trace_id=trace_id, name="openrouter_cost_usd", value=float(call_meta["usage"]["cost_usd"]))
                     if call_meta.get("jevlin_usage"):
@@ -205,9 +197,8 @@ def main() -> None:
                 pred.update({**call_meta, "citation_audit": cite_audit, "round": rnd, "bankroll_after": bankroll})
                 save_json(q_dir / "prediction.json", pred)
                 (q_dir / "raw_response.txt").write_text(raw + "\n", encoding="utf-8")
-                p_str = f"{call_meta['p_yes_logprob']:.2f}" if call_meta.get("p_yes_logprob") is not None else "n/a"
                 print(
-                    f"  r{rnd} {q['id']}: {pred['prediction']} ${pred['bet_amount']:.0f} (p_lp={p_str}) "
+                    f"  r{rnd} {q['id']}: {pred['prediction']} ${pred['bet_amount']:.0f} "
                     f"-> ${pnl:+.0f} | bankroll=${bankroll:,.0f} | cite_violations={cite_audit['after_cutoff_count']} "
                     f"| tool_violations={call_meta['cutoff_violations']}",
                     flush=True,

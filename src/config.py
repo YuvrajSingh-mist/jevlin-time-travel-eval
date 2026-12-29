@@ -27,8 +27,6 @@ DEFAULT_SEED: int = int(_exp["seed"])
 
 DEFAULT_TEMPERATURE: float = float(_samp["temperature"])
 DEFAULT_TOP_P: float = float(_samp["top_p"])
-DEFAULT_LOGPROBS: bool = bool(_samp["logprobs"])
-DEFAULT_TOP_LOGPROBS: int = int(_samp["top_logprobs"])
 DEFAULT_PARALLEL_TOOL_CALLS: bool = bool(_samp["parallel_tool_calls"])
 DEFAULT_EFFORT: str = str(_samp["default_effort"])
 MAX_RETRIES: int = int(_samp["max_retries"])
@@ -44,9 +42,10 @@ HF_REPO_ID: str = str(RAW_CONFIG["huggingface"]["repo_id"])
 class ModelSpec:
     alias: str
     model_id: str
-    provider_tag: str
+    provider_tag: str = ""
     default_effort: str = DEFAULT_EFFORT
     supports_seed: bool = True
+    send_top_p: bool = True
     note: str = ""
 
 
@@ -54,9 +53,10 @@ MODEL_REGISTRY: dict[str, ModelSpec] = {
     alias: ModelSpec(
         alias=alias,
         model_id=str(cfg["model_id"]),
-        provider_tag=str(cfg["provider_tag"]),
+        provider_tag=str(cfg.get("provider_tag", "")),
         default_effort=str(cfg.get("default_effort", DEFAULT_EFFORT)),
         supports_seed=bool(cfg.get("supports_seed", True)),
+        send_top_p=bool(cfg.get("send_top_p", True)),
         note=str(cfg.get("note", "")),
     )
     for alias, cfg in RAW_CONFIG["models"].items()
