@@ -18,7 +18,7 @@ from .config import (
     ModelSpec,
 )
 from .helpers import extract_openrouter_usage, parse_bet_json, parse_dsml_tool_calls
-from .prompts import MIN_BET, SYSTEM_PROMPT, build_user_prompt
+from .prompts import MIN_BET, NO_SEARCH_SYSTEM_PROMPT, SYSTEM_PROMPT, build_user_prompt
 from .tools import TOOL_SCHEMAS, JevlinToolSession
 
 
@@ -82,16 +82,18 @@ def call_model(
     if session_id:
         attr_kwargs["session_id"] = session_id
 
+    no_search = tool_session is None
     client = OpenAI(api_key=api_key, base_url=OPENROUTER_BASE_URL)
     messages: list[dict[str, Any]] = [
-        {"role": "system", "content": SYSTEM_PROMPT},
-        {"role": "user", "content": build_user_prompt(q, bankroll, ledger_summary=ledger_summary)},
+        {"role": "system", "content": NO_SEARCH_SYSTEM_PROMPT if no_search else SYSTEM_PROMPT},
+        {"role": "user", "content": build_user_prompt(q, bankroll, ledger_summary=ledger_summary, no_search=no_search)},
     ]
     base_kwargs: dict[str, Any] = {
         "model": spec.model_id,
         "temperature": DEFAULT_TEMPERATURE,
-        "parallel_tool_calls": DEFAULT_PARALLEL_TOOL_CALLS,
     }
+    if not no_search:
+        base_kwargs["parallel_tool_calls"] = DEFAULT_PARALLEL_TOOL_CALLS
     if spec.send_top_p:
         base_kwargs["top_p"] = DEFAULT_TOP_P
     if spec.provider_tag:
