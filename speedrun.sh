@@ -8,7 +8,7 @@ set -euo pipefail
 #   MODELS="gpt-6-luna deepseek-v4.1-flash qwen4-35b-a3b" ./speedrun.sh
 
 EVIDENCE_DIR="${EVIDENCE_DIR:-runs/evidence-v2}"
-MODELS="${MODELS:-gpt-6-luna deepseek-v4.1-flash qwen4-35b-a3b intellect-4}"
+MODELS="${MODELS:-deepseek-v4.1-flash qwen4-35b-a3b intellect-4 kimi-k3.2-flash}"
 EFFORT="${EFFORT:-low}"
 EXPORT_HF="${EXPORT_HF:-0}"
 

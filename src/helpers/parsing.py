@@ -80,15 +80,3 @@ def extract_openai_usage(resp: Any) -> dict[str, int]:
         "total_tokens": getattr(usage, "total_tokens", None),
     }
     return {k: v for k, v in raw.items() if v is not None}
-
-
-def extract_gemini_usage(resp: dict[str, Any]) -> dict[str, int]:
-    """Normalize token usage metadata from Gemini native generateContent responses."""
-    um = resp.get("usageMetadata", {})
-    raw = {
-        "prompt_tokens": um.get("promptTokenCount"),
-        "completion_tokens": um.get("candidatesTokenCount"),
-        "reasoning_tokens": um.get("thoughtsTokenCount"),
-        "total_tokens": um.get("totalTokenCount"),
-    }
-    return {k: v for k, v in raw.items() if v is not None}
