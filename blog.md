@@ -214,12 +214,13 @@ Both APIs return exact per-call spending and telemetry directly in their respons
 
 | Model | OpenRouter Cost | OpenRouter Tokens | Jevlin Cost | Jevlin Searches/Fetches | Total Cost |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| `deepseek/deepseek-v4.1-flash-1214` | TBD | TBD | TBD | TBD | TBD |
-| `qwen/qwen4-35b-a3b` | TBD | TBD | TBD | TBD | TBD |
-| `mistralai/mistral-5-flash` | TBD | TBD | TBD | TBD | TBD |
-| `prime-intellect/intellect-4` | TBD | TBD | TBD | TBD | TBD |
-| `moonshotai/kimi-k3.2-flash` | TBD | TBD | TBD | TBD | TBD |
-| `z-ai/glm-5.4` | TBD | TBD | TBD | TBD | TBD |
+| `deepseek/deepseek-v4.1-flash-1214` | `$0.004857` | 182,261 | `$0.092000` | 38/3 | `$0.096857` |
+| `qwen/qwen4-35b-a3b` | `$0.028999` | 581,775 | `$0.304000` | 76/7 | `$0.332999` |
+| `prime-intellect/intellect-4` | `$0.024501` | 284,377 | `$0.148000` | 35/7 | `$0.172501` |
+| `moonshotai/kimi-k3.2-flash` | `$0.046698` | 248,007 | `$0.254000` | 62/5 | `$0.300698` |
+| `z-ai/glm-5.4` | `$0.147383` | 179,208 | `$0.140000` | 41/1 | `$0.287383` |
+| `meta/muse-glimmer-1.5` | `$0.123115` | 625,052 | `$0.408000` | 102/10 | `$0.531115` |
+| **Total** | **`$0.375553`** | **2,100,680** | **`$1.346000`** | **354/33** | **`$1.721553`** |
 
 ---
 
