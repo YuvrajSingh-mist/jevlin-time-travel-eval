@@ -7,6 +7,7 @@ from typing import Any
 
 from jevlin import Client
 from jevlin.errors import JevlinError
+from langfuse import observe
 
 TOOL_SCHEMAS: list[dict[str, Any]] = [
     {
@@ -109,6 +110,7 @@ class JevlinToolSession:
             self.cutoff_violations += 1
         return ok
 
+    @observe(name="jevlin_tool", as_type="tool")
     def execute(self, name: str, raw_args: str) -> str:
         args = json.loads(raw_args or "{}")
         passed_as_of = args.get("as_of")

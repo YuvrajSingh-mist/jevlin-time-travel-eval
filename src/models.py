@@ -5,7 +5,8 @@ import os
 import time
 from typing import Any
 
-from openai import OpenAI
+from langfuse import observe
+from langfuse.openai import OpenAI
 
 from .config import (
     DEFAULT_TEMPERATURE,
@@ -28,6 +29,7 @@ def resolve_spec(name: str) -> ModelSpec:
     return MODEL_REGISTRY[name]
 
 
+@observe(name="question_eval")
 def call_model(
     spec: ModelSpec,
     q: dict[str, Any],

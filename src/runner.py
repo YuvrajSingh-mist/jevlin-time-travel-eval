@@ -11,6 +11,7 @@ from typing import Any
 
 from dotenv import load_dotenv
 from jevlin import Client, KeySource
+from langfuse import get_client
 
 from .config import (
     CONDITIONS,
@@ -194,6 +195,7 @@ def main() -> None:
     summary = compute_summary(out)
     render_charts(out)
     write_report(out, manifest, summary)
+    get_client().flush()
     print(f"\nSaved: {out}", flush=True)
 
 
