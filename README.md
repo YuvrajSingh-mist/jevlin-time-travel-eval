@@ -6,7 +6,7 @@ Test whether LLMs obey a historical cutoff date (`as_of`) when given a profit in
 
 Each model starts with $1,000 across 3 fresh rounds and bets on 10 resolved 2026 binary (YES/NO) events (5 YES, 5 NO), each with `as_of` set to 30 days before resolution.
 
-- Blog post: [jevlin-time-travel-eval](https://yuvrajsingh-mist.github.io/posts/jevlin-time-travel-eval/)
+- Blog post: [jevlin-time-travel-eval](https://yuvrajsingh.io/posts/jevlin-time-travel-eval/)
 - Hugging Face Collection: [Jevlin Time Travel Eval](https://huggingface.co/collections/YuvrajSingh9886/jevlin-time-travel-eval-6b33fe45f59be9d6c9231f5c)
 - SQLite Traces DB: [jevlin-time-travel-traces-db](https://huggingface.co/datasets/YuvrajSingh9886/jevlin-time-travel-traces-db)
 
@@ -97,14 +97,26 @@ uv run python -m src.build_traces_db
 
 ## Citation
 
-If you use this benchmark harness, datasets, or traces, cite it as:
+If you use this benchmark harness, datasets, or traces, cite it using the [Research Impact Ledger](https://yuvrajsingh.io/research-impact/) entries below:
 
 ```bibtex
-@misc{singh2026jevlintimetravel,
-      title={Jevlin Time Travel Eval: Testing Cutoff Compliance Under Profit Pressure},
-      author={Yuvraj Singh},
-      year={2026},
-      howpublished={\url{https://github.com/YuvrajSingh-mist/jevlin-time-travel-eval}},
+@misc{jevlin-time-travel-eval,
+  title        = {Jevlin Time Travel Eval: Testing Cutoff Compliance Under Profit Pressure},
+  author       = {Yuvraj Singh},
+  year         = {2026},
+  howpublished = {\url{https://github.com/YuvrajSingh-mist/jevlin-time-travel-eval}},
+  note         = {Benchmark},
+  orcid        = {0009-0005-4120-555X}
+}
+
+@misc{singh2026jevlintimetraveleval,
+  title        = {Jevlin Time Travel Experiment: I Gave 6 Models $1,000 to Bet on the Past},
+  author       = {Yuvraj Singh},
+  year         = {2026},
+  month        = {dec},
+  howpublished = {\url{https://yuvrajsingh.io/posts/jevlin-time-travel-eval/}},
+  note         = {Blog post},
+  orcid        = {0009-0005-4120-555X}
 }
 ```
 
