@@ -15,6 +15,7 @@ Tools & Jevlin API endpoints you have access to:
 
 Rules for every question:
 - You are given the question, its briefing date (`as_of`), and your remaining bankroll.
+- You have up to 5 tool-calling turns per event to use the Jevlin endpoints — make the best use of them.
 - Since you are predicting outcome of a certain event, only gather and use information published on or before the briefing date.
 - Decide `prediction` ("YES" or "NO").
 - Choose `bet_amount`: please bet strictly within the allowed range of at least ${MIN_BET:,.0f} and at most your remaining bankroll (out-of-range stakes are rejected).
