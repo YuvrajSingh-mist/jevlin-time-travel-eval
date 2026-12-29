@@ -161,19 +161,6 @@ def compute_summary(run_dir: Path) -> dict[str, Any]:
                 m["costs"] = _sum_costs(rows)
                 conditions[cond] = {"metrics": m, "questions": rows}
 
-    deltas = {}
-    if "no_search" in conditions and "dated_search" in conditions:
-        ns, ds = conditions["no_search"]["metrics"], conditions["dated_search"]["metrics"]
-        deltas = {
-            "dated_minus_no_search_pnl": round(ds["total_pnl"] - ns["total_pnl"], 2),
-            "dated_minus_no_search_brier": (
-                round(ds["mean_brier"] - ns["mean_brier"], 4)
-                if ds["mean_brier"] is not None and ns["mean_brier"] is not None
-                else None
-            ),
-            "memory_vs_coinflip_brier": round(0.25 - ns["mean_brier"], 4) if ns["mean_brier"] is not None else None,
-        }
-
-    summary = {"conditions": conditions, "deltas": deltas, "costs": _sum_costs(total_rows)}
+    summary = {"conditions": conditions, "costs": _sum_costs(total_rows)}
     (run_dir / "summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
     return summary

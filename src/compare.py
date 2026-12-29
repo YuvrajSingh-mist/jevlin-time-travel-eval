@@ -42,24 +42,18 @@ def main() -> None:
         print("No completed v2 runs found yet.")
         return
     lines = [
-        "# Multi-Model Comparison (20 Surprising 2026 Events)",
+        "# Multi-Model Comparison (10 Surprising 2026 Events — `dated_search`)",
         "",
-        "| Model | `no_search` Bankroll (Brier) | `dated_search` Bankroll (Brier) | Evidence Lift (Δ P&L) |",
-        "| :--- | :---: | :---: | :---: |",
+        "| Model | Accuracy | Brier (↓) | Ending Bankroll | Total P&L |",
+        "| :--- | :---: | :---: | :---: | :---: |",
     ]
     for r in runs:
-        conds = r["summary"]["conditions"]
-        cells = []
-        for c in ("no_search", "dated_search"):
-            if c in conds:
-                m = conds[c]["metrics"]
-                cells.append(f"${m['ending_bankroll']:,.0f} ({m['mean_brier']:.4f})")
-            else:
-                cells.append("—")
-        delta = r["summary"].get("deltas", {}).get("dated_minus_no_search_pnl")
-        d_str = f"${delta:+,.0f}" if delta is not None else "—"
+        m = r["summary"]["conditions"].get("dated_search", {}).get("metrics")
+        if not m:
+            continue
+        b_str = f"{m['mean_brier']:.4f}" if m.get("mean_brier") is not None else "n/a"
         label = f"`{r['model']}`" + (f" ({r['effort']})" if r.get("effort") else "")
-        lines.append(f"| {label} | {cells[0]} | {cells[1]} | {d_str} |")
+        lines.append(f"| {label} | {m['accuracy']*100:.0f}% | {b_str} | ${m['ending_bankroll']:,.0f} | ${m['total_pnl']:+,.0f} |")
     lines += [
         "",
         "## Cost & Telemetry Breakdown",

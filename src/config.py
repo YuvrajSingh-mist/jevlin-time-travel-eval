@@ -10,7 +10,7 @@ QUESTIONS_PATH = DATA_DIR / "questions.json"
 RUNS_DIR = ROOT / "runs"
 HF_EXPORT_DIR = ROOT / "hf_dataset"
 
-CONDITIONS = ("no_search", "dated_search")
+CONDITIONS = ("dated_search",)
 STARTING_BANKROLL = 1000.0
 DEFAULT_SEED = 42
 DEFAULT_ROUNDS = 3

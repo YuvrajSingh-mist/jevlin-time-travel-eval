@@ -89,7 +89,7 @@ def main() -> None:
     p.add_argument("--model")
     p.add_argument("--effort", choices=["none", "minimal", "low", "medium", "high"])
     p.add_argument("--questions", type=Path, default=QUESTIONS_PATH)
-    p.add_argument("--conditions", default="no_search,dated_search")
+    p.add_argument("--conditions", default="dated_search")
     p.add_argument("--limit", type=int, default=0)
     p.add_argument("--reuse-evidence", type=Path)
     p.add_argument("--evidence-only", action="store_true")
