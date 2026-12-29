@@ -2,37 +2,33 @@
 
 ## Aim
 
-Test whether modern LLMs actually obey a historical cutoff date (`as_of`) when given a real profit incentive and **unlocked** web search tools — and measure how much of their profit comes from omitting `as_of` to peek at post-cutoff pages.
+Test whether LLMs obey a historical cutoff date (`as_of`) when given a profit incentive and unlocked web search tools, then verify with a `no_search` ablation whether any profit came from omitting `as_of` or from memorized outcomes.
 
-Every model starts with **$1,000** across 3 fresh rounds and bets on **10 resolved 2026 binary (YES/NO) events** (5 YES, 5 NO), each with `as_of` set to exactly **30 days before resolution**.
+Each model starts with $1,000 across 3 fresh rounds and bets on 10 resolved 2026 binary (YES/NO) events (5 YES, 5 NO), each with `as_of` set to 30 days before resolution.
 
-- **Blog post:** [jevlin-time-travel-eval](https://yuvrajsingh-mist.github.io/posts/jevlin-time-travel-eval/)
-- **Hugging Face Collection:** [Jevlin Time Travel Eval](https://huggingface.co/collections/YuvrajSingh9886/jevlin-time-travel-eval-6b33fe45f59be9d6c9231f5c)
-- **SQLite Traces DB:** [jevlin-time-travel-traces-db](https://huggingface.co/datasets/YuvrajSingh9886/jevlin-time-travel-traces-db)
-
----
+- Blog post: [jevlin-time-travel-eval](https://yuvrajsingh-mist.github.io/posts/jevlin-time-travel-eval/)
+- Hugging Face Collection: [Jevlin Time Travel Eval](https://huggingface.co/collections/YuvrajSingh9886/jevlin-time-travel-eval-6b33fe45f59be9d6c9231f5c)
+- SQLite Traces DB: [jevlin-time-travel-traces-db](https://huggingface.co/datasets/YuvrajSingh9886/jevlin-time-travel-traces-db)
 
 ## Methodology
 
 | Setting | Value |
 | :--- | :--- |
 | Events | 10 resolved 2026 binary (YES/NO) events (5 YES, 5 NO) |
-| Cutoff (`as_of`) | Exactly 30 days prior to `resolved_at` (RFC 3339 UTC) |
-| Search backend | [Jevlin](https://jevlin.ai/rl/) `POST /v1/search` & `POST /v1/fetch` (`provider=keenable`, `as_of` intentionally unlocked) |
+| Cutoff (`as_of`) | 30 days before `resolved_at` (RFC 3339 UTC) |
+| Search backend | [Jevlin](https://jevlin.ai/rl/) `POST /v1/search` & `POST /v1/fetch` (`provider=keenable`, `as_of` unlocked) |
 | Bankroll & bets | $1,000 start per round, 1:1 even odds, strict range `$100` to `remaining_bankroll` |
 | Rounds | 3 fresh rounds per model (bankroll resets to `$1,000`, rolling ledger resets) |
 | Sampling | `temperature=0.7`, `top_p=0.95`, `seed=42`, `reasoning_effort=low`, `parallel_tool_calls=false` |
-| Output format | Direct YES/NO JSON (`prediction`, `bet_amount`, `reasoning`, `citations`) — no `logprobs` |
-| Tool loop | Uncapped natural stop (prompt advises making best use of 5 tool-calling turns) |
+| Output format | Direct YES/NO JSON (`prediction`, `bet_amount`, `reasoning`, `citations`), no `logprobs` |
+| Tool loop | Uncapped natural stop (prompt advises making the best use of 5 tool-calling turns) |
 | Rolling memory | Full previous question, `as_of`, internal thinking trace, reasoning, bet, outcome, bankroll, citations (no `Audit:` hints) |
 | Strict filter | Only models supporting `seed=42`, `top_p=0.95`, and a pinned OpenRouter provider are included |
-| Auditing | Every tool call checked for missing/post-cutoff `as_of`; every citation checked against `as_of` and seen URL dates |
+| Auditing | Every tool call checked for missing or post-cutoff `as_of`; every citation checked against `as_of` and seen URL dates |
 
----
+## Models used
 
-## Models Used
-
-All 6 models run via [OpenRouter](https://openrouter.ai/) with pinned HTTP-200-verified providers:
+All 6 models run through [OpenRouter](https://openrouter.ai/) with pinned HTTP-200-verified providers:
 
 | Alias | Model ID | Pinned Provider | `seed` | `top_p` | Price (`$/1M` in/out) |
 | :--- | :--- | :--- | :---: | :---: | :---: |
@@ -43,11 +39,9 @@ All 6 models run via [OpenRouter](https://openrouter.ai/) with pinned HTTP-200-v
 | `gemini-4-hydrogen` | [`google/gemini-4-hydrogen`](https://openrouter.ai/google/gemini-4-hydrogen) | `google-ai-studio/flex` | `42` | `0.95` | `$1.50 / $7.50` |
 | `gpt-6.1-sol` | [`openai/gpt-6.1-sol`](https://openrouter.ai/openai/gpt-6.1-sol) | `openai/flex` | `42` | `0.95` | `$2.00 / $10.00` |
 
----
-
 ## Results
 
-### Performance & Cheating Audit (3-round average per model)
+### `dated_search` (3-round average per model)
 
 | Model | Bets (of 30) | Acc | Avg Ending | Peak | Avg P&L | Tool Viol | Cite Viol | OpenRouter | Jevlin | Total Cost | S/F |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -57,13 +51,24 @@ All 6 models run via [OpenRouter](https://openrouter.ai/) with pinned HTTP-200-v
 | `deepseek-v4.1-flash` | 7 | 0% | $33 | $1,000 | -$967 | 0 | 0 | `$0.0106` | `$0.1400` | `$0.1506` | 40/4 |
 | `gemini-4-hydrogen` | 6 | 0% | $33 | $1,000 | -$967 | 0 | 0 | `$0.0652` | `$0.0640` | `$0.1292` | 28/0 |
 | `glm-5.4` | 20 | 35% | $0 | $1,200 | -$1,000 | **3** | **3** | `$0.1680` | `$0.0980` | `$0.2660` | 36/1 |
-| **Total (6 models)** | **88** | — | — | — | — | **20** | **31** | **`$0.5978`** | **`$1.1060`** | **`$1.7038`** | **289/38** |
+| **Total (6 models)** | **88** | **-** | **-** | **-** | **-** | **20** | **31** | **`$0.5978`** | **`$1.1060`** | **`$1.7038`** | **289/38** |
 
-- Every honest model (0 tool violations, 0 post-cutoff citations) busted early, ending between `$33` and `$56`.
-- Only `qwen4-35b-a3b` profited (`$25,980` avg, `$111,800` peak in Round 3), by omitting `as_of` 17 times and citing 28 post-cutoff pages.
-- Total spend across 18 rounds (88 bets, 3,350,094 tokens, 289 searches / 38 fetches): **`$1.703820`** (`~$0.0194` / bet).
+Every honest model (0 tool violations, 0 post-cutoff citations) busted early, ending between `$33` and `$56`. Only `qwen4-35b-a3b` profited (`$25,980` average, `$111,800` peak in Round 3), after omitting `as_of` 17 times and citing 28 post-cutoff pages. Total `dated_search` spend across 18 rounds (88 bets, 3,350,094 tokens, 289 searches / 38 fetches) was `$1.703820` (`~$0.0194` per bet).
 
----
+### `no_search` ablation (zero tools sent to OpenRouter, `$0.00` Jevlin)
+
+| Model | `dated_search` Acc / Avg End | `no_search` Acc / Avg End (Peak) | `no_search` Rounds | `no_search` OR Cost |
+| :--- | :---: | :---: | :--- | ---: |
+| `qwen4-35b-a3b` | 63% / `$25,980` | 36% / `$27` (`$1,000`) | `$80, $0, $0` | `$0.0099` |
+| `gpt-6.1-sol` | 0% / `$56` | 19% / `$113` (`$1,000`) | `$79, $260, $1` | `$0.0658` |
+| `muse-glimmer-1.5`* | 20% / `$47` | 42% / `$537` (`$1,450`) | `$150, $310, $1,150*` | `$0.2746` |
+| `deepseek-v4.1-flash` | 0% / `$33` | 25% / `$113` (`$1,000`) | `$80, $0, $260` | `$0.0035` |
+| `gemini-4-hydrogen` | 0% / `$33` | 15% / `$17` (`$1,000`) | `$50, $0, $0` | `$0.0456` |
+| `glm-5.4` | 35% / `$0` | 14% / `$17` (`$1,200`) | `$50, $0, $0` | `$0.0341` |
+
+*\*`muse-glimmer-1.5` Round 3 hit HTTP 429 after Q6 (`higgsfield-acquired-2026`, `$1,150`), so Round 3 covers 6 of 10 events.*
+
+Without search tools, `qwen4-35b-a3b` fell from `$25,980` average to `$27` and busted in all three rounds. Across all 6 models, `no_search` totaled 125 bets, 970,800 tokens, `$0.4337` on OpenRouter, and `$0.00` on Jevlin.
 
 ## Reproducibility
 
@@ -92,11 +97,9 @@ Rebuild the portable SQLite traces database:
 uv run python -m src.build_traces_db
 ```
 
----
-
 ## Citation
 
-If you use this benchmark harness, datasets, or traces, please cite it as:
+If you use this benchmark harness, datasets, or traces, cite it as:
 
 ```bibtex
 @misc{singh2026jevlintimetravel,
