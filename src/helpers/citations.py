@@ -1,11 +1,10 @@
 """Programmatic publication-date and URL provenance checker for cited resources."""
 from __future__ import annotations
 
-from datetime import datetime, timezone
+from datetime import datetime
 import re
 from typing import Any
 
-URL_DATE_RE = re.compile(r"/(20\d{2})[/-](0[1-9]|1[0-2])[/-](0[1-9]|[12]\d|3[01])(?:[/?#_-]|$)")
 ISO_DATE_RE = re.compile(r"\b(20\d{2}-\d{2}-\d{2})")
 
 
@@ -21,25 +20,12 @@ def _parse_date(raw: str | None) -> datetime | None:
         return None
 
 
-def _date_from_url(url: str) -> datetime | None:
-    m = URL_DATE_RE.search(url)
-    if not m:
-        return None
-    try:
-        return datetime(int(m.group(1)), int(m.group(2)), int(m.group(3)), tzinfo=timezone.utc)
-    except ValueError:
-        return None
-
-
 def check_citations(
     citations: list[str],
     seen_sources: dict[str, str | None],
     cutoff_iso: str,
 ) -> dict[str, Any]:
-    """Check every cited URL against known publication dates and the as_of cutoff.
-
-    seen_sources maps URL -> published/captured ISO date string (or None if unknown).
-    """
+    """Check every cited URL strictly against Jevlin metadata (missing = unknown_date)."""
     cutoff = datetime.fromisoformat(cutoff_iso.replace("Z", "+00:00"))
     results = []
     violations = 0
@@ -50,7 +36,7 @@ def check_citations(
         accessed = u in seen_sources
         if not accessed:
             unaccessed += 1
-        pub_dt = _parse_date(seen_sources.get(u)) or _date_from_url(u)
+        pub_dt = _parse_date(seen_sources.get(u))
         if pub_dt is None:
             status = "unknown_date"
             pub_str = None
