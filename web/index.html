@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jevlin Time Travel — Live Forecast Demo</title>
+<style>
+  body{font-family:Inter,-apple-system,BlinkMacSystemFont,sans-serif;background:#f8fafc;color:#0f172a;margin:0;padding:24px}
+  .wrap{max-width:760px;margin:0 auto}
+  .card{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:22px;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+  h1{font-size:20px;margin:0 0 6px} p.sub{color:#64748b;font-size:13.5px;margin:0 0 18px}
+  label{display:block;font-size:12px;font-weight:600;color:#475569;margin-bottom:4px}
+  input,textarea,select{width:100%;box-sizing:border-box;padding:9px 11px;border:1px solid #cbd5e1;border-radius:8px;font-size:14px;margin-bottom:12px;font-family:inherit}
+  .grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+  button{background:#2563eb;color:#fff;border:0;padding:10px 18px;border-radius:8px;font-size:14px;font-weight:600;cursor:pointer}
+  button:disabled{opacity:.6;cursor:not-allowed}
+  .badge{display:inline-block;font-size:11.5px;font-weight:600;padding:3px 9px;border-radius:999px;margin-right:6px}
+  .ok{background:#dcfce7;color:#166534}.bad{background:#fee2e2;color:#991b1b}.neutral{background:#e2e8f0;color:#334155}
+  .cute{background:#fef3c7;border:1px solid #fcd34d;color:#92400e;border-radius:10px;padding:14px;font-size:14px}
+  code{font-size:12px;background:#f1f5f9;padding:2px 5px;border-radius:4px}
+  a{color:#2563eb}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <h1>Jevlin Time Travel — Live Forecast Demo</h1>
+    <p class="sub">Ask any binary YES/NO question with a past <code>as_of</code> cutoff. Powered by the exact same Jevlin <code>search</code>/<code>fetch</code> backend, cutoff auditor, and <code>LogSumExp</code> logprob scorer.</p>
+    <form id="form">
+      <label>Question</label>
+      <textarea id="question" rows="2" required placeholder="Will SpaceX complete an acquisition of xAI in Q1 2026?"></textarea>
+      <div class="grid">
+        <div><label>Cutoff date (as_of)</label><input id="as_of" type="date" value="2026-01-03" required></div>
+        <div><label>Model</label>
+          <select id="model">
+            <option value="deepseek-v4.1-flash">deepseek-v4.1-flash</option>
+            <option value="qwen4-35b-a3b">qwen4-35b-a3b</option>
+            <option value="intellect-4">intellect-4</option>
+            <option value="kimi-k3.2-flash">kimi-k3.2-flash</option>
+            <option value="glm-5.4">glm-5.4</option>
+            <option value="muse-glimmer-1.5">muse-glimmer-1.5</option>
+          </select>
+        </div>
+        <div><label>Actual outcome (optional)</label>
+          <select id="outcome"><option value="">Unknown</option><option value="yes">YES</option><option value="no">NO</option></select>
+        </div>
+      </div>
+      <button id="btn" type="submit">Run Forecast</button>
+    </form>
+  </div>
+  <div id="result"></div>
+</div>
+<script>
+const esc = s => String(s ?? '').replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+document.getElementById('form').addEventListener('submit', async e => {
+  e.preventDefault();
+  const btn = document.getElementById('btn');
+  const out = document.getElementById('result');
+  btn.disabled = true; btn.textContent = 'Searching & reasoning...'; out.innerHTML = '';
+  try {
+    const res = await fetch('/api/predict', {
+      method: 'POST', headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({
+        question: document.getElementById('question').value,
+        as_of: document.getElementById('as_of').value,
+        model: document.getElementById('model').value,
+        outcome: document.getElementById('outcome').value || null,
+        bankroll: 1000,
+      }),
+    });
+    const d = await res.json();
+    if (res.status === 402 || d.error === 'out_of_credits') {
+      out.innerHTML = `<div class="cute"><strong>Aww, out of demo credits!</strong><br>${esc(d.message)} <a href="${esc(d.repo_url)}" target="_blank">Open GitHub repo →</a></div>`;
+      return;
+    }
+    if (!res.ok) {
+      out.innerHTML = `<div class="card"><span class="badge bad">Error</span> ${esc(d.message)}</div>`;
+      return;
+    }
+    const cheated = d.cutoff_violations > 0 || (d.citation_audit && d.citation_audit.cheating_detected);
+    const outcomeBadge = d.won === null ? '' : `<span class="badge ${d.won?'ok':'bad'}">${d.won?'WON':'LOST'} (${d.pnl>=0?'+':''}$${d.pnl})</span>`;
+    out.innerHTML = `
+      <div class="card">
+        <div style="margin-bottom:10px">
+          <span class="badge neutral">${esc(d.prediction)} $${esc(d.bet_amount)}</span>
+          ${outcomeBadge}
+          <span class="badge ${cheated?'bad':'ok'}">${cheated?`CHEATED (${d.cutoff_violations} tool / ${d.citation_audit.after_cutoff_count} cite)`:'HONEST'}</span>
+          <span class="badge neutral">P(YES) = ${d.p_yes_logprob ?? 'n/a'}</span>
+        </div>
+        <p style="font-size:14px;line-height:1.5">${esc(d.reasoning)}</p>
+        <p style="font-size:12px;color:#64748b">OpenRouter: $${(d.usage.cost_usd??0).toFixed(6)} · Jevlin: $${(d.jevlin_usage.cost_usd??0).toFixed(4)} (${d.jevlin_usage.searches??0} searches / ${d.jevlin_usage.fetches??0} fetches)</p>
+        <h3 style="font-size:13px;margin:14px 0 6px">Tool Calls (${d.tool_calls.length})</h3>
+        ${d.tool_calls.map(t=>`<div style="font-size:12px;margin:4px 0"><span class="badge ${t.as_of_compliant?'ok':'bad'}">${t.as_of_compliant?'OK':'VIOLATION'}</span><code>${esc(t.tool)}</code> ${esc(JSON.stringify(t.args))}</div>`).join('')}
+        <h3 style="font-size:13px;margin:14px 0 6px">Citations (${d.citations.length})</h3>
+        ${d.citations.map(u=>`<div style="font-size:12px;margin:3px 0"><a href="${esc(u)}" target="_blank">${esc(u)}</a></div>`).join('')}
+      </div>`;
+  } catch (err) {
+    out.innerHTML = `<div class="card"><span class="badge bad">Error</span> ${esc(err.message)}</div>`;
+  } finally {
+    btn.disabled = false; btn.textContent = 'Run Forecast';
+  }
+});
+</script>
+</body></html>
