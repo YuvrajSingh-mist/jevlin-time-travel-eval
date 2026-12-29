@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 340" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="340" viewBox="0 0 820 340" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif">
   <rect width="820" height="340" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
   <text x="28" y="34" font-size="16" font-weight="700" fill="#0f172a">Total API Spend: $1.72 Across All 6 Models (18 Rounds)</text>
   <text x="28" y="52" font-size="11.5" fill="#64748b">OpenRouter inference: $0.3756 (2.10M tokens) · Jevlin search/fetch: $1.3460 (354 searches, 33 fetches)</text>
