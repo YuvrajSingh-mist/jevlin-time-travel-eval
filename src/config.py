@@ -66,4 +66,11 @@ MODEL_REGISTRY: dict[str, ModelSpec] = {
         supports_seed=True,
         note="Pinned primeintellect: tools=Yes, logprobs=Yes, seed=Yes ($1.20/$4.00 per 1M)",
     ),
+    "muse-glimmer-1.5": ModelSpec(
+        alias="muse-glimmer-1.5",
+        model_id="meta/muse-glimmer-1.5",
+        provider_tag="nextbit/fp4",
+        supports_seed=True,
+        note="Pinned nextbit/fp4: tools=Yes, logprobs=Yes, top_logprobs=20, seed=Yes ($0.30/$1.20 per 1M)",
+    ),
 }
