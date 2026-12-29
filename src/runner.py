@@ -22,7 +22,6 @@ from .config import (
     RUNS_DIR,
     STARTING_BANKROLL,
 )
-from .evidence import verify_run_key_pin
 from .helpers import check_citations, save_json
 from .models import call_model, resolve_spec
 from .plotting import render_charts
@@ -109,8 +108,7 @@ def main() -> None:
     }
 
     if trainer and not args.skip_probe and ("dated_search" in selected or args.evidence_only):
-        manifest["run_key_check"] = verify_run_key_pin(trainer, questions[0], out)
-        print("Run Key probe:", manifest["run_key_check"], flush=True)
+        print("Using direct Jevlin search/fetch endpoints (no Run Keys).", flush=True)
 
     for cond in selected:
         num_rounds = args.rounds

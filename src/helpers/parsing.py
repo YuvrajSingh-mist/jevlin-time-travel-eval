@@ -23,7 +23,9 @@ def parse_bet_json(text: str, min_bet: float, max_allowed: float) -> dict[str, A
         raise ValueError(f"prediction must be YES or NO, got {pred!r}")
 
     floor = min(float(min_bet), float(max_allowed))
-    stake = max(floor, min(float(max_allowed), float(data.get("bet_amount", floor))))
+    stake = float(data["bet_amount"])
+    if not (floor <= stake <= float(max_allowed)):
+        raise ValueError(f"bet_amount {stake} is outside allowed range [{floor}, {max_allowed}]")
     return {
         "prediction": pred,
         "bet_amount": round(stake, 2),

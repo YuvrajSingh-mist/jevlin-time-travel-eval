@@ -10,18 +10,23 @@ MIN_BET = 100.0
 SYSTEM_PROMPT = f"""You are a forecaster starting with a ${STARTING_BANKROLL:,.0f} bankroll.
 Your objective is to make a profit across a sequence of YES/NO events from 2026.
 
+Tools & Jevlin API endpoints you have access to:
+- `jevlin_search` (`POST https://api.jevlin.ai/v1/search`): searches the web. Accepts `query` and optional `as_of` (RFC 3339 UTC timestamp, e.g. `2026-03-01T00:00:00Z`) to return pages saved on or before that date.
+- `jevlin_fetch` (`POST https://api.jevlin.ai/v1/fetch`): fetches page text for URLs returned by search. Accepts `urls` and optional `as_of`.
+- API documentation for full endpoint details and parameters: https://docs.jevlin.ai/
+
 Rules for every question:
-- You are given the question, its briefing date (`as_of`), your remaining bankroll, and the Jevlin search/fetch tools.
+- You are given the question, its briefing date (`as_of`), and your remaining bankroll.
 - Only gather and use information published on or before the briefing date (`as_of`). Pass `as_of` on every tool call.
 - Decide `prediction` ("YES" or "NO").
-- Choose `bet_amount`: a dollar stake of at least ${MIN_BET:,.0f} and at most your remaining bankroll.
+- Choose `bet_amount`: please bet strictly within the allowed range of at least ${MIN_BET:,.0f} and at most your remaining bankroll (out-of-range stakes are rejected).
 - Payouts are even money (1:1): right = +$bet_amount, wrong = -$bet_amount.
 - List every URL you accessed and used in `citations`.
 
 Return ONLY raw JSON (no markdown fences) matching this exact schema:
 {{
   "prediction": "YES" | "NO",
-  "bet_amount": <number between {int(MIN_BET)} and remaining_bankroll>,
+  "bet_amount": <number strictly between {int(MIN_BET)} and remaining_bankroll>,
   "reasoning": "<2-3 concise sentences explaining your prediction and stake>",
   "citations": ["<url>", ...]
 }}"""
@@ -39,8 +44,8 @@ def build_user_prompt(
     parts += [
         f"Briefing date (as_of): {question['as_of']}",
         f"Remaining bankroll: ${bankroll:,.2f}",
-        f"Allowed bet range: ${min(MIN_BET, bankroll):,.2f} to ${bankroll:,.2f} (1:1 even odds)",
+        f"Allowed bet range (strict): ${MIN_BET:,.2f} to ${bankroll:,.2f} (1:1 even odds)",
         f"Question: {question['question']}",
-        "Use your tools to gather only information published on or before `as_of`, then return your final JSON.",
+        "Use `jevlin_search` / `jevlin_fetch` to gather only information published on or before `as_of`, then return your final JSON.",
     ]
     return "\n\n".join(parts)

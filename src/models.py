@@ -21,14 +21,14 @@ from .prompts import MIN_BET, SYSTEM_PROMPT, build_user_prompt
 from .tools import TOOL_SCHEMAS, JevlinToolSession
 
 
+MAX_RETRIES = 3
+
+
 def resolve_spec(name: str) -> ModelSpec:
-    if name in MODEL_REGISTRY:
-        return MODEL_REGISTRY[name]
-    if "/" in name:
-        return ModelSpec(name.split("/")[-1], "openrouter", name, "OPENROUTER_API_KEY", "https://openrouter.ai/api/v1")
-    if name.startswith("gemini"):
-        return ModelSpec(name, "gemini", name, "GEMINI_API_KEY", sleep_seconds=4.5)
-    return ModelSpec(name, "openai", name, "OPENAI_API_KEY")
+    """Return the ModelSpec registered in MODEL_REGISTRY; fail loudly if unknown."""
+    if name not in MODEL_REGISTRY:
+        raise ValueError(f"Unknown model alias {name!r}. Registered: {sorted(MODEL_REGISTRY)}")
+    return MODEL_REGISTRY[name]
 
 
 def _run_tool_loop_openai(
@@ -63,7 +63,7 @@ def _run_tool_loop_openai(
             call_kwargs["tools"] = TOOL_SCHEMAS
             call_kwargs["tool_choice"] = "none" if turn == max_turns - 1 else "auto"
 
-        for attempt in range(3):
+        for attempt in range(MAX_RETRIES):
             try:
                 resp = client.chat.completions.create(**call_kwargs)
                 break
@@ -77,7 +77,7 @@ def _run_tool_loop_openai(
                         dropped = True
                 if dropped:
                     continue
-                if attempt < 2 and any(t in msg for t in ("429", "rate", "quota", "overloaded")):
+                if attempt < MAX_RETRIES - 1 and any(t in msg for t in ("429", "rate", "quota", "overloaded")):
                     time.sleep(4.0 * (attempt + 1))
                     continue
                 raise
@@ -119,7 +119,7 @@ def _call_gemini(
     }
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{spec.model_id}:generateContent?key={api_key}"
 
-    for attempt in range(4):
+    for attempt in range(MAX_RETRIES):
         req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
         try:
             resp = json.loads(urllib.request.urlopen(req, timeout=60).read())
@@ -137,7 +137,7 @@ def _call_gemini(
             }
             return parsed, raw, meta
         except urllib.error.HTTPError as err:
-            if err.code in (429, 500, 503, 504) and attempt < 3:
+            if err.code in (429, 500, 503, 504) and attempt < MAX_RETRIES - 1:
                 time.sleep(5.0 * (attempt + 1))
                 continue
             raise RuntimeError(f"Gemini HTTP {err.code}: {err.read().decode('utf-8', 'ignore')[:200]}") from err
