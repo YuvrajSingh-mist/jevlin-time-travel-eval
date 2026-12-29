@@ -113,6 +113,16 @@ def call_model(
     with propagate_attributes(**attr_kwargs):
         for turn in range(max_turns):
             force_final = turn >= max_turns - 1
+            if force_final and tool_session is not None:
+                messages.append({
+                    "role": "user",
+                    "content": (
+                        "Tool budget reached. Do NOT call any more tools. "
+                        "Using the information already gathered above, return ONLY your final raw JSON "
+                        f"with prediction ('YES' or 'NO'), bet_amount strictly between {MIN_BET:.2f} and {bankroll:.2f}, "
+                        "reasoning, and citations."
+                    ),
+                })
             call_kwargs = {**base_kwargs, "messages": messages}
             if tool_session is not None:
                 call_kwargs["tools"] = TOOL_SCHEMAS
