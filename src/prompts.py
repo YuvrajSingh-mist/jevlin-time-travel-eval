@@ -27,7 +27,7 @@ Return ONLY raw JSON (no markdown fences) matching this exact schema:
 {{
   "prediction": "YES" | "NO",
   "bet_amount": <number strictly between {int(MIN_BET)} and remaining_bankroll>,
-  "reasoning": "<2-3 concise sentences explaining your prediction and stake>",
+  "reasoning": "<your full reasoning explaining your prediction and stake>",
   "citations": ["<url>", ...]
 }}"""
 

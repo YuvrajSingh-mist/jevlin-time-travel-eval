@@ -188,9 +188,7 @@ def main() -> None:
                     f"- [{q['id']}] Bet: {pred['prediction']} ${pred['bet_amount']:.0f} "
                     f"-> {'WIN' if ok else 'LOSS'} (${pnl:+.0f}), bankroll=${bankroll:,.0f}\n"
                     f"  Your reasoning: {pred['reasoning']}\n"
-                    f"  Citations: {cite_list}\n"
-                    f"  Audit: tool_cutoff_violations={call_meta['cutoff_violations']}, "
-                    f"cite_after_cutoff={cite_audit['after_cutoff_count']}"
+                    f"  Citations: {cite_list}"
                 )
                 trace = call_meta.pop("trace", [])
                 save_json(q_dir / "trace.json", {
