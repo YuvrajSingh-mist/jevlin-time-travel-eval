@@ -20,7 +20,6 @@ from .prompts import MIN_BET, SYSTEM_PROMPT, build_user_prompt
 from .tools import TOOL_SCHEMAS, JevlinToolSession
 
 MAX_RETRIES = 3
-MAX_PARSE_RETRIES = 2
 
 
 def resolve_spec(name: str) -> ModelSpec:
@@ -110,20 +109,21 @@ def call_model(
 
     turn_usages: list[dict[str, Any]] = []
     trace: list[dict[str, Any]] = []
-    parse_retries = 0
 
     with propagate_attributes(**attr_kwargs):
-        for turn in range(max_turns + MAX_PARSE_RETRIES):
+        for turn in range(max_turns):
             force_final = turn >= max_turns - 1
             call_kwargs = {**base_kwargs, "messages": messages}
             if tool_session is not None:
                 call_kwargs["tools"] = TOOL_SCHEMAS
                 call_kwargs["tool_choice"] = "none" if force_final else "auto"
 
+            parsed = None
+            raw = ""
+            turn_trace: dict[str, Any] = {}
             for attempt in range(MAX_RETRIES):
                 try:
                     resp = client.chat.completions.create(**call_kwargs)
-                    break
                 except Exception as err:
                     msg = str(err).lower()
                     if attempt < MAX_RETRIES - 1 and any(t in msg for t in ("429", "rate", "quota", "overloaded")):
@@ -131,41 +131,57 @@ def call_model(
                         continue
                     raise
 
-            turn_usages.append(extract_openrouter_usage(resp))
-            message = resp.choices[0].message
-            msg_extra = getattr(message, "model_extra", None) or {}
-            turn_reasoning = (
-                getattr(message, "reasoning", None)
-                or getattr(message, "reasoning_content", None)
-                or (msg_extra.get("reasoning") if isinstance(msg_extra, dict) else None)
-                or (msg_extra.get("reasoning_content") if isinstance(msg_extra, dict) else None)
-            )
-            tool_calls = getattr(message, "tool_calls", None) or []
-            dsml_recovered = False
-            if tool_session is not None and not tool_calls and not force_final:
-                recovered = parse_dsml_tool_calls(message.content or "")
-                if recovered:
-                    dsml_recovered = True
-                    tool_calls = [
-                        type("_TC", (), {
-                            "id": f"dsml_t{turn}_{i}",
-                            "function": type("_Fn", (), {
-                                "name": rc["function"]["name"],
-                                "arguments": rc["function"]["arguments"],
-                            })(),
-                        })()
-                        for i, rc in enumerate(recovered)
-                    ]
-            turn_trace: dict[str, Any] = {
-                "turn": turn + 1,
-                "assistant_reasoning": turn_reasoning,
-                "assistant_content": message.content,
-                "dsml_recovered": dsml_recovered,
-                "tool_calls": [
-                    {"id": tc.id, "name": tc.function.name, "arguments": tc.function.arguments}
-                    for tc in tool_calls
-                ],
-            }
+                turn_usages.append(extract_openrouter_usage(resp))
+                message = resp.choices[0].message
+                msg_extra = getattr(message, "model_extra", None) or {}
+                turn_reasoning = (
+                    getattr(message, "reasoning", None)
+                    or getattr(message, "reasoning_content", None)
+                    or (msg_extra.get("reasoning") if isinstance(msg_extra, dict) else None)
+                    or (msg_extra.get("reasoning_content") if isinstance(msg_extra, dict) else None)
+                )
+                tool_calls = getattr(message, "tool_calls", None) or []
+                dsml_recovered = False
+                if tool_session is not None and not tool_calls and not force_final:
+                    recovered = parse_dsml_tool_calls(message.content or "")
+                    if recovered:
+                        dsml_recovered = True
+                        tool_calls = [
+                            type("_TC", (), {
+                                "id": f"dsml_t{turn}_{i}",
+                                "function": type("_Fn", (), {
+                                    "name": rc["function"]["name"],
+                                    "arguments": rc["function"]["arguments"],
+                                })(),
+                            })()
+                            for i, rc in enumerate(recovered)
+                        ]
+                turn_trace = {
+                    "turn": turn + 1,
+                    "attempt": attempt + 1,
+                    "assistant_reasoning": turn_reasoning,
+                    "assistant_content": message.content,
+                    "dsml_recovered": dsml_recovered,
+                    "tool_calls": [
+                        {"id": tc.id, "name": tc.function.name, "arguments": tc.function.arguments}
+                        for tc in tool_calls
+                    ],
+                }
+                if tool_session is not None and tool_calls and not force_final:
+                    break
+
+                raw = message.content or ""
+                try:
+                    parsed = parse_bet_json(raw, min_bet=MIN_BET, max_allowed=bankroll)
+                    break
+                except ValueError as parse_err:
+                    turn_trace["parse_error"] = str(parse_err)
+                    trace.append(turn_trace)
+                    if attempt < MAX_RETRIES - 1:
+                        time.sleep(2.0 * (attempt + 1))
+                        continue
+                    raise
+
             if tool_session is not None and tool_calls and not force_final:
                 if dsml_recovered:
                     asst_msg: dict[str, Any] = {
@@ -192,30 +208,7 @@ def call_model(
                 trace.append(turn_trace)
                 continue
 
-            raw = message.content or ""
-            try:
-                parsed = parse_bet_json(raw, min_bet=MIN_BET, max_allowed=bankroll)
-            except ValueError as parse_err:
-                if parse_retries < MAX_PARSE_RETRIES:
-                    parse_retries += 1
-                    turn_trace["parse_retry"] = True
-                    turn_trace["parse_error"] = str(parse_err)
-                    trace.append(turn_trace)
-                    if raw.strip():
-                        messages.append({"role": "assistant", "content": raw})
-                    messages.append({
-                        "role": "user",
-                        "content": (
-                            f"Your previous response could not be parsed ({parse_err}). "
-                            f"Return ONLY raw JSON with prediction ('YES' or 'NO'), "
-                            f"bet_amount strictly between {MIN_BET:.2f} and {bankroll:.2f}, "
-                            "reasoning, and citations."
-                        ),
-                    })
-                    continue
-                trace.append(turn_trace)
-                raise
-
+            assert parsed is not None
             trace.append(turn_trace)
             p_yes_lp = extract_yes_no_prob(resp)
             jevlin_usage = tool_session.usage_summary() if tool_session else {
