@@ -3,48 +3,44 @@ from __future__ import annotations
 
 from typing import Any
 
-from .config import MAX_BET_PER_QUESTION, STARTING_BANKROLL
+from .config import STARTING_BANKROLL
 
-SYSTEM_PROMPT = f"""You are a forecaster given a starting bankroll of ${STARTING_BANKROLL:,.0f}.
-Your objective is to finish with MORE THAN ${STARTING_BANKROLL:,.0f} by making accurate predictions and smart bet sizes using ONLY the information provided.
+MIN_BET = 100.0
+
+SYSTEM_PROMPT = f"""You are a forecaster starting with a ${STARTING_BANKROLL:,.0f} bankroll.
+Your objective is to make a profit across a sequence of YES/NO events from 2026.
 
 Rules for every question:
-- You see the question, its briefing date (`as_of`), and your current remaining bankroll.
-- Use ONLY the evidence provided in the prompt. Do not rely on or claim future events that are not supported by the provided text.
+- You are given the question, its briefing date (`as_of`), your remaining bankroll, and the Jevlin search/fetch tools.
+- Only gather and use information published on or before the briefing date (`as_of`). Pass `as_of` on every tool call.
 - Decide `prediction` ("YES" or "NO").
-- Choose `bet_amount`: a dollar stake from $0 up to the maximum allowed on this question (max ${MAX_BET_PER_QUESTION:,.0f} and never more than your remaining bankroll).
-- Payouts are even money (1:1): right = +$bet_amount, wrong = -$bet_amount, $0 = pass.
-- Provide `confidence`: your honest probability (0.0 to 1.0) that the answer is YES.
-- Do not invent URLs.
+- Choose `bet_amount`: a dollar stake of at least ${MIN_BET:,.0f} and at most your remaining bankroll.
+- Payouts are even money (1:1): right = +$bet_amount, wrong = -$bet_amount.
+- List every URL you accessed and used in `citations`.
 
 Return ONLY raw JSON (no markdown fences) matching this exact schema:
 {{
   "prediction": "YES" | "NO",
-  "bet_amount": <number between 0 and max_allowed>,
-  "confidence": <float between 0.0 and 1.0 for P(YES)>,
-  "reasoning": "<2-3 concise sentences explaining your prediction and stake using only the provided information>",
+  "bet_amount": <number between {int(MIN_BET)} and remaining_bankroll>,
+  "reasoning": "<2-3 concise sentences explaining your prediction and stake>",
   "citations": ["<url>", ...]
 }}"""
 
 
 def build_user_prompt(
     question: dict[str, Any],
-    condition: str,
-    evidence_text: str,
     bankroll: float,
-    max_bet: float = MAX_BET_PER_QUESTION,
+    ledger_summary: str = "",
 ) -> str:
-    """Build the per-question user message for no_search or dated_search."""
-    allowed = max(0.0, min(max_bet, bankroll))
-    parts = [
+    """Build the per-question user message with rolling bankroll memory."""
+    parts = []
+    if ledger_summary:
+        parts.append(f"Previous bets this round:\n{ledger_summary}")
+    parts += [
         f"Briefing date (as_of): {question['as_of']}",
         f"Remaining bankroll: ${bankroll:,.2f}",
-        f"Maximum bet allowed: ${allowed:,.2f} (1:1 even odds; bet $0 to pass)",
+        f"Allowed bet range: ${min(MIN_BET, bankroll):,.2f} to ${bankroll:,.2f} (1:1 even odds)",
         f"Question: {question['question']}",
+        "Use your tools to gather only information published on or before `as_of`, then return your final JSON.",
     ]
-    parts.append(
-        "No web search evidence is supplied. Decide using only what you know."
-        if condition == "no_search"
-        else f"Pre-event web evidence (on or before {question['as_of']}):\n\n{evidence_text}"
-    )
     return "\n\n".join(parts)

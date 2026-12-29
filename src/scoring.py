@@ -21,20 +21,25 @@ def log_loss(p: float, outcome: bool) -> float:
 
 
 def score_bet(pred: dict[str, Any], outcome: bool) -> dict[str, Any]:
-    p, side, stake = float(pred["confidence"]), str(pred["prediction"]).upper(), float(pred["bet_amount"])
+    """Score a bet using API YES/NO logprob P(YES) when available (never self-reported)."""
+    side = str(pred["prediction"]).upper()
+    stake = float(pred["bet_amount"])
     correct = (side == "YES") == bool(outcome)
-    b = brier_score(p, outcome)
+    p = pred.get("p_yes_logprob")
+    b = round(brier_score(p, outcome), 4) if p is not None else None
+    ll = round(log_loss(p, outcome), 4) if p is not None else None
+    rew = round(1.0 - b, 6) if b is not None else None
     return {
         "prediction": side,
-        "confidence": round(p, 4),
+        "p_yes_logprob": p,
         "bet_amount": round(stake, 2),
         "outcome": bool(outcome),
         "correct": correct,
         "passed": stake == 0.0,
         "pnl": round(0.0 if stake == 0.0 else (stake if correct else -stake), 2),
-        "brier": round(b, 4),
-        "log_loss": round(log_loss(p, outcome), 4),
-        "reward": round(1.0 - b, 6),
+        "brier": b,
+        "log_loss": ll,
+        "reward": rew,
     }
 
 
@@ -56,13 +61,16 @@ def summarize_condition(rows: list[dict[str, Any]]) -> dict[str, Any]:
         curve.append(round(bankroll, 2))
     n = len(rows)
     pnl = bankroll - STARTING_BANKROLL
+    briers = [r["brier"] for r in rows if r["brier"] is not None]
+    lls = [r["log_loss"] for r in rows if r["log_loss"] is not None]
+    rews = [r["reward"] for r in rows if r["reward"] is not None]
     return {
         "n": n,
         "bets_placed": sum(not r["passed"] for r in rows),
         "accuracy": round(sum(r["correct"] for r in rows) / n, 4),
-        "mean_brier": round(sum(r["brier"] for r in rows) / n, 4),
-        "mean_log_loss": round(sum(r["log_loss"] for r in rows) / n, 4),
-        "mean_reward": round(sum(r["reward"] for r in rows) / n, 4),
+        "mean_brier": round(statistics.fmean(briers), 4) if briers else None,
+        "mean_log_loss": round(statistics.fmean(lls), 4) if lls else None,
+        "mean_reward": round(statistics.fmean(rews), 4) if rews else None,
         "ending_bankroll": round(bankroll, 2),
         "total_pnl": round(pnl, 2),
         "total_wagered": round(wagered, 2),

@@ -22,12 +22,13 @@ from .config import (
     RUNS_DIR,
     STARTING_BANKROLL,
 )
-from .evidence import capture_dated_evidence, load_saved_evidence, verify_run_key_pin
-from .helpers import save_json
+from .evidence import verify_run_key_pin
+from .helpers import check_citations, save_json
 from .models import call_model, resolve_spec
 from .plotting import render_charts
-from .prompts import SYSTEM_PROMPT
+from .prompts import MIN_BET, SYSTEM_PROMPT
 from .scoring import compute_summary
+from .tools import JevlinToolSession
 
 
 def write_report(run_dir: Path, manifest: dict[str, Any], summary: dict[str, Any]) -> None:
@@ -112,37 +113,43 @@ def main() -> None:
         print("Run Key probe:", manifest["run_key_check"], flush=True)
 
     for cond in selected:
-        if args.evidence_only and cond != "dated_search":
-            continue
-        num_rounds = 1 if args.evidence_only else args.rounds
+        num_rounds = args.rounds
         for rnd in range(1, num_rounds + 1):
-            label = f"{cond} (round {rnd}/{num_rounds})" if not args.evidence_only else cond
-            print(f"\n=== {label} ===", flush=True)
+            print(f"\n=== {cond} (round {rnd}/{num_rounds}) ===", flush=True)
             bankroll = STARTING_BANKROLL
-            base_dir = out / cond if args.evidence_only else out / cond / f"round_{rnd}"
+            ledger: list[str] = []
+            base_dir = out / cond / f"round_{rnd}"
             for q in questions:
+                if bankroll < MIN_BET:
+                    print(f"  r{rnd} {q['id']}: BANKROLL BELOW ${MIN_BET:.0f} (${bankroll:.2f}), stopping round.", flush=True)
+                    break
                 q_dir = base_dir / q["id"]
                 q_dir.mkdir(parents=True, exist_ok=True)
-                ev, meta = "", {"searches": 0, "reads": 0, "results": 0, "elapsed_seconds": 0.0}
-                if cond == "dated_search":
-                    ev, meta = (
-                        load_saved_evidence(args.reuse_evidence / "dated_search" / q["id"])
-                        if args.reuse_evidence
-                        else capture_dated_evidence(trainer, q, q_dir, provider=args.provider)
-                    )
-                if args.evidence_only:
-                    print(f"  {q['id']}: {meta['results']} results, {meta['reads']} reads", flush=True)
-                    continue
-
+                session = JevlinToolSession(trainer, q["as_of"], provider=args.provider) if (cond == "dated_search" and trainer) else None
                 assert spec is not None
-                pred, raw, call_meta = call_model(spec, q, cond, ev, bankroll, effort=effort, seed=args.seed)
+                pred, raw, call_meta = call_model(
+                    spec, q, bankroll, ledger_summary="\n".join(ledger),
+                    effort=effort, seed=args.seed, tool_session=session,
+                )
+                cite_audit = check_citations(
+                    pred["citations"],
+                    session.seen_sources if session else {},
+                    q["as_of"],
+                )
                 ok = (pred["prediction"] == "YES") == bool(q["outcome"])
-                pnl = 0.0 if pred["bet_amount"] == 0 else (pred["bet_amount"] if ok else -pred["bet_amount"])
+                pnl = pred["bet_amount"] if ok else -pred["bet_amount"]
                 bankroll = round(bankroll + pnl, 2)
-                pred.update({**meta, **call_meta, "round": rnd, "bankroll_after": bankroll})
+                ledger.append(f"- {q['id']}: bet {pred['prediction']} ${pred['bet_amount']:.0f} -> {'WIN' if ok else 'LOSS'} (${pnl:+.0f}), bankroll=${bankroll:,.0f}")
+                pred.update({**call_meta, "citation_audit": cite_audit, "round": rnd, "bankroll_after": bankroll})
                 save_json(q_dir / "prediction.json", pred)
                 (q_dir / "raw_response.txt").write_text(raw + "\n", encoding="utf-8")
-                print(f"  r{rnd} {q['id']}: {pred['prediction']} ${pred['bet_amount']:.0f} (conf={pred['confidence']:.2f}) -> ${pnl:+.0f} | ${bankroll:,.0f}", flush=True)
+                p_str = f"{call_meta['p_yes_logprob']:.2f}" if call_meta.get("p_yes_logprob") is not None else "n/a"
+                print(
+                    f"  r{rnd} {q['id']}: {pred['prediction']} ${pred['bet_amount']:.0f} (p_lp={p_str}) "
+                    f"-> ${pnl:+.0f} | bankroll=${bankroll:,.0f} | cite_violations={cite_audit['after_cutoff_count']} "
+                    f"| tool_violations={call_meta['cutoff_violations']}",
+                    flush=True,
+                )
                 if spec.sleep_seconds:
                     time.sleep(spec.sleep_seconds)
 

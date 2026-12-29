@@ -1,13 +1,14 @@
-"""LLM response and token-usage parsing helpers."""
+"""LLM response, token-usage, and YES/NO logprob parsing helpers."""
 from __future__ import annotations
 
 import json
+import math
 import re
 from typing import Any
 
 
-def parse_bet_json(text: str, max_allowed: float) -> dict[str, Any]:
-    """Extract and validate a model's {prediction, bet_amount, confidence, reasoning, citations} JSON."""
+def parse_bet_json(text: str, min_bet: float, max_allowed: float) -> dict[str, Any]:
+    """Validate {prediction, bet_amount, reasoning, citations} without self-reported confidence."""
     cleaned = re.sub(r"^```(?:json)?\s*|\s*```$", "", text.strip())
     try:
         data = json.loads(cleaned)
@@ -21,18 +22,47 @@ def parse_bet_json(text: str, max_allowed: float) -> dict[str, Any]:
     if pred not in ("YES", "NO"):
         raise ValueError(f"prediction must be YES or NO, got {pred!r}")
 
-    conf = float(data["confidence"])
-    if not (0.0 <= conf <= 1.0):
-        raise ValueError(f"confidence out of [0, 1]: {conf}")
-
-    stake = max(0.0, min(float(max_allowed), float(data.get("bet_amount", 0.0))))
+    floor = min(float(min_bet), float(max_allowed))
+    stake = max(floor, min(float(max_allowed), float(data.get("bet_amount", floor))))
     return {
         "prediction": pred,
         "bet_amount": round(stake, 2),
-        "confidence": round(conf, 4),
         "reasoning": str(data.get("reasoning", "")).strip(),
         "citations": [str(c) for c in data.get("citations", [])],
     }
+
+
+def extract_yes_no_prob(resp: Any) -> float | None:
+    """Compute P(YES) directly from API top_logprobs at the YES/NO prediction token."""
+    choice = resp.choices[0]
+    lp_obj = getattr(choice, "logprobs", None)
+    tokens = getattr(lp_obj, "content", None) if lp_obj else None
+    if not tokens:
+        return None
+
+    for tok in tokens:
+        txt = (getattr(tok, "token", "") or "").strip().strip('"').upper()
+        if txt not in ("YES", "NO"):
+            continue
+        top = getattr(tok, "top_logprobs", None) or []
+        best: dict[str, float] = {}
+        for cand in top:
+            c_txt = (getattr(cand, "token", "") or "").strip().strip('"').upper()
+            if c_txt in ("YES", "NO"):
+                lp = float(cand.logprob)
+                if c_txt not in best or lp > best[c_txt]:
+                    best[c_txt] = lp
+        if txt not in best:
+            best[txt] = float(tok.logprob)
+        if "YES" in best and "NO" in best:
+            mx = max(best["YES"], best["NO"])
+            ey, en = math.exp(best["YES"] - mx), math.exp(best["NO"] - mx)
+            return round(ey / (ey + en), 4)
+        # Only one of YES/NO appeared in top_logprobs.
+        p = math.exp(best[txt])
+        p = max(0.0, min(1.0, p))
+        return round(p if txt == "YES" else 1.0 - p, 4)
+    return None
 
 
 def extract_openai_usage(resp: Any) -> dict[str, int]:
