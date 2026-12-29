@@ -7,7 +7,7 @@ from typing import Any
 
 from jevlin import Client
 from jevlin.errors import JevlinError
-from langfuse import observe
+from langfuse import get_client, observe
 
 TOOL_SCHEMAS: list[dict[str, Any]] = [
     {
@@ -110,12 +110,17 @@ class JevlinToolSession:
             self.cutoff_violations += 1
         return ok
 
-    @observe(name="jevlin_tool", as_type="tool")
+    @observe(name="jevlin-tool", as_type="tool", capture_input=False, capture_output=False)
     def execute(self, name: str, raw_args: str) -> str:
         args = json.loads(raw_args or "{}")
         passed_as_of = args.get("as_of")
         compliant = self._audit_as_of(passed_as_of)
         entry: dict[str, Any] = {"tool": name, "args": args, "as_of_compliant": compliant}
+        lf = get_client()
+        lf.update_current_span(
+            input={"tool": name, "args": args},
+            metadata={"cutoff_iso": self.cutoff_iso, "as_of_compliant": compliant, "provider": self.provider},
+        )
 
         try:
             if name == "jevlin_search":
@@ -137,7 +142,12 @@ class JevlinToolSession:
                     })
                 entry["num_results"] = len(items)
                 self.tool_log.append(entry)
-                return json.dumps({"results": items}, ensure_ascii=False)
+                payload = {"results": items}
+                lf.update_current_span(
+                    output={"num_results": len(items), "urls": [i["url"] for i in items]},
+                    metadata={"usage": entry["usage"], "as_of_compliant": compliant},
+                )
+                return json.dumps(payload, ensure_ascii=False)
 
             if name == "jevlin_fetch":
                 urls = list(args.get("urls", []))
@@ -161,10 +171,16 @@ class JevlinToolSession:
                     })
                 entry["num_pages"] = len(pages)
                 self.tool_log.append(entry)
-                return json.dumps({"pages": pages}, ensure_ascii=False)
+                payload = {"pages": pages}
+                lf.update_current_span(
+                    output={"num_pages": len(pages), "pages": [{"url": p["url"], "status": p["status"], "published": p["published"], "chars": len(p["text"])} for p in pages]},
+                    metadata={"usage": entry["usage"], "as_of_compliant": compliant},
+                )
+                return json.dumps(payload, ensure_ascii=False)
 
             raise ValueError(f"Unknown tool: {name}")
         except JevlinError as err:
             entry["error"] = f"{err.code} (HTTP {err.status})"
             self.tool_log.append(entry)
+            lf.update_current_span(output={"error": entry["error"]})
             return json.dumps({"error": err.code, "http_status": err.status})

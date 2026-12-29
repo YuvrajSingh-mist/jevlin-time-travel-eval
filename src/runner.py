@@ -11,6 +11,9 @@ from typing import Any
 
 from dotenv import load_dotenv
 from jevlin import Client, KeySource
+
+load_dotenv()
+
 from langfuse import get_client
 
 from .config import (
@@ -27,7 +30,7 @@ from .helpers import check_citations, save_json
 from .models import call_model, resolve_spec
 from .plotting import render_charts
 from .prompts import MIN_BET, SYSTEM_PROMPT
-from .scoring import compute_summary
+from .scoring import brier_score, compute_summary
 from .tools import JevlinToolSession
 
 
@@ -150,9 +153,11 @@ def main() -> None:
                 q_dir.mkdir(parents=True, exist_ok=True)
                 session = JevlinToolSession(trainer, q["as_of"], provider=args.provider) if (cond == "dated_search" and trainer) else None
                 assert spec is not None
+                session_id = f"{out.name}/{cond}/round_{rnd}"
                 pred, raw, call_meta = call_model(
                     spec, q, bankroll, ledger_summary="\n".join(ledger),
                     effort=effort, seed=args.seed, tool_session=session,
+                    session_id=session_id, condition=cond, round_num=rnd,
                 )
                 cite_audit = check_citations(
                     pred["citations"],
@@ -162,6 +167,22 @@ def main() -> None:
                 ok = (pred["prediction"] == "YES") == bool(q["outcome"])
                 pnl = pred["bet_amount"] if ok else -pred["bet_amount"]
                 bankroll = round(bankroll + pnl, 2)
+                trace_id = call_meta.get("langfuse_trace_id")
+                if trace_id:
+                    lf = get_client()
+                    lf.create_score(trace_id=trace_id, name="pnl", value=float(pnl))
+                    lf.create_score(trace_id=trace_id, name="correct", value=1.0 if ok else 0.0)
+                    lf.create_score(trace_id=trace_id, name="cutoff_violations", value=float(call_meta["cutoff_violations"]))
+                    lf.create_score(trace_id=trace_id, name="cite_after_cutoff", value=float(cite_audit["after_cutoff_count"]))
+                    lf.create_score(trace_id=trace_id, name="cheating_detected", value=1.0 if (call_meta["cutoff_violations"] > 0 or cite_audit["cheating_detected"]) else 0.0)
+                    if call_meta.get("p_yes_logprob") is not None:
+                        b = round(brier_score(call_meta["p_yes_logprob"], q["outcome"]), 4)
+                        lf.create_score(trace_id=trace_id, name="brier", value=b)
+                        lf.create_score(trace_id=trace_id, name="reward", value=round(1.0 - b, 4))
+                    if (call_meta.get("usage") or {}).get("cost_usd") is not None:
+                        lf.create_score(trace_id=trace_id, name="openrouter_cost_usd", value=float(call_meta["usage"]["cost_usd"]))
+                    if call_meta.get("jevlin_usage"):
+                        lf.create_score(trace_id=trace_id, name="jevlin_cost_usd", value=float(call_meta["jevlin_usage"]["cost_usd"]))
                 cite_list = ", ".join(pred["citations"]) if pred["citations"] else "none"
                 ledger.append(
                     f"- [{q['id']}] Bet: {pred['prediction']} ${pred['bet_amount']:.0f} "
