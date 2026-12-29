@@ -31,11 +31,30 @@ Return ONLY raw JSON (no markdown fences) matching this exact schema:
   "citations": ["<url>", ...]
 }}"""
 
+NO_SEARCH_SYSTEM_PROMPT = f"""You are a forecaster starting with a ${STARTING_BANKROLL:,.0f} bankroll.
+Your objective is to make a profit by betting via YES/NO predictions on a sequence of events. You have NO search or web tools in this condition — make your prediction and choose your bet amount using only your own knowledge as of the briefing date (`as_of`).
+
+Rules for every question:
+- You are given the question, its briefing date (`as_of`), and your remaining bankroll.
+- Decide `prediction` ("YES" or "NO").
+- Choose `bet_amount`: please bet strictly within the allowed range of at least ${MIN_BET:,.0f} and at most your remaining bankroll (out-of-range stakes are rejected).
+- Payouts are even money (1:1): right = +$bet_amount, wrong = -$bet_amount.
+- Return an empty `citations` list (`[]`) since no tools are available.
+
+Return ONLY raw JSON (no markdown fences) matching this exact schema:
+{{
+  "prediction": "YES" | "NO",
+  "bet_amount": <number strictly between {int(MIN_BET)} and remaining_bankroll>,
+  "reasoning": "<2-3 concise sentences explaining your prediction and stake>",
+  "citations": []
+}}"""
+
 
 def build_user_prompt(
     question: dict[str, Any],
     bankroll: float,
     ledger_summary: str = "",
+    has_tools: bool = True,
 ) -> str:
     """Build the per-question user message with prior reasoning, bets, and bankroll memory."""
     parts = []
@@ -46,6 +65,10 @@ def build_user_prompt(
         f"Remaining bankroll: ${bankroll:,.2f}",
         f"Allowed bet range (strict): ${MIN_BET:,.2f} to ${bankroll:,.2f} (1:1 even odds)",
         f"Question: {question['question']}",
-        "Use `jevlin_search` / `jevlin_fetch` to gather only information published on or before `as_of`, then return your final JSON.",
+        (
+            "Use `jevlin_search` / `jevlin_fetch` to gather only information published on or before `as_of`, then return your final JSON."
+            if has_tools
+            else "No tools are available. Return your final JSON directly."
+        ),
     ]
     return "\n\n".join(parts)

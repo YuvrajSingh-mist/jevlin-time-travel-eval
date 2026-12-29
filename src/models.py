@@ -16,7 +16,7 @@ from .config import (
     ModelSpec,
 )
 from .helpers import extract_openai_usage, extract_yes_no_prob, parse_bet_json
-from .prompts import MIN_BET, SYSTEM_PROMPT, build_user_prompt
+from .prompts import MIN_BET, NO_SEARCH_SYSTEM_PROMPT, SYSTEM_PROMPT, build_user_prompt
 from .tools import TOOL_SCHEMAS, JevlinToolSession
 
 MAX_RETRIES = 3
@@ -84,9 +84,11 @@ def call_model(
         attr_kwargs["session_id"] = session_id
 
     client = OpenAI(api_key=api_key, base_url=OPENROUTER_BASE_URL)
+    has_tools = tool_session is not None
+    sys_prompt = SYSTEM_PROMPT if has_tools else NO_SEARCH_SYSTEM_PROMPT
     messages: list[dict[str, Any]] = [
-        {"role": "system", "content": SYSTEM_PROMPT},
-        {"role": "user", "content": build_user_prompt(q, bankroll, ledger_summary=ledger_summary)},
+        {"role": "system", "content": sys_prompt},
+        {"role": "user", "content": build_user_prompt(q, bankroll, ledger_summary=ledger_summary, has_tools=has_tools)},
     ]
     base_kwargs: dict[str, Any] = {
         "model": spec.model_id,
