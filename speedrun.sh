@@ -7,7 +7,7 @@ set -euo pipefail
 #   EXPORT_HF=1 ./speedrun.sh        # also upload each model's dataset + traces to HF and group in a Collection
 #   MODELS="deepseek-v4.1-flash qwen4-35b-a3b" ./speedrun.sh
 
-MODELS="${MODELS:-deepseek-v4.1-flash qwen4-35b-a3b intellect-4 kimi-k3.2-flash glm-5.4 mistral-5-flash}"
+MODELS="${MODELS:-deepseek-v4.1-flash qwen4-35b-a3b intellect-4 kimi-k3.2-flash glm-5.4}"
 EFFORT="${EFFORT:-low}"
 ROUNDS="${ROUNDS:-3}"
 EXPORT_HF="${EXPORT_HF:-0}"

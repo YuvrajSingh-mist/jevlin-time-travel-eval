@@ -41,9 +41,9 @@ MODEL_REGISTRY: dict[str, ModelSpec] = {
     "qwen4-35b-a3b": ModelSpec(
         alias="qwen4-35b-a3b",
         model_id="qwen/qwen4-35b-a3b",
-        provider_tag="alibaba",
+        provider_tag="primeintellect/fp8",
         supports_seed=True,
-        note="Pinned alibaba: tools=Yes, logprobs=Yes, seed=Yes ($0.06/$0.36 per 1M)",
+        note="Pinned primeintellect/fp8: tools=Yes, logprobs=Yes, top_logprobs=20, seed=Yes ($0.06/$0.36 per 1M)",
     ),
     "intellect-4": ModelSpec(
         alias="intellect-4",
@@ -65,12 +65,5 @@ MODEL_REGISTRY: dict[str, ModelSpec] = {
         provider_tag="primeintellect",
         supports_seed=True,
         note="Pinned primeintellect: tools=Yes, logprobs=Yes, seed=Yes ($1.20/$4.00 per 1M)",
-    ),
-    "mistral-5-flash": ModelSpec(
-        alias="mistral-5-flash",
-        model_id="mistralai/mistral-5-flash",
-        provider_tag="mistral/contributor",
-        supports_seed=True,
-        note="Pinned mistral/contributor: tools=Yes, logprobs=Yes, seed=Yes ($0.08/$0.24 per 1M)",
     ),
 }
