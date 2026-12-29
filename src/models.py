@@ -15,7 +15,7 @@ from .config import (
     OPENROUTER_BASE_URL,
     ModelSpec,
 )
-from .helpers import extract_openrouter_usage, extract_yes_no_prob, parse_bet_json
+from .helpers import extract_openrouter_usage, extract_yes_no_prob, parse_bet_json, parse_dsml_tool_calls
 from .prompts import MIN_BET, SYSTEM_PROMPT, build_user_prompt
 from .tools import TOOL_SCHEMAS, JevlinToolSession
 
@@ -94,6 +94,13 @@ def call_model(
         "top_p": DEFAULT_TOP_P,
         "logprobs": True,
         "top_logprobs": 20,
+        "extra_body": {
+            "provider": {
+                "only": [spec.provider_tag],
+                "allow_fallbacks": False,
+                "require_parameters": True,
+            }
+        },
     }
     if spec.supports_seed:
         base_kwargs["seed"] = seed
@@ -131,17 +138,46 @@ def call_model(
                 or (msg_extra.get("reasoning_content") if isinstance(msg_extra, dict) else None)
             )
             tool_calls = getattr(message, "tool_calls", None) or []
+            dsml_recovered = False
+            if tool_session is not None and not tool_calls and turn < max_turns - 1:
+                recovered = parse_dsml_tool_calls(message.content or "")
+                if recovered:
+                    dsml_recovered = True
+                    tool_calls = [
+                        type("_TC", (), {
+                            "id": f"dsml_t{turn}_{i}",
+                            "function": type("_Fn", (), {
+                                "name": rc["function"]["name"],
+                                "arguments": rc["function"]["arguments"],
+                            })(),
+                        })()
+                        for i, rc in enumerate(recovered)
+                    ]
             turn_trace: dict[str, Any] = {
                 "turn": turn + 1,
                 "assistant_reasoning": turn_reasoning,
                 "assistant_content": message.content,
+                "dsml_recovered": dsml_recovered,
                 "tool_calls": [
                     {"id": tc.id, "name": tc.function.name, "arguments": tc.function.arguments}
                     for tc in tool_calls
                 ],
             }
             if tool_session is not None and tool_calls and turn < max_turns - 1:
-                messages.append(message.model_dump(exclude_none=True))
+                if dsml_recovered:
+                    asst_msg: dict[str, Any] = {
+                        "role": "assistant",
+                        "content": None,
+                        "tool_calls": [
+                            {"id": tc.id, "type": "function", "function": {"name": tc.function.name, "arguments": tc.function.arguments}}
+                            for tc in tool_calls
+                        ],
+                    }
+                    if turn_reasoning:
+                        asst_msg["reasoning_content"] = turn_reasoning
+                    messages.append(asst_msg)
+                else:
+                    messages.append(message.model_dump(exclude_none=True))
                 obs_logs = []
                 for tc in tool_calls:
                     before = len(tool_session.tool_log)

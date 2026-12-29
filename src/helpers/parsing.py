@@ -104,3 +104,37 @@ def extract_openrouter_usage(resp: Any) -> dict[str, Any]:
         "upstream_inference_cost_usd": float(upstream_cost) if upstream_cost is not None else None,
     }
     return {k: v for k, v in raw.items() if v is not None}
+
+
+_DSML_INVOKE_RE = re.compile(
+    r'<[|｜]DSML[|｜]\s*invoke\s+name="([^"]+)"\s*>(.*?)</[|｜]DSML[|｜]\s*invoke\s*>',
+    re.DOTALL,
+)
+_DSML_PARAM_RE = re.compile(
+    r'<[|｜]DSML[|｜]\s*parameter\s+name="([^"]+)"([^>]*)>(.*?)</[|｜]DSML[|｜]\s*parameter\s*>',
+    re.DOTALL,
+)
+
+
+def parse_dsml_tool_calls(content: str) -> list[dict[str, Any]]:
+    """Recover DeepSeek DSML XML tool calls leaked into message.content."""
+    if "DSML" not in content:
+        return []
+    recovered: list[dict[str, Any]] = []
+    for idx, (name, body) in enumerate(_DSML_INVOKE_RE.findall(content)):
+        params: dict[str, Any] = {}
+        for p_name, attrs, raw_val in _DSML_PARAM_RE.findall(body):
+            val = raw_val.strip()
+            if 'string="true"' in attrs:
+                params[p_name] = val
+            else:
+                try:
+                    params[p_name] = json.loads(val)
+                except json.JSONDecodeError:
+                    params[p_name] = val
+        recovered.append({
+            "id": f"dsml_{idx}",
+            "type": "function",
+            "function": {"name": name, "arguments": json.dumps(params, ensure_ascii=False)},
+        })
+    return recovered
