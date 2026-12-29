@@ -106,6 +106,7 @@ If you use this benchmark harness, datasets, or traces, cite it using the [Resea
   year         = {2026},
   howpublished = {\url{https://github.com/YuvrajSingh-mist/jevlin-time-travel-eval}},
   note         = {Benchmark},
+  doi          = {10.5281/zenodo.25768872},
   orcid        = {0009-0005-4120-555X}
 }
 
