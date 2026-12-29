@@ -94,6 +94,7 @@ def call_model(
         "top_p": DEFAULT_TOP_P,
         "logprobs": True,
         "top_logprobs": 20,
+        "parallel_tool_calls": False,
         "extra_body": {
             "provider": {
                 "only": [spec.provider_tag],
