@@ -99,7 +99,6 @@ def call_model(
             "provider": {
                 "only": [spec.provider_tag],
                 "allow_fallbacks": False,
-                "require_parameters": True,
             }
         }
     if spec.supports_seed:
