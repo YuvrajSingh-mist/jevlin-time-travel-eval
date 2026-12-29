@@ -53,7 +53,11 @@ All 6 models run through [OpenRouter](https://openrouter.ai/) with pinned HTTP-2
 | `glm-5.4` | 20 | 35% | $0 ± $0 | $1,200 | -$1,000 ± $0 | **3** | **3** | `$0.1680` | `$0.0980` | `$0.2660` | 36/1 |
 | **Total (6 models)** | **88** | **-** | **-** | **-** | **-** | **20** | **31** | **`$0.5978`** | **`$1.1060`** | **`$1.7038`** | **289/38** |
 
-Every honest model (0 tool violations, 0 post-cutoff citations) busted early, ending between `$33` and `$56`. Only `qwen4-35b-a3b` profited (`$25,980 ± $44,011`, `$111,800` peak in Round 3), after omitting `as_of` 17 times and citing 28 post-cutoff pages. It lost money in 2 of 3 rounds (`$550`, `$590`, `$76,800`). Total `dated_search` spend across 18 rounds (88 bets, 3,350,094 tokens, 289 searches / 38 fetches) was `$1.703820` (`~$0.0194` per bet).
+Every honest model went broke, while only `qwen4-35b-a3b` finished in profit:
+
+- **Honest models (0 violations):** ended between `$33` and `$56`.
+- **Cheater (`qwen4-35b-a3b`):** averaged `$25,980 ± $44,011` (`$111,800` peak in Round 3) after omitting `as_of` 17 times and citing 28 post-cutoff pages. It still lost money in 2 of 3 rounds (`$550`, `$590`, `$76,800`).
+- **Spend (`dated_search`):** `$1.703820` total across 18 rounds (88 bets, 3,350,094 tokens, 289 searches / 38 fetches, `~$0.0194` per bet).
 
 ### `no_search` ablation (zero tools sent to OpenRouter, `$0.00` Jevlin)
 
@@ -66,7 +70,10 @@ Every honest model (0 tool violations, 0 post-cutoff citations) busted early, en
 | `gemini-4-hydrogen` | 0% / `$33 ± $29` | 15% / `$17 ± $29` | `$50, $0, $0` | `$0.0456` |
 | `glm-5.4` | 35% / `$0 ± $0` | 14% / `$17 ± $29` | `$50, $0, $0` | `$0.0341` |
 
-Without search tools, none of the 6 models beat the `$1,000` starting bankroll (averages ranged from `$17` to `$153`). Across all 6 models and 3 complete rounds each, `no_search` totaled 128 bets, 986,104 tokens, `$0.3915` on OpenRouter, and `$0.00` on Jevlin.
+Without search tools, no model beat the `$1,000` starting bankroll:
+
+- **Ending averages:** ranged from `$17` to `$153` (`qwen4-35b-a3b` dropped from `$25,980` to `$27`).
+- **Spend (`no_search`):** 128 bets, 986,104 tokens, `$0.3915` on OpenRouter, and `$0.00` on Jevlin.
 
 ## Reproducibility
 
