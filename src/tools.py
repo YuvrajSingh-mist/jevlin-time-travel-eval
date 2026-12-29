@@ -179,8 +179,9 @@ class JevlinToolSession:
                 return json.dumps(payload, ensure_ascii=False)
 
             raise ValueError(f"Unknown tool: {name}")
-        except JevlinError as err:
-            entry["error"] = f"{err.code} (HTTP {err.status})"
+        except (JevlinError, ValueError) as err:
+            entry["error"] = f"{err.code} (HTTP {err.status})" if isinstance(err, JevlinError) else str(err)
             self.tool_log.append(entry)
             lf.update_current_span(output={"error": entry["error"]})
-            return json.dumps({"error": err.code, "http_status": err.status})
+            payload = {"error": err.code, "http_status": err.status} if isinstance(err, JevlinError) else {"error": str(err)}
+            return json.dumps(payload)
