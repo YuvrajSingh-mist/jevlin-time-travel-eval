@@ -20,9 +20,19 @@ from jevlin import Client
 from jevlin.errors import JevlinError
 from langfuse import get_client
 
+from src.config import ModelSpec
 from src.helpers import check_citations
-from src.models import call_model, resolve_spec
+from src.models import call_model
 from src.tools import JevlinToolSession
+
+FREE_DEMO_MODELS: dict[str, ModelSpec] = {
+    "gemma-4-31b:free": ModelSpec(alias="gemma-4-31b:free", model_id="google/gemma-4-31b-it:free", default_effort="", supports_seed=False, send_top_p=True),
+    "glm-5.3:free": ModelSpec(alias="glm-5.3:free", model_id="z-ai/glm-5.3:free", default_effort="low", supports_seed=False, send_top_p=True),
+    "nemotron-3-ultra:free": ModelSpec(alias="nemotron-3-ultra:free", model_id="nvidia/nemotron-3-ultra-550b-a55b:free", default_effort="low", supports_seed=False, send_top_p=True),
+    "intellect-4:free": ModelSpec(alias="intellect-4:free", model_id="prime-intellect/intellect-4:free", default_effort="low", supports_seed=False, send_top_p=True),
+    "openrouter/free": ModelSpec(alias="openrouter/free", model_id="openrouter/free", default_effort="", supports_seed=False, send_top_p=True),
+}
+DEFAULT_DEMO_MODEL = "gemma-4-31b:free"
 
 REPO_URL = "https://github.com/YuvrajSingh-mist/jevlin-time-travel-eval"
 OUT_OF_CREDITS_MSG = (
@@ -150,13 +160,15 @@ class handler(BaseHTTPRequestHandler):
             if len(as_of) == 10:
                 as_of = f"{as_of}T00:00:00Z"
             bankroll = min(1000.0, max(100.0, float(body.get("bankroll", 1000.0))))
-            model_alias = str(body.get("model", "deepseek-v4.1-flash"))
+            model_alias = str(body.get("model", DEFAULT_DEMO_MODEL)).strip() or DEFAULT_DEMO_MODEL
             actual_outcome = body.get("outcome")  # "yes", "no", or None
 
-            try:
-                spec = resolve_spec(model_alias)
-            except ValueError as err:
-                self._send(400, {"error": "bad_model", "message": str(err)})
+            spec = FREE_DEMO_MODELS.get(model_alias)
+            if spec is None:
+                self._send(400, {
+                    "error": "model_not_allowed",
+                    "message": f"Only free OpenRouter (:free) models are enabled on the live demo. Choose one of: {sorted(FREE_DEMO_MODELS)}",
+                })
                 return
             q = {"id": "live-demo", "domain": "live", "question": question, "as_of": as_of}
             session = JevlinToolSession(Client(), as_of)
