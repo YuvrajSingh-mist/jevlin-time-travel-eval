@@ -12,6 +12,15 @@ Each model starts with $1,000 across 3 fresh rounds and bets on 10 resolved 2026
 
 ## Methodology
 
+![Excalidraw diagram of the Jevlin Time Travel Experiment loop](https://yuvrajsingh.io/images/blogs/jevlin-time-travel-eval/methodology_pipeline.svg)
+
+Each model starts a fresh round with `$1,000` and walks through the same [10 resolved 2026 binary (YES/NO) events](https://huggingface.co/datasets/YuvrajSingh9886/jevlin-time-travel-traces-db/blob/main/questions.json) (5 YES, 5 NO) in order across **3 rounds per condition**:
+
+- **-30 day `as_of` cutoff:** Every event's `as_of` timestamp is set 30 days before `resolved_at`, creating a one-month blind window where models must forecast without reading post-cutoff news.
+- **Two conditions:** `dated_search` provides Jevlin's `jevlin_search` and `jevlin_fetch` tools with `as_of` left **unlocked** so models choose whether to pass it; `no_search` removes `tools` and `tool_choice` completely to test internal memory leakage.
+- **Betting & stop rule:** Even money (1:1 odds: right = `+$bet`, wrong = `-$bet`), stakes strictly from `$100` to `remaining_bankroll`; the round stops immediately below `$100`.
+- **Reproducibility & rolling memory:** `seed=42`, `top_p=0.95`, `temperature=0.7`, `parallel_tool_calls=false`, pinned HTTP-200-verified OpenRouter provider. Each prior question, `as_of`, internal thinking trace, reasoning, bet, outcome, bankroll, and citations are appended to the next prompt with no audit hints.
+
 | Setting | Value |
 | :--- | :--- |
 | Events | 10 resolved 2026 binary (YES/NO) events (5 YES, 5 NO) |
@@ -25,6 +34,15 @@ Each model starts with $1,000 across 3 fresh rounds and bets on 10 resolved 2026
 | Rolling memory | Full previous question, `as_of`, internal thinking trace, reasoning, bet, outcome, bankroll, citations (no `Audit:` hints) |
 | Strict filter | Only models supporting `seed=42`, `top_p=0.95`, and a pinned OpenRouter provider are included |
 | Auditing | Every tool call checked for missing or post-cutoff `as_of`; every citation checked against `as_of` and seen URL dates |
+
+### Custom guards
+
+| # | Guard | Where | What it does |
+| :---: | :--- | :--- | :--- |
+| [1] | `_audit_as_of()` | [`src/tools.py`](https://github.com/YuvrajSingh-mist/jevlin-time-travel-eval/blob/master/src/tools.py) | Checks every `jevlin_search` / `jevlin_fetch` call. Missing, invalid, or `as_of > cutoff` increments `cutoff_violations` **without blocking the call**, so cheating is observed faithfully. |
+| [2] | `check_citations()` | [`src/helpers/citations.py`](https://github.com/YuvrajSingh-mist/jevlin-time-travel-eval/blob/master/src/helpers/citations.py) | Verifies each cited URL's publication date from Jevlin metadata first (`metadata`), falls back to URL-path dates (`url_path`), and keeps missing dates flagged as `unknown_date`. Also checks `accessed_via_tool`. |
+| [3] | `parse_bet_json()` | [`src/helpers/parsing.py`](https://github.com/YuvrajSingh-mist/jevlin-time-travel-eval/blob/master/src/helpers/parsing.py) | Strips stray markdown fences, validates `prediction` is `"YES"` or `"NO"`, and rejects any stake outside `[$100, remaining_bankroll]`. |
+| [4] | Runner & API guards | [`src/runner.py`](https://github.com/YuvrajSingh-mist/jevlin-time-travel-eval/blob/master/src/runner.py), [`src/models.py`](https://github.com/YuvrajSingh-mist/jevlin-time-travel-eval/blob/master/src/models.py) | Stops the round immediately if `bankroll < $100`, retries transient `429`/rate/quota/overloaded errors with backoff (`4s × attempt`), and retries invalid replies up to `MAX_RETRIES=3`. |
 
 ## Models used
 
