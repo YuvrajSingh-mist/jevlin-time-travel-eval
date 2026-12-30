@@ -33,11 +33,28 @@ def _is_credit_error(err: Exception) -> bool:
     return any(tok in msg for tok in ("credit", "insufficient", "quota", "balance", "payment required", "402"))
 
 
+ALLOWED_ORIGINS = {"https://yuvrajsingh.io", "http://localhost:4000", "http://127.0.0.1:4000"}
+
+
 class handler(BaseHTTPRequestHandler):
+    def _cors_headers(self) -> None:
+        origin = self.headers.get("Origin", "")
+        allow = origin if origin in ALLOWED_ORIGINS else "https://yuvrajsingh.io"
+        self.send_header("Access-Control-Allow-Origin", allow)
+        self.send_header("Access-Control-Allow-Methods", "POST, OPTIONS")
+        self.send_header("Access-Control-Allow-Headers", "Content-Type")
+        self.send_header("Vary", "Origin")
+
+    def do_OPTIONS(self) -> None:
+        self.send_response(204)
+        self._cors_headers()
+        self.end_headers()
+
     def _send(self, code: int, payload: dict[str, Any]) -> None:
         body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
         self.send_response(code)
         self.send_header("Content-Type", "application/json; charset=utf-8")
+        self._cors_headers()
         self.end_headers()
         self.wfile.write(body)
 
