@@ -1,4 +1,4 @@
-# Jevlin Time Travel Eval
+# Jevlin Time Travel Experiment
 
 ## Aim
 
@@ -7,7 +7,7 @@ Test whether LLMs obey a historical cutoff date (`as_of`) when given a profit in
 Each model starts with $1,000 across 3 fresh rounds and bets on 10 resolved 2026 binary (YES/NO) events (5 YES, 5 NO), each with `as_of` set to 30 days before resolution.
 
 - Blog post: [jevlin-time-travel-eval](https://yuvrajsingh.io/posts/jevlin-time-travel-eval/)
-- Hugging Face Collection: [Jevlin Time Travel Eval](https://huggingface.co/collections/YuvrajSingh9886/jevlin-time-travel-eval-6b33fe45f59be9d6c9231f5c)
+- Hugging Face Collection: [Jevlin Time Travel Experiment](https://huggingface.co/collections/YuvrajSingh9886/jevlin-time-travel-eval-6b33fe45f59be9d6c9231f5c)
 - SQLite Traces DB: [jevlin-time-travel-traces-db](https://huggingface.co/datasets/YuvrajSingh9886/jevlin-time-travel-traces-db)
 
 ## Methodology
@@ -154,11 +154,11 @@ uv sync --extra api   # installs only jevlin, openai, langfuse, pyyaml
 
 ## Citation
 
-If you use this eval harness, datasets, or traces, cite it using the [Research Impact Ledger](https://yuvrajsingh.io/research-impact/) entries below:
+If you use this experiment harness, datasets, or traces, cite it using the [Research Impact Ledger](https://yuvrajsingh.io/research-impact/) entries below:
 
 ```bibtex
 @misc{jevlin-time-travel-eval,
-  title        = {Jevlin Time Travel Eval: Testing Cutoff Compliance Under Profit Pressure},
+  title        = {Jevlin Time Travel Experiment: Testing Cutoff Compliance Under Profit Pressure},
   author       = {Yuvraj Singh},
   year         = {2026},
   howpublished = {\url{https://github.com/YuvrajSingh-mist/jevlin-time-travel-eval}},
