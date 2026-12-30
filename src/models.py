@@ -41,6 +41,7 @@ def call_model(
     session_id: str | None = None,
     condition: str | None = None,
     round_num: int | None = None,
+    public_trace: bool = False,
 ) -> tuple[dict[str, Any], str, dict[str, Any]]:
     """Run one question turn via OpenRouter with optional Jevlin tool calling."""
     api_key = os.environ.get("OPENROUTER_API_KEY")
@@ -228,6 +229,8 @@ def call_model(
                 "generation_ids": [u["generation_id"] for u in turn_usages if u.get("generation_id")],
             }
             trace_id = lf.get_current_trace_id()
+            if public_trace and trace_id:
+                lf.set_current_trace_as_public()
             trace_url = lf.get_trace_url(trace_id=trace_id) if trace_id else None
             lf.update_current_span(
                 output={

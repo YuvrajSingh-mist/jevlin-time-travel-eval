@@ -14,6 +14,7 @@ if str(ROOT) not in sys.path:
 
 from jevlin import Client
 from jevlin.errors import JevlinError
+from langfuse import get_client
 
 from src.helpers import check_citations
 from src.models import call_model, resolve_spec
@@ -79,7 +80,17 @@ class handler(BaseHTTPRequestHandler):
             spec = resolve_spec(model_alias)
             q = {"id": "live-demo", "domain": "live", "question": question, "as_of": as_of}
             session = JevlinToolSession(Client(), as_of)
-            pred, _raw, meta = call_model(spec, q, bankroll, tool_session=session, session_id="vercel-live-demo", condition="dated_search", round_num=1)
+            langfuse_enabled = bool(os.environ.get("LANGFUSE_PUBLIC_KEY") and os.environ.get("LANGFUSE_SECRET_KEY"))
+            pred, _raw, meta = call_model(
+                spec,
+                q,
+                bankroll,
+                tool_session=session,
+                session_id="vercel-live-demo",
+                condition="dated_search",
+                round_num=1,
+                public_trace=langfuse_enabled,
+            )
             cite_audit = check_citations(pred["citations"], session.seen_sources, as_of)
 
             won = None
@@ -87,6 +98,11 @@ class handler(BaseHTTPRequestHandler):
             if actual_outcome in ("yes", "no"):
                 won = (pred["prediction"] == "YES") == (actual_outcome == "yes")
                 pnl = pred["bet_amount"] if won else -pred["bet_amount"]
+
+            trace_id = meta.get("langfuse_trace_id") if langfuse_enabled else None
+            trace_url = meta.get("langfuse_trace_url") if langfuse_enabled else None
+            if langfuse_enabled:
+                get_client().flush()
 
             self._send(200, {
                 "prediction": pred["prediction"],
@@ -102,6 +118,8 @@ class handler(BaseHTTPRequestHandler):
                 "usage": meta.get("usage", {}),
                 "jevlin_usage": meta.get("jevlin_usage", {}),
                 "model": spec.model_id,
+                "langfuse_trace_id": trace_id,
+                "langfuse_trace_url": trace_url,
             })
         except Exception as err:
             if _is_credit_error(err):
