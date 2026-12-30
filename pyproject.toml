@@ -28,3 +28,6 @@ tte-export-hf = "src.export_hf:main"
 
 [tool.uv]
 package = false
+
+[tool.vercel]
+entrypoint = "api.predict:handler"
