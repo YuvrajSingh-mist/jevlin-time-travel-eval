@@ -42,6 +42,7 @@ def call_model(
     condition: str | None = None,
     round_num: int | None = None,
     public_trace: bool = False,
+    max_turns: int | None = None,
 ) -> tuple[dict[str, Any], str, dict[str, Any]]:
     """Run one question turn via OpenRouter with optional Jevlin tool calling."""
     api_key = os.environ.get("OPENROUTER_API_KEY")
@@ -115,10 +116,16 @@ def call_model(
     with propagate_attributes(**attr_kwargs):
         turn = 0
         while True:
+            allow_tools = tool_session is not None and (max_turns is None or turn < max_turns)
             call_kwargs = {**base_kwargs, "messages": messages}
-            if tool_session is not None:
+            if allow_tools:
                 call_kwargs["tools"] = TOOL_SCHEMAS
                 call_kwargs["tool_choice"] = "auto"
+            elif tool_session is not None and max_turns is not None and turn >= max_turns:
+                call_kwargs["messages"] = messages + [{
+                    "role": "user",
+                    "content": "Tool-call limit reached. Do not call any more tools; return your final raw JSON now.",
+                }]
 
             parsed = None
             raw = ""
@@ -169,7 +176,7 @@ def call_model(
                         for tc in tool_calls
                     ],
                 }
-                if tool_session is not None and tool_calls:
+                if allow_tools and tool_calls:
                     break
 
                 raw = message.content or ""
@@ -184,7 +191,7 @@ def call_model(
                         continue
                     raise
 
-            if tool_session is not None and tool_calls:
+            if allow_tools and tool_calls:
                 if dsml_recovered:
                     asst_msg: dict[str, Any] = {
                         "role": "assistant",
