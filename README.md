@@ -106,11 +106,16 @@ uv run python -m src.build_traces_db
 
 `api/predict.py` is a thin HTTP wrapper around the same `src/` components (`resolve_spec`, `call_model`, `JevlinToolSession`, and `check_citations`). Dependencies are managed via `pyproject.toml` and `uv.lock`:
 
+- **Production endpoint:** `https://jevlin-time-travel-eval.vercel.app/api/predict`
+- **Vercel project:** `yuvrajs-projects-185a6622/jevlin-time-travel-eval` (`[tool.vercel] entrypoint = "api.predict:handler"`)
+- **CORS allowed origins:** `https://yuvrajsingh.io`, `http://localhost:4000`, `http://127.0.0.1:4000`
+- **Required env vars:** `JEVLIN_API_KEY`, `OPENROUTER_API_KEY`
+
 ```bash
 uv sync --extra api   # installs only jevlin, openai, langfuse, pyyaml
 ```
 
-Set `JEVLIN_API_KEY` and `OPENROUTER_API_KEY` in your deployment environment (e.g. Vercel, configured via `vercel.json`) and `POST /api/predict` with `{"question", "as_of", "model", "outcome", "bankroll"}`.
+`POST /api/predict` with `{"question", "as_of", "model", "outcome", "bankroll"}`.
 
 ### CLI flags (`python -m src.runner`)
 
