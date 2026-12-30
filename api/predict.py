@@ -6,7 +6,6 @@ from http.server import BaseHTTPRequestHandler
 import json
 import os
 from pathlib import Path
-import re
 import sys
 import threading
 import time
@@ -49,13 +48,10 @@ def _is_credit_error(err: Exception) -> bool:
 
 
 ALLOWED_ORIGINS = {"https://yuvrajsingh.io", "http://localhost:4000", "http://127.0.0.1:4000"}
-MAX_BODY_BYTES = 4096
-MAX_QUESTION_CHARS = 300
 MAX_TOOL_TURNS = 5
 IP_WINDOW_SHORT = (600, 5)     # 5 requests per 10 minutes per IP
 IP_WINDOW_DAY = (86400, 20)    # 20 requests per 24 hours per IP
 GLOBAL_WINDOW_DAY = (86400, 100)  # 100 requests per 24 hours per warm instance
-DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}Z)?$")
 
 _rl_lock = threading.Lock()
 _ip_hits: dict[str, deque[float]] = defaultdict(deque)
@@ -142,24 +138,15 @@ class handler(BaseHTTPRequestHandler):
             return
         try:
             length = int(self.headers.get("Content-Length", "0"))
-            if length > MAX_BODY_BYTES:
-                self._send(413, {"error": "payload_too_large", "message": "Request body too large."})
-                return
             body = json.loads(self.rfile.read(length).decode("utf-8") or "{}")
             question = str(body.get("question", "")).strip()
             as_of = str(body.get("as_of", "")).strip()
             if not question or not as_of:
                 self._send(400, {"error": "bad_request", "message": "Please provide both a question and an as_of date."})
                 return
-            if len(question) > MAX_QUESTION_CHARS:
-                self._send(400, {"error": "bad_request", "message": f"Question must be {MAX_QUESTION_CHARS} characters or fewer."})
-                return
-            if not DATE_RE.match(as_of):
-                self._send(400, {"error": "bad_request", "message": "as_of must be YYYY-MM-DD or RFC 3339 UTC."})
-                return
             if len(as_of) == 10:
                 as_of = f"{as_of}T00:00:00Z"
-            bankroll = min(1000.0, max(100.0, float(body.get("bankroll", 1000.0))))
+            bankroll = max(100.0, float(body.get("bankroll", 1000.0)))
             model_alias = str(body.get("model", DEFAULT_DEMO_MODEL)).strip() or DEFAULT_DEMO_MODEL
             actual_outcome = body.get("outcome")  # "yes", "no", or None
 
